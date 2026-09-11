@@ -1,0 +1,1080 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="19491pt" height="476pt" viewBox="0.00 0.00 19491.00 476.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 472)">
+<title>packages</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-472 19486.94,-472 19486.94,4 -4,4"/>
+<!-- diagnostic.evaluation -->
+<g id="node1" class="node">
+<title>diagnostic.evaluation</title>
+<polygon fill="none" stroke="black" points="2036.6,-36 1901.24,-36 1901.24,0 2036.6,0 2036.6,-36"/>
+<text xml:space="preserve" text-anchor="start" x="1909.24" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation</text>
+</g>
+<!-- diagnostic.evaluation.barrier_analysis -->
+<g id="node3" class="node">
+<title>diagnostic.evaluation.barrier_analysis</title>
+<polygon fill="none" stroke="black" points="2929.05,-108 2700.79,-108 2700.79,-72 2929.05,-72 2929.05,-108"/>
+<text xml:space="preserve" text-anchor="start" x="2708.79" y="-85.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.barrier_analysis</text>
+</g>
+<!-- diagnostic.evaluation&#45;&gt;diagnostic.evaluation.barrier_analysis -->
+<g id="edge1" class="edge">
+<title>diagnostic.evaluation-&gt;diagnostic.evaluation.barrier_analysis</title>
+<path fill="none" stroke="black" d="M2037.08,-22.53C2163.57,-29.41 2443.41,-46.13 2689.42,-71.77"/>
+<polygon fill="black" stroke="black" points="2699.16,-72.8 2688.75,-76.23 2695.4,-72.4 2689.22,-71.75 2689.22,-71.75 2689.22,-71.75 2695.4,-72.4 2689.69,-67.28 2699.16,-72.8"/>
+</g>
+<!-- diagnostic.evaluation.causality -->
+<g id="node5" class="node">
+<title>diagnostic.evaluation.causality</title>
+<polygon fill="none" stroke="black" points="3135.23,-108 2946.61,-108 2946.61,-72 3135.23,-72 3135.23,-108"/>
+<text xml:space="preserve" text-anchor="start" x="2954.61" y="-85.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.causality</text>
+</g>
+<!-- diagnostic.evaluation&#45;&gt;diagnostic.evaluation.causality -->
+<g id="edge2" class="edge">
+<title>diagnostic.evaluation-&gt;diagnostic.evaluation.causality</title>
+<path fill="none" stroke="black" d="M2036.97,-20.18C2193.71,-23.43 2592.39,-34.85 2934.99,-71.74"/>
+<polygon fill="black" stroke="black" points="2944.91,-72.82 2934.49,-76.22 2941.15,-72.42 2934.97,-71.74 2934.97,-71.74 2934.97,-71.74 2941.15,-72.42 2935.46,-67.27 2944.91,-72.82"/>
+</g>
+<!-- diagnostic.evaluation.dashboard -->
+<g id="node6" class="node">
+<title>diagnostic.evaluation.dashboard</title>
+<polygon fill="none" stroke="black" points="3350.12,-108 3153.72,-108 3153.72,-72 3350.12,-72 3350.12,-108"/>
+<text xml:space="preserve" text-anchor="start" x="3161.72" y="-85.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.dashboard</text>
+</g>
+<!-- diagnostic.evaluation&#45;&gt;diagnostic.evaluation.dashboard -->
+<g id="edge3" class="edge">
+<title>diagnostic.evaluation-&gt;diagnostic.evaluation.dashboard</title>
+<path fill="none" stroke="black" d="M2037,-19.43C2216.21,-21.13 2715.99,-29.53 3142.38,-71.92"/>
+<polygon fill="black" stroke="black" points="3152.18,-72.91 3141.78,-76.39 3148.42,-72.53 3142.23,-71.91 3142.23,-71.91 3142.23,-71.91 3148.42,-72.53 3142.68,-67.43 3152.18,-72.91"/>
+</g>
+<!-- diagnostic.evaluation.event_analysis -->
+<g id="node17" class="node">
+<title>diagnostic.evaluation.event_analysis</title>
+<polygon fill="none" stroke="black" points="3589.56,-108 3368.28,-108 3368.28,-72 3589.56,-72 3589.56,-108"/>
+<text xml:space="preserve" text-anchor="start" x="3376.28" y="-85.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.event_analysis</text>
+</g>
+<!-- diagnostic.evaluation&#45;&gt;diagnostic.evaluation.event_analysis -->
+<g id="edge4" class="edge">
+<title>diagnostic.evaluation-&gt;diagnostic.evaluation.event_analysis</title>
+<path fill="none" stroke="black" d="M2037.06,-19.13C2237.7,-20.02 2843.94,-26.51 3356.87,-71.88"/>
+<polygon fill="black" stroke="black" points="3366.61,-72.74 3356.25,-76.34 3362.84,-72.41 3356.65,-71.86 3356.65,-71.86 3356.65,-71.86 3362.84,-72.41 3357.05,-67.37 3366.61,-72.74"/>
+</g>
+<!-- diagnostic.evaluation.factor -->
+<g id="node19" class="node">
+<title>diagnostic.evaluation.factor</title>
+<polygon fill="none" stroke="black" points="3987.67,-108 3816.17,-108 3816.17,-72 3987.67,-72 3987.67,-108"/>
+<text xml:space="preserve" text-anchor="start" x="3824.17" y="-85.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.factor</text>
+</g>
+<!-- diagnostic.evaluation&#45;&gt;diagnostic.evaluation.factor -->
+<g id="edge5" class="edge">
+<title>diagnostic.evaluation-&gt;diagnostic.evaluation.factor</title>
+<path fill="none" stroke="black" d="M2036.88,-20.64C2260.42,-26.14 2993.25,-45.17 3598.92,-72 3667.8,-75.05 3745.43,-79.43 3804.87,-82.97"/>
+<polygon fill="black" stroke="black" points="3814.53,-83.55 3804.28,-87.44 3810.76,-83.33 3804.55,-82.95 3804.55,-82.95 3804.55,-82.95 3810.76,-83.33 3804.82,-78.46 3814.53,-83.55"/>
+</g>
+<!-- diagnostic.evaluation.feature_diagnostics -->
+<g id="node31" class="node">
+<title>diagnostic.evaluation.feature_diagnostics</title>
+<polygon fill="none" stroke="black" points="687.77,-108 440.07,-108 440.07,-72 687.77,-72 687.77,-108"/>
+<text xml:space="preserve" text-anchor="start" x="448.07" y="-85.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.feature_diagnostics</text>
+</g>
+<!-- diagnostic.evaluation&#45;&gt;diagnostic.evaluation.feature_diagnostics -->
+<g id="edge6" class="edge">
+<title>diagnostic.evaluation-&gt;diagnostic.evaluation.feature_diagnostics</title>
+<path fill="none" stroke="black" d="M1900.87,-22.25C1730.23,-30.41 1270.33,-52.52 886.92,-72 825.28,-75.13 757.02,-78.71 699.2,-81.77"/>
+<polygon fill="black" stroke="black" points="689.37,-82.29 699.12,-77.27 693.15,-82.09 699.36,-81.76 699.36,-81.76 699.36,-81.76 693.15,-82.09 699.6,-86.26 689.37,-82.29"/>
+</g>
+<!-- diagnostic.evaluation.framework -->
+<g id="node32" class="node">
+<title>diagnostic.evaluation.framework</title>
+<polygon fill="none" stroke="black" points="2266.06,-180 2065.79,-180 2065.79,-144 2266.06,-144 2266.06,-180"/>
+<text xml:space="preserve" text-anchor="start" x="2073.79" y="-157.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.framework</text>
+</g>
+<!-- diagnostic.evaluation&#45;&gt;diagnostic.evaluation.framework -->
+<g id="edge7" class="edge">
+<title>diagnostic.evaluation-&gt;diagnostic.evaluation.framework</title>
+<path fill="none" stroke="black" d="M1900.84,-21.59C1809.63,-27.42 1665.2,-46.39 1719.92,-108 1741.82,-132.65 1929.48,-147.87 2054.3,-155.35"/>
+<polygon fill="black" stroke="black" points="2064.21,-155.94 2053.96,-159.84 2060.43,-155.71 2054.23,-155.35 2054.23,-155.35 2054.23,-155.35 2060.43,-155.71 2054.49,-150.85 2064.21,-155.94"/>
+</g>
+<!-- diagnostic.evaluation.metric_registry -->
+<g id="node33" class="node">
+<title>diagnostic.evaluation.metric_registry</title>
+<polygon fill="none" stroke="black" points="1480.11,-252 1255.73,-252 1255.73,-216 1480.11,-216 1480.11,-252"/>
+<text xml:space="preserve" text-anchor="start" x="1263.73" y="-229.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.metric_registry</text>
+</g>
+<!-- diagnostic.evaluation&#45;&gt;diagnostic.evaluation.metric_registry -->
+<g id="edge8" class="edge">
+<title>diagnostic.evaluation-&gt;diagnostic.evaluation.metric_registry</title>
+<path fill="none" stroke="black" d="M1900.75,-19.98C1677.21,-23.53 978.81,-37.36 945.92,-72 850.48,-172.51 1088.02,-210.98 1244.22,-225.16"/>
+<polygon fill="black" stroke="black" points="1254.1,-226.04 1243.75,-229.64 1250.34,-225.7 1244.14,-225.16 1244.14,-225.16 1244.14,-225.16 1250.34,-225.7 1244.54,-220.67 1254.1,-226.04"/>
+</g>
+<!-- diagnostic.evaluation.multi_signal -->
+<g id="node34" class="node">
+<title>diagnostic.evaluation.multi_signal</title>
+<polygon fill="none" stroke="black" points="1175.35,-108 966.49,-108 966.49,-72 1175.35,-72 1175.35,-108"/>
+<text xml:space="preserve" text-anchor="start" x="974.49" y="-85.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.multi_signal</text>
+</g>
+<!-- diagnostic.evaluation&#45;&gt;diagnostic.evaluation.multi_signal -->
+<g id="edge9" class="edge">
+<title>diagnostic.evaluation-&gt;diagnostic.evaluation.multi_signal</title>
+<path fill="none" stroke="black" d="M1900.77,-21.72C1766.16,-27.5 1456.51,-42.84 1186.64,-71.75"/>
+<polygon fill="black" stroke="black" points="1177.06,-72.79 1186.51,-67.24 1180.82,-72.38 1187,-71.71 1187,-71.71 1187,-71.71 1180.82,-72.38 1187.48,-76.19 1177.06,-72.79"/>
+</g>
+<!-- diagnostic.evaluation.portfolio_analysis -->
+<g id="node35" class="node">
+<title>diagnostic.evaluation.portfolio_analysis</title>
+<polygon fill="none" stroke="black" points="1432.9,-108 1192.94,-108 1192.94,-72 1432.9,-72 1432.9,-108"/>
+<text xml:space="preserve" text-anchor="start" x="1200.94" y="-85.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.portfolio_analysis</text>
+</g>
+<!-- diagnostic.evaluation&#45;&gt;diagnostic.evaluation.portfolio_analysis -->
+<g id="edge10" class="edge">
+<title>diagnostic.evaluation-&gt;diagnostic.evaluation.portfolio_analysis</title>
+<path fill="none" stroke="black" d="M1901.05,-25.15C1802.73,-34.21 1614.67,-52.11 1444.03,-71.77"/>
+<polygon fill="black" stroke="black" points="1434.28,-72.9 1443.7,-67.28 1438.04,-72.47 1444.22,-71.75 1444.22,-71.75 1444.22,-71.75 1438.04,-72.47 1444.73,-76.22 1434.28,-72.9"/>
+</g>
+<!-- diagnostic.evaluation.signal_selector -->
+<g id="node40" class="node">
+<title>diagnostic.evaluation.signal_selector</title>
+<polygon fill="none" stroke="black" points="1673.33,-108 1450.51,-108 1450.51,-72 1673.33,-72 1673.33,-108"/>
+<text xml:space="preserve" text-anchor="start" x="1458.51" y="-85.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.signal_selector</text>
+</g>
+<!-- diagnostic.evaluation&#45;&gt;diagnostic.evaluation.signal_selector -->
+<g id="edge11" class="edge">
+<title>diagnostic.evaluation-&gt;diagnostic.evaluation.signal_selector</title>
+<path fill="none" stroke="black" d="M1900.8,-30.72C1839.13,-41.32 1747.11,-57.15 1674.51,-69.64"/>
+<polygon fill="black" stroke="black" points="1664.69,-71.32 1673.79,-65.19 1668.42,-70.68 1674.55,-69.63 1674.55,-69.63 1674.55,-69.63 1668.42,-70.68 1675.31,-74.06 1664.69,-71.32"/>
+</g>
+<!-- diagnostic.evaluation.stat_registry -->
+<g id="node41" class="node">
+<title>diagnostic.evaluation.stat_registry</title>
+<polygon fill="none" stroke="black" points="1856.95,-252 1648.89,-252 1648.89,-216 1856.95,-216 1856.95,-252"/>
+<text xml:space="preserve" text-anchor="start" x="1656.89" y="-229.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.stat_registry</text>
+</g>
+<!-- diagnostic.evaluation&#45;&gt;diagnostic.evaluation.stat_registry -->
+<g id="edge12" class="edge">
+<title>diagnostic.evaluation-&gt;diagnostic.evaluation.stat_registry</title>
+<path fill="none" stroke="black" d="M1900.77,-20.03C1679.02,-23.69 990.38,-37.8 957.92,-72 946.91,-83.61 947.52,-95.84 957.92,-108 1001.55,-159.02 1427.73,-203.89 1637.48,-223.08"/>
+<polygon fill="black" stroke="black" points="1647.32,-223.98 1636.95,-227.55 1643.55,-223.63 1637.36,-223.07 1637.36,-223.07 1637.36,-223.07 1643.55,-223.63 1637.77,-218.59 1647.32,-223.98"/>
+</g>
+<!-- diagnostic.evaluation.trade_analysis -->
+<g id="node61" class="node">
+<title>diagnostic.evaluation.trade_analysis</title>
+<polygon fill="none" stroke="black" points="1947.39,-108 1728.45,-108 1728.45,-72 1947.39,-72 1947.39,-108"/>
+<text xml:space="preserve" text-anchor="start" x="1736.45" y="-85.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_analysis</text>
+</g>
+<!-- diagnostic.evaluation&#45;&gt;diagnostic.evaluation.trade_analysis -->
+<g id="edge13" class="edge">
+<title>diagnostic.evaluation-&gt;diagnostic.evaluation.trade_analysis</title>
+<path fill="none" stroke="black" d="M1936.2,-36.48C1919.19,-45.57 1898.21,-56.78 1880.01,-66.51"/>
+<polygon fill="black" stroke="black" points="1871.3,-71.17 1878,-62.48 1874.63,-69.38 1880.12,-66.45 1880.12,-66.45 1880.12,-66.45 1874.63,-69.38 1882.24,-70.42 1871.3,-71.17"/>
+</g>
+<!-- diagnostic.evaluation.trade_shap_diagnostics -->
+<g id="node90" class="node">
+<title>diagnostic.evaluation.trade_shap_diagnostics</title>
+<polygon fill="none" stroke="black" points="2234.67,-108 1965.18,-108 1965.18,-72 2234.67,-72 2234.67,-108"/>
+<text xml:space="preserve" text-anchor="start" x="1973.18" y="-85.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_shap_diagnostics</text>
+</g>
+<!-- diagnostic.evaluation&#45;&gt;diagnostic.evaluation.trade_shap_diagnostics -->
+<g id="edge14" class="edge">
+<title>diagnostic.evaluation-&gt;diagnostic.evaluation.trade_shap_diagnostics</title>
+<path fill="none" stroke="black" d="M2001.64,-36.48C2018.65,-45.57 2039.63,-56.78 2057.83,-66.51"/>
+<polygon fill="black" stroke="black" points="2066.54,-71.17 2055.6,-70.42 2063.21,-69.38 2057.72,-66.45 2057.72,-66.45 2057.72,-66.45 2063.21,-69.38 2059.85,-62.48 2066.54,-71.17"/>
+</g>
+<!-- diagnostic.evaluation.uncertainty -->
+<g id="node91" class="node">
+<title>diagnostic.evaluation.uncertainty</title>
+<polygon fill="none" stroke="black" points="2454.83,-108 2253.01,-108 2253.01,-72 2454.83,-72 2454.83,-108"/>
+<text xml:space="preserve" text-anchor="start" x="2261.01" y="-85.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.uncertainty</text>
+</g>
+<!-- diagnostic.evaluation&#45;&gt;diagnostic.evaluation.uncertainty -->
+<g id="edge15" class="edge">
+<title>diagnostic.evaluation-&gt;diagnostic.evaluation.uncertainty</title>
+<path fill="none" stroke="black" d="M2036.86,-31.35C2095.06,-41.93 2179.87,-57.35 2247.13,-69.58"/>
+<polygon fill="black" stroke="black" points="2256.57,-71.3 2245.93,-73.94 2252.85,-70.62 2246.73,-69.51 2246.73,-69.51 2246.73,-69.51 2252.85,-70.62 2247.54,-65.08 2256.57,-71.3"/>
+</g>
+<!-- diagnostic.evaluation.validated_cv -->
+<g id="node92" class="node">
+<title>diagnostic.evaluation.validated_cv</title>
+<polygon fill="none" stroke="black" points="2683.11,-108 2472.73,-108 2472.73,-72 2683.11,-72 2683.11,-108"/>
+<text xml:space="preserve" text-anchor="start" x="2480.73" y="-85.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.validated_cv</text>
+</g>
+<!-- diagnostic.evaluation&#45;&gt;diagnostic.evaluation.validated_cv -->
+<g id="edge16" class="edge">
+<title>diagnostic.evaluation-&gt;diagnostic.evaluation.validated_cv</title>
+<path fill="none" stroke="black" d="M2037.08,-25.4C2130.48,-34.37 2303.75,-51.71 2461.51,-71.72"/>
+<polygon fill="black" stroke="black" points="2471.15,-72.95 2460.66,-76.15 2467.4,-72.47 2461.23,-71.68 2461.23,-71.68 2461.23,-71.68 2467.4,-72.47 2461.8,-67.22 2471.15,-72.95"/>
+</g>
+<!-- diagnostic.evaluation.autocorrelation -->
+<g id="node2" class="node">
+<title>diagnostic.evaluation.autocorrelation</title>
+<polygon fill="none" stroke="black" points="443.72,-180 220.12,-180 220.12,-144 443.72,-144 443.72,-180"/>
+<text xml:space="preserve" text-anchor="start" x="228.12" y="-157.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.autocorrelation</text>
+</g>
+<!-- diagnostic.evaluation.binary_metrics -->
+<g id="node4" class="node">
+<title>diagnostic.evaluation.binary_metrics</title>
+<polygon fill="none" stroke="black" points="4228.33,-108 4005.51,-108 4005.51,-72 4228.33,-72 4228.33,-108"/>
+<text xml:space="preserve" text-anchor="start" x="4013.51" y="-85.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.binary_metrics</text>
+</g>
+<!-- diagnostic.evaluation.dashboard&#45;&gt;diagnostic.evaluation.framework -->
+<g id="edge81" class="edge">
+<title>diagnostic.evaluation.dashboard-&gt;diagnostic.evaluation.framework</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M3153.45,-105.81C3147.18,-106.62 3140.96,-107.36 3134.92,-108 2825.19,-140.68 2458.01,-153.73 2277.45,-158.51"/>
+<polygon fill="black" stroke="black" points="2267.58,-158.77 2277.46,-154.01 2271.36,-158.67 2277.57,-158.5 2277.57,-158.5 2277.57,-158.5 2271.36,-158.67 2277.69,-163 2267.58,-158.77"/>
+</g>
+<!-- diagnostic.evaluation.themes -->
+<g id="node59" class="node">
+<title>diagnostic.evaluation.themes</title>
+<polygon fill="none" stroke="black" points="3166.18,-180 2987.67,-180 2987.67,-144 3166.18,-144 3166.18,-180"/>
+<text xml:space="preserve" text-anchor="start" x="2995.67" y="-157.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.themes</text>
+</g>
+<!-- diagnostic.evaluation.dashboard&#45;&gt;diagnostic.evaluation.themes -->
+<g id="edge17" class="edge">
+<title>diagnostic.evaluation.dashboard-&gt;diagnostic.evaluation.themes</title>
+<path fill="none" stroke="black" d="M3208.21,-108.48C3184.74,-117.87 3155.6,-129.53 3130.74,-139.47"/>
+<polygon fill="black" stroke="black" points="3121.51,-143.17 3129.12,-135.27 3125.02,-141.76 3130.79,-139.45 3130.79,-139.45 3130.79,-139.45 3125.02,-141.76 3132.46,-143.63 3121.51,-143.17"/>
+</g>
+<!-- diagnostic.evaluation.visualization -->
+<g id="node93" class="node">
+<title>diagnostic.evaluation.visualization</title>
+<polygon fill="none" stroke="black" points="2557.12,-252 2346.72,-252 2346.72,-216 2557.12,-216 2557.12,-252"/>
+<text xml:space="preserve" text-anchor="start" x="2354.72" y="-229.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.visualization</text>
+</g>
+<!-- diagnostic.evaluation.dashboard&#45;&gt;diagnostic.evaluation.visualization -->
+<g id="edge18" class="edge">
+<title>diagnostic.evaluation.dashboard-&gt;diagnostic.evaluation.visualization</title>
+<path fill="none" stroke="black" d="M3153.42,-108.48C3003.23,-135.14 2717.95,-185.78 2561.44,-213.56"/>
+<polygon fill="black" stroke="black" points="2551.59,-215.31 2560.65,-209.13 2555.32,-214.65 2561.44,-213.56 2561.44,-213.56 2561.44,-213.56 2555.32,-214.65 2562.22,-217.99 2551.59,-215.31"/>
+</g>
+<!-- diagnostic.evaluation.diagnostic_plots -->
+<g id="node7" class="node">
+<title>diagnostic.evaluation.diagnostic_plots</title>
+<polygon fill="none" stroke="black" points="4487.23,-36 4256.61,-36 4256.61,0 4487.23,0 4487.23,-36"/>
+<text xml:space="preserve" text-anchor="start" x="4264.61" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.diagnostic_plots</text>
+</g>
+<!-- diagnostic.evaluation.distribution -->
+<g id="node8" class="node">
+<title>diagnostic.evaluation.distribution</title>
+<polygon fill="none" stroke="black" points="665.63,-180 462.21,-180 462.21,-144 665.63,-144 665.63,-180"/>
+<text xml:space="preserve" text-anchor="start" x="470.21" y="-157.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.distribution</text>
+</g>
+<!-- diagnostic.evaluation.distribution.moments -->
+<g id="node9" class="node">
+<title>diagnostic.evaluation.distribution.moments</title>
+<polygon fill="none" stroke="black" points="4763.04,-36 4504.8,-36 4504.8,0 4763.04,0 4763.04,-36"/>
+<text xml:space="preserve" text-anchor="start" x="4512.8" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.distribution.moments</text>
+</g>
+<!-- diagnostic.evaluation.distribution.tails -->
+<g id="node10" class="node">
+<title>diagnostic.evaluation.distribution.tails</title>
+<polygon fill="none" stroke="black" points="5011.04,-36 4780.8,-36 4780.8,0 5011.04,0 5011.04,-36"/>
+<text xml:space="preserve" text-anchor="start" x="4788.8" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.distribution.tails</text>
+</g>
+<!-- diagnostic.evaluation.distribution.tests -->
+<g id="node11" class="node">
+<title>diagnostic.evaluation.distribution.tests</title>
+<polygon fill="none" stroke="black" points="5260.82,-36 5029.02,-36 5029.02,0 5260.82,0 5260.82,-36"/>
+<text xml:space="preserve" text-anchor="start" x="5037.02" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.distribution.tests</text>
+</g>
+<!-- diagnostic.evaluation.drift -->
+<g id="node12" class="node">
+<title>diagnostic.evaluation.drift</title>
+<polygon fill="none" stroke="black" points="5441.4,-36 5278.44,-36 5278.44,0 5441.4,0 5441.4,-36"/>
+<text xml:space="preserve" text-anchor="start" x="5286.44" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.drift</text>
+</g>
+<!-- diagnostic.evaluation.drift.analysis -->
+<g id="node13" class="node">
+<title>diagnostic.evaluation.drift.analysis</title>
+<polygon fill="none" stroke="black" points="5670.7,-36 5459.14,-36 5459.14,0 5670.7,0 5670.7,-36"/>
+<text xml:space="preserve" text-anchor="start" x="5467.14" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.drift.analysis</text>
+</g>
+<!-- diagnostic.evaluation.drift.domain_classifier -->
+<g id="node14" class="node">
+<title>diagnostic.evaluation.drift.domain_classifier</title>
+<polygon fill="none" stroke="black" points="5954.91,-36 5688.93,-36 5688.93,0 5954.91,0 5954.91,-36"/>
+<text xml:space="preserve" text-anchor="start" x="5696.93" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.drift.domain_classifier</text>
+</g>
+<!-- diagnostic.evaluation.drift.population_stability_index -->
+<g id="node15" class="node">
+<title>diagnostic.evaluation.drift.population_stability_index</title>
+<polygon fill="none" stroke="black" points="6289.2,-36 5972.64,-36 5972.64,0 6289.2,0 6289.2,-36"/>
+<text xml:space="preserve" text-anchor="start" x="5980.64" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.drift.population_stability_index</text>
+</g>
+<!-- diagnostic.evaluation.drift.wasserstein -->
+<g id="node16" class="node">
+<title>diagnostic.evaluation.drift.wasserstein</title>
+<polygon fill="none" stroke="black" points="6538.42,-36 6307.42,-36 6307.42,0 6538.42,0 6538.42,-36"/>
+<text xml:space="preserve" text-anchor="start" x="6315.42" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.drift.wasserstein</text>
+</g>
+<!-- diagnostic.evaluation.excursion -->
+<g id="node18" class="node">
+<title>diagnostic.evaluation.excursion</title>
+<polygon fill="none" stroke="black" points="6749.56,-36 6556.28,-36 6556.28,0 6749.56,0 6749.56,-36"/>
+<text xml:space="preserve" text-anchor="start" x="6564.28" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.excursion</text>
+</g>
+<!-- diagnostic.evaluation.factor.analysis -->
+<g id="node20" class="node">
+<title>diagnostic.evaluation.factor.analysis</title>
+<polygon fill="none" stroke="black" points="4183.97,-180 3963.87,-180 3963.87,-144 4183.97,-144 4183.97,-180"/>
+<text xml:space="preserve" text-anchor="start" x="3971.87" y="-157.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.factor.analysis</text>
+</g>
+<!-- diagnostic.evaluation.factor&#45;&gt;diagnostic.evaluation.factor.analysis -->
+<g id="edge19" class="edge">
+<title>diagnostic.evaluation.factor-&gt;diagnostic.evaluation.factor.analysis</title>
+<path fill="none" stroke="black" d="M3944.88,-108.48C3967.95,-117.87 3996.59,-129.53 4021.03,-139.47"/>
+<polygon fill="black" stroke="black" points="4030.08,-143.16 4019.12,-143.56 4026.58,-141.73 4020.82,-139.39 4020.82,-139.39 4020.82,-139.39 4026.58,-141.73 4022.52,-135.22 4030.08,-143.16"/>
+</g>
+<!-- diagnostic.evaluation.factor.attribution -->
+<g id="node21" class="node">
+<title>diagnostic.evaluation.factor.attribution</title>
+<polygon fill="none" stroke="black" points="4328.58,-252 4095.26,-252 4095.26,-216 4328.58,-216 4328.58,-252"/>
+<text xml:space="preserve" text-anchor="start" x="4103.26" y="-229.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.factor.attribution</text>
+</g>
+<!-- diagnostic.evaluation.factor&#45;&gt;diagnostic.evaluation.factor.attribution -->
+<g id="edge20" class="edge">
+<title>diagnostic.evaluation.factor-&gt;diagnostic.evaluation.factor.attribution</title>
+<path fill="none" stroke="black" d="M3987.87,-106.51C4073.52,-121.99 4192.45,-143.54 4192.92,-144 4208.87,-159.47 4213.03,-184.8 4213.54,-204.49"/>
+<polygon fill="black" stroke="black" points="4213.48,-214.37 4209.04,-204.35 4213.5,-210.59 4213.54,-204.37 4213.54,-204.37 4213.54,-204.37 4213.5,-210.59 4218.04,-204.4 4213.48,-214.37"/>
+</g>
+<!-- diagnostic.evaluation.factor.data -->
+<g id="node22" class="node">
+<title>diagnostic.evaluation.factor.data</title>
+<polygon fill="none" stroke="black" points="3697.08,-468 3498.76,-468 3498.76,-432 3697.08,-432 3697.08,-468"/>
+<text xml:space="preserve" text-anchor="start" x="3506.76" y="-445.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.factor.data</text>
+</g>
+<!-- diagnostic.evaluation.factor&#45;&gt;diagnostic.evaluation.factor.data -->
+<g id="edge21" class="edge">
+<title>diagnostic.evaluation.factor-&gt;diagnostic.evaluation.factor.data</title>
+<path fill="none" stroke="black" d="M3815.81,-99.34C3627.13,-118.78 3193.92,-170.24 3193.92,-233 3193.92,-233 3193.92,-233 3193.92,-307 3193.92,-358.73 3223.91,-370.52 3268.92,-396 3305.6,-416.77 3407.11,-431.06 3487.76,-439.53"/>
+<polygon fill="black" stroke="black" points="3497.28,-440.51 3486.87,-443.96 3493.52,-440.12 3487.33,-439.48 3487.33,-439.48 3487.33,-439.48 3493.52,-440.12 3487.8,-435.01 3497.28,-440.51"/>
+</g>
+<!-- diagnostic.evaluation.factor.kalman -->
+<g id="node23" class="node">
+<title>diagnostic.evaluation.factor.kalman</title>
+<polygon fill="none" stroke="black" points="3770.02,-324 3553.82,-324 3553.82,-288 3770.02,-288 3770.02,-324"/>
+<text xml:space="preserve" text-anchor="start" x="3561.82" y="-301.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.factor.kalman</text>
+</g>
+<!-- diagnostic.evaluation.factor&#45;&gt;diagnostic.evaluation.factor.kalman -->
+<g id="edge22" class="edge">
+<title>diagnostic.evaluation.factor-&gt;diagnostic.evaluation.factor.kalman</title>
+<path fill="none" stroke="black" d="M3851.07,-108.35C3802.61,-127.42 3730.98,-162.62 3688.92,-216 3675.18,-233.44 3668.41,-257.81 3665.09,-276.64"/>
+<polygon fill="black" stroke="black" points="3663.62,-286.34 3660.67,-275.77 3664.19,-282.6 3665.12,-276.45 3665.12,-276.45 3665.12,-276.45 3664.19,-282.6 3669.57,-277.13 3663.62,-286.34"/>
+</g>
+<!-- diagnostic.evaluation.factor.regularized -->
+<g id="node24" class="node">
+<title>diagnostic.evaluation.factor.regularized</title>
+<polygon fill="none" stroke="black" points="3535.9,-324 3297.94,-324 3297.94,-288 3535.9,-288 3535.9,-324"/>
+<text xml:space="preserve" text-anchor="start" x="3305.94" y="-301.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.factor.regularized</text>
+</g>
+<!-- diagnostic.evaluation.factor&#45;&gt;diagnostic.evaluation.factor.regularized -->
+<g id="edge23" class="edge">
+<title>diagnostic.evaluation.factor-&gt;diagnostic.evaluation.factor.regularized</title>
+<path fill="none" stroke="black" d="M3815.99,-91.64C3749.45,-95.28 3656.67,-107.4 3583.92,-144 3519.41,-176.45 3463.34,-242.43 3435.54,-279.05"/>
+<polygon fill="black" stroke="black" points="3429.82,-286.71 3432.19,-276 3432.08,-283.68 3435.8,-278.69 3435.8,-278.69 3435.8,-278.69 3432.08,-283.68 3439.41,-281.39 3429.82,-286.71"/>
+</g>
+<!-- diagnostic.evaluation.factor.results -->
+<g id="node25" class="node">
+<title>diagnostic.evaluation.factor.results</title>
+<polygon fill="none" stroke="black" points="4335.7,-468 4124.15,-468 4124.15,-432 4335.7,-432 4335.7,-468"/>
+<text xml:space="preserve" text-anchor="start" x="4132.15" y="-445.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.factor.results</text>
+</g>
+<!-- diagnostic.evaluation.factor&#45;&gt;diagnostic.evaluation.factor.results -->
+<g id="edge24" class="edge">
+<title>diagnostic.evaluation.factor-&gt;diagnostic.evaluation.factor.results</title>
+<path fill="none" stroke="black" d="M3988.08,-106.81C3991.06,-107.23 3994.01,-107.63 3996.92,-108 4159.75,-128.78 4724.92,-68.85 4724.92,-233 4724.92,-233 4724.92,-233 4724.92,-307 4724.92,-385.28 4493.3,-422.91 4346.93,-438.88"/>
+<polygon fill="black" stroke="black" points="4337.32,-439.9 4346.79,-434.37 4341.08,-439.5 4347.27,-438.84 4347.27,-438.84 4347.27,-438.84 4341.08,-439.5 4347.74,-443.31 4337.32,-439.9"/>
+</g>
+<!-- diagnostic.evaluation.factor.risk -->
+<g id="node26" class="node">
+<title>diagnostic.evaluation.factor.risk</title>
+<polygon fill="none" stroke="black" points="4483.92,-324 4287.92,-324 4287.92,-288 4483.92,-288 4483.92,-324"/>
+<text xml:space="preserve" text-anchor="start" x="4295.92" y="-301.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.factor.risk</text>
+</g>
+<!-- diagnostic.evaluation.factor&#45;&gt;diagnostic.evaluation.factor.risk -->
+<g id="edge25" class="edge">
+<title>diagnostic.evaluation.factor-&gt;diagnostic.evaluation.factor.risk</title>
+<path fill="none" stroke="black" d="M3988.12,-106.48C3991.09,-107 3994.03,-107.5 3996.92,-108 4094.14,-124.69 4121.84,-114.36 4215.92,-144 4286.45,-166.22 4319.87,-158.14 4365.92,-216 4379.56,-233.14 4384.3,-257.73 4385.77,-276.73"/>
+<polygon fill="black" stroke="black" points="4386.26,-286.5 4381.27,-276.73 4386.07,-282.72 4385.76,-276.51 4385.76,-276.51 4385.76,-276.51 4386.07,-282.72 4390.26,-276.28 4386.26,-286.5"/>
+</g>
+<!-- diagnostic.evaluation.factor.rolling_model -->
+<g id="node27" class="node">
+<title>diagnostic.evaluation.factor.rolling_model</title>
+<polygon fill="none" stroke="black" points="4194.08,-324 3939.76,-324 3939.76,-288 4194.08,-288 4194.08,-324"/>
+<text xml:space="preserve" text-anchor="start" x="3947.76" y="-301.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.factor.rolling_model</text>
+</g>
+<!-- diagnostic.evaluation.factor&#45;&gt;diagnostic.evaluation.factor.rolling_model -->
+<g id="edge26" class="edge">
+<title>diagnostic.evaluation.factor-&gt;diagnostic.evaluation.factor.rolling_model</title>
+<path fill="none" stroke="black" d="M3910.95,-108.35C3920.82,-126.76 3937.56,-156.38 3954.92,-180 3982.05,-216.91 4018.1,-255.64 4041.89,-280.02"/>
+<polygon fill="black" stroke="black" points="4048.59,-286.85 4038.38,-282.87 4045.94,-284.15 4041.59,-279.72 4041.59,-279.72 4041.59,-279.72 4045.94,-284.15 4044.8,-276.56 4048.59,-286.85"/>
+</g>
+<!-- diagnostic.evaluation.factor.static_model -->
+<g id="node28" class="node">
+<title>diagnostic.evaluation.factor.static_model</title>
+<polygon fill="none" stroke="black" points="3948.19,-396 3701.65,-396 3701.65,-360 3948.19,-360 3948.19,-396"/>
+<text xml:space="preserve" text-anchor="start" x="3709.65" y="-373.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.factor.static_model</text>
+</g>
+<!-- diagnostic.evaluation.factor&#45;&gt;diagnostic.evaluation.factor.static_model -->
+<g id="edge27" class="edge">
+<title>diagnostic.evaluation.factor-&gt;diagnostic.evaluation.factor.static_model</title>
+<path fill="none" stroke="black" d="M3859.05,-108.42C3817.69,-127.82 3757.56,-163.54 3730.92,-216 3723.68,-230.27 3723.77,-237.69 3730.92,-252 3742.85,-275.85 3761.7,-267.64 3778.92,-288 3794.42,-306.32 3806.57,-330.73 3814.48,-349.36"/>
+<polygon fill="black" stroke="black" points="3818.18,-358.43 3810.24,-350.87 3816.75,-354.93 3814.41,-349.18 3814.41,-349.18 3814.41,-349.18 3816.75,-354.93 3818.57,-347.48 3818.18,-358.43"/>
+</g>
+<!-- diagnostic.evaluation.factor.timing -->
+<g id="node29" class="node">
+<title>diagnostic.evaluation.factor.timing</title>
+<polygon fill="none" stroke="black" points="3951.7,-252 3740.14,-252 3740.14,-216 3951.7,-216 3951.7,-252"/>
+<text xml:space="preserve" text-anchor="start" x="3748.14" y="-229.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.factor.timing</text>
+</g>
+<!-- diagnostic.evaluation.factor&#45;&gt;diagnostic.evaluation.factor.timing -->
+<g id="edge28" class="edge">
+<title>diagnostic.evaluation.factor-&gt;diagnostic.evaluation.factor.timing</title>
+<path fill="none" stroke="black" d="M3895.05,-108.41C3885.47,-132.71 3868,-177.03 3856.68,-205.73"/>
+<polygon fill="black" stroke="black" points="3853.12,-214.76 3852.6,-203.8 3854.5,-211.24 3856.78,-205.45 3856.78,-205.45 3856.78,-205.45 3854.5,-211.24 3860.97,-207.1 3853.12,-214.76"/>
+</g>
+<!-- diagnostic.evaluation.factor.validation -->
+<g id="node30" class="node">
+<title>diagnostic.evaluation.factor.validation</title>
+<polygon fill="none" stroke="black" points="4697.41,-252 4466.43,-252 4466.43,-216 4697.41,-216 4697.41,-252"/>
+<text xml:space="preserve" text-anchor="start" x="4474.43" y="-229.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.factor.validation</text>
+</g>
+<!-- diagnostic.evaluation.factor&#45;&gt;diagnostic.evaluation.factor.validation -->
+<g id="edge29" class="edge">
+<title>diagnostic.evaluation.factor-&gt;diagnostic.evaluation.factor.validation</title>
+<path fill="none" stroke="black" d="M3988.08,-106.77C3991.06,-107.2 3994.01,-107.61 3996.92,-108 4179.13,-132.21 4232.33,-93 4408.92,-144 4459.57,-158.63 4512.77,-188.51 4546.58,-209.6"/>
+<polygon fill="black" stroke="black" points="4554.98,-214.91 4544.12,-213.37 4551.78,-212.89 4546.53,-209.56 4546.53,-209.56 4546.53,-209.56 4551.78,-212.89 4548.94,-205.76 4554.98,-214.91"/>
+</g>
+<!-- diagnostic.evaluation.factor.analysis&#45;&gt;diagnostic.evaluation.factor.attribution -->
+<g id="edge30" class="edge">
+<title>diagnostic.evaluation.factor.analysis-&gt;diagnostic.evaluation.factor.attribution</title>
+<path fill="none" stroke="black" d="M4108.39,-180.48C4126.47,-189.66 4148.82,-200.99 4168.12,-210.78"/>
+<polygon fill="black" stroke="black" points="4176.81,-215.19 4165.85,-214.68 4173.43,-213.48 4167.89,-210.66 4167.89,-210.66 4167.89,-210.66 4173.43,-213.48 4169.92,-206.65 4176.81,-215.19"/>
+</g>
+<!-- diagnostic.evaluation.factor.analysis&#45;&gt;diagnostic.evaluation.factor.data -->
+<g id="edge31" class="edge">
+<title>diagnostic.evaluation.factor.analysis-&gt;diagnostic.evaluation.factor.data</title>
+<path fill="none" stroke="black" d="M3963.64,-163.06C3764.05,-165.78 3355.45,-184.23 3267.92,-288 3246.84,-312.99 3282.2,-388.4 3290.92,-396 3319.99,-421.3 3411.81,-434.86 3487.52,-441.9"/>
+<polygon fill="black" stroke="black" points="3497.35,-442.79 3486.99,-446.37 3493.59,-442.45 3487.39,-441.89 3487.39,-441.89 3487.39,-441.89 3493.59,-442.45 3487.79,-437.41 3497.35,-442.79"/>
+</g>
+<!-- diagnostic.evaluation.factor.analysis&#45;&gt;diagnostic.evaluation.factor.kalman -->
+<g id="edge32" class="edge">
+<title>diagnostic.evaluation.factor.analysis-&gt;diagnostic.evaluation.factor.kalman</title>
+<path fill="none" stroke="black" d="M3963.66,-171.18C3878.71,-179.1 3769.47,-193.29 3730.92,-216 3706.28,-230.52 3687.27,-257.5 3675.5,-277.97"/>
+<polygon fill="black" stroke="black" points="3670.75,-286.62 3671.62,-275.69 3672.57,-283.31 3675.56,-277.86 3675.56,-277.86 3675.56,-277.86 3672.57,-283.31 3679.51,-280.02 3670.75,-286.62"/>
+</g>
+<!-- diagnostic.evaluation.factor.analysis&#45;&gt;diagnostic.evaluation.factor.results -->
+<g id="edge33" class="edge">
+<title>diagnostic.evaluation.factor.analysis-&gt;diagnostic.evaluation.factor.results</title>
+<path fill="none" stroke="black" d="M4184.18,-175.76C4239.61,-183.98 4307.28,-196.82 4365.92,-216 4383.3,-221.69 4504.22,-272.5 4513.92,-288 4541.5,-332.08 4511.39,-365.99 4468.92,-396 4433.55,-420.99 4388.48,-434.49 4347.02,-441.68"/>
+<polygon fill="black" stroke="black" points="4337.21,-443.26 4346.36,-437.22 4340.94,-442.66 4347.08,-441.67 4347.08,-441.67 4347.08,-441.67 4340.94,-442.66 4347.8,-446.11 4337.21,-443.26"/>
+</g>
+<!-- diagnostic.evaluation.factor.analysis&#45;&gt;diagnostic.evaluation.factor.risk -->
+<g id="edge34" class="edge">
+<title>diagnostic.evaluation.factor.analysis-&gt;diagnostic.evaluation.factor.risk</title>
+<path fill="none" stroke="black" d="M4184.38,-175.64C4245.28,-184.44 4313.4,-197.85 4337.92,-216 4358.16,-230.98 4370.79,-257.11 4377.98,-277.2"/>
+<polygon fill="black" stroke="black" points="4381.05,-286.47 4373.63,-278.39 4379.86,-282.88 4377.91,-276.98 4377.91,-276.98 4377.91,-276.98 4379.86,-282.88 4382.18,-275.56 4381.05,-286.47"/>
+</g>
+<!-- diagnostic.evaluation.factor.analysis&#45;&gt;diagnostic.evaluation.factor.rolling_model -->
+<g id="edge35" class="edge">
+<title>diagnostic.evaluation.factor.analysis-&gt;diagnostic.evaluation.factor.rolling_model</title>
+<path fill="none" stroke="black" d="M4073.06,-180.41C4071.88,-204.5 4069.72,-248.25 4068.3,-276.97"/>
+<polygon fill="black" stroke="black" points="4067.82,-286.67 4063.82,-276.46 4068.01,-282.9 4068.32,-276.68 4068.32,-276.68 4068.32,-276.68 4068.01,-282.9 4072.81,-276.91 4067.82,-286.67"/>
+</g>
+<!-- diagnostic.evaluation.factor.analysis&#45;&gt;diagnostic.evaluation.factor.static_model -->
+<g id="edge36" class="edge">
+<title>diagnostic.evaluation.factor.analysis-&gt;diagnostic.evaluation.factor.static_model</title>
+<path fill="none" stroke="black" d="M4053.97,-180.15C4009.89,-218.03 3904.13,-308.92 3853.23,-352.67"/>
+<polygon fill="black" stroke="black" points="3845.9,-358.97 3850.55,-349.04 3848.76,-356.51 3853.48,-352.46 3853.48,-352.46 3853.48,-352.46 3848.76,-356.51 3856.41,-355.87 3845.9,-358.97"/>
+</g>
+<!-- diagnostic.evaluation.factor.analysis&#45;&gt;diagnostic.evaluation.factor.timing -->
+<g id="edge37" class="edge">
+<title>diagnostic.evaluation.factor.analysis-&gt;diagnostic.evaluation.factor.timing</title>
+<path fill="none" stroke="black" d="M4016.98,-180.48C3985.44,-190.17 3946.05,-202.26 3913.02,-212.4"/>
+<polygon fill="black" stroke="black" points="3903.7,-215.26 3911.94,-208.02 3907.32,-214.15 3913.26,-212.33 3913.26,-212.33 3913.26,-212.33 3907.32,-214.15 3914.58,-216.63 3903.7,-215.26"/>
+</g>
+<!-- diagnostic.evaluation.factor.analysis&#45;&gt;diagnostic.evaluation.factor.validation -->
+<g id="edge38" class="edge">
+<title>diagnostic.evaluation.factor.analysis-&gt;diagnostic.evaluation.factor.validation</title>
+<path fill="none" stroke="black" d="M4184.46,-178.23C4264.21,-189.22 4372.04,-204.08 4455.26,-215.55"/>
+<polygon fill="black" stroke="black" points="4465.11,-216.9 4454.59,-220 4461.36,-216.39 4455.2,-215.54 4455.2,-215.54 4455.2,-215.54 4461.36,-216.39 4455.82,-211.08 4465.11,-216.9"/>
+</g>
+<!-- diagnostic.evaluation.factor.attribution&#45;&gt;diagnostic.evaluation.factor.data -->
+<g id="edge39" class="edge">
+<title>diagnostic.evaluation.factor.attribution-&gt;diagnostic.evaluation.factor.data</title>
+<path fill="none" stroke="black" d="M4220.83,-252.17C4229.49,-271.5 4239.27,-302.97 4223.92,-324 4164.32,-405.65 3871.76,-434.41 3708.53,-444.19"/>
+<polygon fill="black" stroke="black" points="3698.71,-444.77 3708.43,-439.69 3702.48,-444.55 3708.69,-444.18 3708.69,-444.18 3708.69,-444.18 3702.48,-444.55 3708.95,-448.68 3698.71,-444.77"/>
+</g>
+<!-- diagnostic.evaluation.factor.attribution&#45;&gt;diagnostic.evaluation.factor.results -->
+<g id="edge40" class="edge">
+<title>diagnostic.evaluation.factor.attribution-&gt;diagnostic.evaluation.factor.results</title>
+<path fill="none" stroke="black" d="M4328.84,-242.27C4396.26,-249.17 4471.77,-262.49 4492.92,-288 4549.81,-356.63 4421.44,-404.09 4324.73,-428.89"/>
+<polygon fill="black" stroke="black" points="4315.18,-431.29 4323.78,-424.49 4318.85,-430.37 4324.88,-428.85 4324.88,-428.85 4324.88,-428.85 4318.85,-430.37 4325.97,-433.22 4315.18,-431.29"/>
+</g>
+<!-- diagnostic.evaluation.factor.attribution&#45;&gt;diagnostic.evaluation.factor.rolling_model -->
+<g id="edge41" class="edge">
+<title>diagnostic.evaluation.factor.attribution-&gt;diagnostic.evaluation.factor.rolling_model</title>
+<path fill="none" stroke="black" d="M4175.71,-252.48C4156.69,-261.66 4133.19,-273.01 4112.9,-282.8"/>
+<polygon fill="black" stroke="black" points="4104.02,-287.09 4111.07,-278.69 4107.43,-285.44 4113.03,-282.74 4113.03,-282.74 4113.03,-282.74 4107.43,-285.44 4114.99,-286.79 4104.02,-287.09"/>
+</g>
+<!-- diagnostic.evaluation.factor.attribution&#45;&gt;diagnostic.evaluation.factor.static_model -->
+<g id="edge42" class="edge">
+<title>diagnostic.evaluation.factor.attribution-&gt;diagnostic.evaluation.factor.static_model</title>
+<path fill="none" stroke="black" d="M4215.81,-252.3C4219.21,-272.36 4221.12,-305.09 4202.92,-324 4169.83,-358.39 4054.3,-370.86 3959.58,-375.19"/>
+<polygon fill="black" stroke="black" points="3949.65,-375.61 3959.45,-370.69 3953.43,-375.45 3959.64,-375.19 3959.64,-375.19 3959.64,-375.19 3953.43,-375.45 3959.83,-379.68 3949.65,-375.61"/>
+</g>
+<!-- diagnostic.evaluation.factor.kalman&#45;&gt;diagnostic.evaluation.factor.data -->
+<g id="edge43" class="edge">
+<title>diagnostic.evaluation.factor.kalman-&gt;diagnostic.evaluation.factor.data</title>
+<path fill="none" stroke="black" d="M3654.07,-324.41C3643.12,-348.71 3623.15,-393.03 3610.21,-421.73"/>
+<polygon fill="black" stroke="black" points="3606.13,-430.78 3606.14,-419.81 3607.69,-427.33 3610.24,-421.66 3610.24,-421.66 3610.24,-421.66 3607.69,-427.33 3614.35,-423.51 3606.13,-430.78"/>
+</g>
+<!-- diagnostic.evaluation.factor.kalman&#45;&gt;diagnostic.evaluation.factor.results -->
+<g id="edge44" class="edge">
+<title>diagnostic.evaluation.factor.kalman-&gt;diagnostic.evaluation.factor.results</title>
+<path fill="none" stroke="black" d="M3662.63,-324.2C3664.49,-344.8 3670.94,-378.69 3692.92,-396 3725.17,-421.39 3964.89,-436.85 4112.94,-444.08"/>
+<polygon fill="black" stroke="black" points="4122.66,-444.55 4112.45,-448.57 4118.88,-444.37 4112.67,-444.07 4112.67,-444.07 4112.67,-444.07 4118.88,-444.37 4112.89,-439.58 4122.66,-444.55"/>
+</g>
+<!-- diagnostic.evaluation.factor.kalman&#45;&gt;diagnostic.evaluation.factor.static_model -->
+<g id="edge45" class="edge">
+<title>diagnostic.evaluation.factor.kalman-&gt;diagnostic.evaluation.factor.static_model</title>
+<path fill="none" stroke="black" d="M3702.63,-324.48C3724.3,-333.79 3751.15,-345.32 3774.17,-355.21"/>
+<polygon fill="black" stroke="black" points="3783.33,-359.14 3772.36,-359.33 3779.85,-357.65 3774.14,-355.19 3774.14,-355.19 3774.14,-355.19 3779.85,-357.65 3775.91,-351.06 3783.33,-359.14"/>
+</g>
+<!-- diagnostic.evaluation.factor.regularized&#45;&gt;diagnostic.evaluation.factor.data -->
+<g id="edge46" class="edge">
+<title>diagnostic.evaluation.factor.regularized-&gt;diagnostic.evaluation.factor.data</title>
+<path fill="none" stroke="black" d="M3439.12,-324.41C3471.23,-349.6 3530.77,-396.32 3567.12,-424.83"/>
+<polygon fill="black" stroke="black" points="3574.87,-430.92 3564.22,-428.28 3571.89,-428.58 3567,-424.74 3567,-424.74 3567,-424.74 3571.89,-428.58 3569.78,-421.2 3574.87,-430.92"/>
+</g>
+<!-- diagnostic.evaluation.factor.regularized&#45;&gt;diagnostic.evaluation.factor.results -->
+<g id="edge47" class="edge">
+<title>diagnostic.evaluation.factor.regularized-&gt;diagnostic.evaluation.factor.results</title>
+<path fill="none" stroke="black" d="M3456.12,-324.47C3504.43,-345.19 3589.51,-379.03 3665.92,-396 3817.99,-429.76 3997.79,-442.04 4112.79,-446.49"/>
+<polygon fill="black" stroke="black" points="4122.5,-446.85 4112.33,-450.97 4118.72,-446.71 4112.5,-446.48 4112.5,-446.48 4112.5,-446.48 4118.72,-446.71 4112.67,-441.98 4122.5,-446.85"/>
+</g>
+<!-- diagnostic.evaluation.factor.regularized&#45;&gt;diagnostic.evaluation.factor.static_model -->
+<g id="edge48" class="edge">
+<title>diagnostic.evaluation.factor.regularized-&gt;diagnostic.evaluation.factor.static_model</title>
+<path fill="none" stroke="black" d="M3518.82,-324.48C3577.72,-334.59 3651.91,-347.32 3712.5,-357.71"/>
+<polygon fill="black" stroke="black" points="3722.06,-359.35 3711.44,-362.1 3718.33,-358.71 3712.2,-357.66 3712.2,-357.66 3712.2,-357.66 3718.33,-358.71 3712.96,-353.23 3722.06,-359.35"/>
+</g>
+<!-- diagnostic.evaluation.factor.risk&#45;&gt;diagnostic.evaluation.factor.data -->
+<g id="edge49" class="edge">
+<title>diagnostic.evaluation.factor.risk-&gt;diagnostic.evaluation.factor.data</title>
+<path fill="none" stroke="black" d="M4370.5,-324.41C4350.57,-345.56 4313.67,-380.36 4273.92,-396 4174,-435.32 3873.19,-445.51 3708.56,-448.13"/>
+<polygon fill="black" stroke="black" points="3698.65,-448.28 3708.58,-443.62 3702.43,-448.22 3708.64,-448.12 3708.64,-448.12 3708.64,-448.12 3702.43,-448.22 3708.71,-452.62 3698.65,-448.28"/>
+</g>
+<!-- diagnostic.evaluation.factor.risk&#45;&gt;diagnostic.evaluation.factor.results -->
+<g id="edge50" class="edge">
+<title>diagnostic.evaluation.factor.risk-&gt;diagnostic.evaluation.factor.results</title>
+<path fill="none" stroke="black" d="M4379.99,-324.4C4372.57,-343.96 4358.2,-375.63 4336.92,-396 4323.72,-408.64 4306.91,-418.87 4290.55,-426.84"/>
+<polygon fill="black" stroke="black" points="4281.56,-431 4288.75,-422.71 4285,-429.41 4290.64,-426.8 4290.64,-426.8 4290.64,-426.8 4285,-429.41 4292.53,-430.88 4281.56,-431"/>
+</g>
+<!-- diagnostic.evaluation.factor.risk&#45;&gt;diagnostic.evaluation.factor.static_model -->
+<g id="edge51" class="edge">
+<title>diagnostic.evaluation.factor.risk-&gt;diagnostic.evaluation.factor.static_model</title>
+<path fill="none" stroke="black" d="M4287.56,-319.27C4196.53,-330.63 4060.4,-347.62 3959.35,-360.23"/>
+<polygon fill="black" stroke="black" points="3949.66,-361.44 3959.02,-355.73 3953.41,-360.97 3959.58,-360.2 3959.58,-360.2 3959.58,-360.2 3953.41,-360.97 3960.14,-364.66 3949.66,-361.44"/>
+</g>
+<!-- diagnostic.evaluation.factor.rolling_model&#45;&gt;diagnostic.evaluation.factor.data -->
+<g id="edge52" class="edge">
+<title>diagnostic.evaluation.factor.rolling_model-&gt;diagnostic.evaluation.factor.data</title>
+<path fill="none" stroke="black" d="M4051.32,-324.34C4031.55,-345.08 3995.39,-379.12 3956.92,-396 3878.31,-430.49 3781.68,-443.28 3708.48,-447.7"/>
+<polygon fill="black" stroke="black" points="3698.62,-448.25 3708.35,-443.2 3702.39,-448.04 3708.6,-447.69 3708.6,-447.69 3708.6,-447.69 3702.39,-448.04 3708.85,-452.18 3698.62,-448.25"/>
+</g>
+<!-- diagnostic.evaluation.factor.rolling_model&#45;&gt;diagnostic.evaluation.factor.results -->
+<g id="edge53" class="edge">
+<title>diagnostic.evaluation.factor.rolling_model-&gt;diagnostic.evaluation.factor.results</title>
+<path fill="none" stroke="black" d="M4086.91,-324.41C4115.7,-349.5 4168.99,-395.92 4201.76,-424.47"/>
+<polygon fill="black" stroke="black" points="4209.11,-430.87 4198.61,-427.69 4206.26,-428.38 4201.57,-424.3 4201.57,-424.3 4201.57,-424.3 4206.26,-428.38 4204.52,-420.91 4209.11,-430.87"/>
+</g>
+<!-- diagnostic.evaluation.factor.rolling_model&#45;&gt;diagnostic.evaluation.factor.static_model -->
+<g id="edge54" class="edge">
+<title>diagnostic.evaluation.factor.rolling_model-&gt;diagnostic.evaluation.factor.static_model</title>
+<path fill="none" stroke="black" d="M4006.48,-324.48C3972.86,-334.21 3930.83,-346.36 3895.68,-356.53"/>
+<polygon fill="black" stroke="black" points="3886.18,-359.28 3894.54,-352.18 3889.82,-358.23 3895.79,-356.5 3895.79,-356.5 3895.79,-356.5 3889.82,-358.23 3897.04,-360.82 3886.18,-359.28"/>
+</g>
+<!-- diagnostic.evaluation.factor.static_model&#45;&gt;diagnostic.evaluation.factor.data -->
+<g id="edge55" class="edge">
+<title>diagnostic.evaluation.factor.static_model-&gt;diagnostic.evaluation.factor.data</title>
+<path fill="none" stroke="black" d="M3768.22,-396.48C3736.82,-406.17 3697.61,-418.26 3664.72,-428.4"/>
+<polygon fill="black" stroke="black" points="3655.45,-431.26 3663.68,-424.01 3659.07,-430.14 3665.01,-428.31 3665.01,-428.31 3665.01,-428.31 3659.07,-430.14 3666.33,-432.61 3655.45,-431.26"/>
+</g>
+<!-- diagnostic.evaluation.factor.static_model&#45;&gt;diagnostic.evaluation.factor.results -->
+<g id="edge56" class="edge">
+<title>diagnostic.evaluation.factor.static_model-&gt;diagnostic.evaluation.factor.results</title>
+<path fill="none" stroke="black" d="M3926.07,-396.48C3984.54,-406.59 4058.18,-419.32 4118.32,-429.71"/>
+<polygon fill="black" stroke="black" points="4127.8,-431.35 4117.18,-434.08 4124.08,-430.71 4117.95,-429.65 4117.95,-429.65 4117.95,-429.65 4124.08,-430.71 4118.72,-425.21 4127.8,-431.35"/>
+</g>
+<!-- diagnostic.evaluation.factor.timing&#45;&gt;diagnostic.evaluation.factor.data -->
+<g id="edge57" class="edge">
+<title>diagnostic.evaluation.factor.timing-&gt;diagnostic.evaluation.factor.data</title>
+<path fill="none" stroke="black" d="M3739.71,-246.68C3722.41,-248.51 3704.67,-250.34 3687.92,-252 3643.62,-256.38 3318.95,-255.14 3288.92,-288 3220.73,-362.62 3373.23,-408.42 3487.36,-431.24"/>
+<polygon fill="black" stroke="black" points="3497.08,-433.14 3486.4,-435.63 3493.37,-432.41 3487.27,-431.22 3487.27,-431.22 3487.27,-431.22 3493.37,-432.41 3488.13,-426.8 3497.08,-433.14"/>
+</g>
+<!-- diagnostic.evaluation.factor.timing&#45;&gt;diagnostic.evaluation.factor.results -->
+<g id="edge58" class="edge">
+<title>diagnostic.evaluation.factor.timing-&gt;diagnostic.evaluation.factor.results</title>
+<path fill="none" stroke="black" d="M3858.94,-252.46C3874.3,-272.07 3901.52,-303.79 3930.92,-324 4001.71,-372.66 4094.4,-407.73 4157.7,-428.13"/>
+<polygon fill="black" stroke="black" points="4167.22,-431.15 4156.33,-432.41 4163.62,-430 4157.69,-428.12 4157.69,-428.12 4157.69,-428.12 4163.62,-430 4159.05,-423.83 4167.22,-431.15"/>
+</g>
+<!-- diagnostic.evaluation.factor.timing&#45;&gt;diagnostic.evaluation.factor.rolling_model -->
+<g id="edge59" class="edge">
+<title>diagnostic.evaluation.factor.timing-&gt;diagnostic.evaluation.factor.rolling_model</title>
+<path fill="none" stroke="black" d="M3901.12,-252.48C3931.56,-262.12 3969.54,-274.16 4001.47,-284.27"/>
+<polygon fill="black" stroke="black" points="4010.88,-287.25 3999.99,-288.52 4007.28,-286.11 4001.35,-284.23 4001.35,-284.23 4001.35,-284.23 4007.28,-286.11 4002.71,-279.94 4010.88,-287.25"/>
+</g>
+<!-- diagnostic.evaluation.factor.timing&#45;&gt;diagnostic.evaluation.factor.static_model -->
+<g id="edge60" class="edge">
+<title>diagnostic.evaluation.factor.timing-&gt;diagnostic.evaluation.factor.static_model</title>
+<path fill="none" stroke="black" d="M3843.35,-252.41C3839.78,-276.5 3833.31,-320.25 3829.07,-348.97"/>
+<polygon fill="black" stroke="black" points="3827.63,-358.68 3824.64,-348.13 3828.18,-354.94 3829.09,-348.79 3829.09,-348.79 3829.09,-348.79 3828.18,-354.94 3833.54,-349.45 3827.63,-358.68"/>
+</g>
+<!-- diagnostic.evaluation.factor.validation&#45;&gt;diagnostic.evaluation.factor.results -->
+<g id="edge61" class="edge">
+<title>diagnostic.evaluation.factor.validation-&gt;diagnostic.evaluation.factor.results</title>
+<path fill="none" stroke="black" d="M4586,-252.32C4592.6,-285.17 4601.41,-356.74 4563.92,-396 4534.52,-426.78 4431.29,-439.7 4347.28,-445.11"/>
+<polygon fill="black" stroke="black" points="4337.31,-445.72 4347.02,-440.62 4341.08,-445.49 4347.29,-445.11 4347.29,-445.11 4347.29,-445.11 4341.08,-445.49 4347.57,-449.6 4337.31,-445.72"/>
+</g>
+<!-- diagnostic.evaluation.feature_diagnostics&#45;&gt;diagnostic.evaluation.autocorrelation -->
+<g id="edge62" class="edge">
+<title>diagnostic.evaluation.feature_diagnostics-&gt;diagnostic.evaluation.autocorrelation</title>
+<path fill="none" stroke="black" d="M505.98,-108.48C473.88,-118.17 433.8,-130.26 400.19,-140.4"/>
+<polygon fill="black" stroke="black" points="390.7,-143.27 398.97,-136.07 394.32,-142.17 400.27,-140.38 400.27,-140.38 400.27,-140.38 394.32,-142.17 401.57,-144.69 390.7,-143.27"/>
+</g>
+<!-- diagnostic.evaluation.feature_diagnostics&#45;&gt;diagnostic.evaluation.distribution -->
+<g id="edge63" class="edge">
+<title>diagnostic.evaluation.feature_diagnostics-&gt;diagnostic.evaluation.distribution</title>
+<path fill="none" stroke="black" d="M563.92,-108.3C563.92,-115.68 563.92,-124.48 563.92,-132.75"/>
+<polygon fill="black" stroke="black" points="563.92,-142.68 559.42,-132.68 563.92,-138.9 563.92,-132.68 563.92,-132.68 563.92,-132.68 563.92,-138.9 568.42,-132.68 563.92,-142.68"/>
+</g>
+<!-- diagnostic.evaluation.stationarity -->
+<g id="node42" class="node">
+<title>diagnostic.evaluation.stationarity</title>
+<polygon fill="none" stroke="black" points="201.84,-180 0,-180 0,-144 201.84,-144 201.84,-180"/>
+<text xml:space="preserve" text-anchor="start" x="8" y="-157.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.stationarity</text>
+</g>
+<!-- diagnostic.evaluation.feature_diagnostics&#45;&gt;diagnostic.evaluation.stationarity -->
+<g id="edge64" class="edge">
+<title>diagnostic.evaluation.feature_diagnostics-&gt;diagnostic.evaluation.stationarity</title>
+<path fill="none" stroke="black" d="M446.64,-108.48C380.82,-118.32 296.89,-130.92 213.21,-143.65"/>
+<polygon fill="black" stroke="black" points="203.42,-145.15 212.63,-139.19 207.16,-144.58 213.3,-143.64 213.3,-143.64 213.3,-143.64 207.16,-144.58 213.98,-148.09 203.42,-145.15"/>
+</g>
+<!-- diagnostic.evaluation.volatility -->
+<g id="node94" class="node">
+<title>diagnostic.evaluation.volatility</title>
+<polygon fill="none" stroke="black" points="872.62,-180 683.22,-180 683.22,-144 872.62,-144 872.62,-180"/>
+<text xml:space="preserve" text-anchor="start" x="691.22" y="-157.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.volatility</text>
+</g>
+<!-- diagnostic.evaluation.feature_diagnostics&#45;&gt;diagnostic.evaluation.volatility -->
+<g id="edge65" class="edge">
+<title>diagnostic.evaluation.feature_diagnostics-&gt;diagnostic.evaluation.volatility</title>
+<path fill="none" stroke="black" d="M617.37,-108.48C646.72,-118.08 683.3,-130.05 714.14,-140.14"/>
+<polygon fill="black" stroke="black" points="723.62,-143.24 712.72,-144.41 720.03,-142.06 714.12,-140.13 714.12,-140.13 714.12,-140.13 720.03,-142.06 715.52,-135.85 723.62,-143.24"/>
+</g>
+<!-- diagnostic.evaluation.framework&#45;&gt;diagnostic.evaluation.dashboard -->
+<g id="edge66" class="edge">
+<title>diagnostic.evaluation.framework-&gt;diagnostic.evaluation.dashboard</title>
+<path fill="none" stroke="black" d="M2266.55,-159.06C2443.49,-154.82 2821.74,-142.32 3142.58,-109.08"/>
+<polygon fill="black" stroke="black" points="3152.28,-108.07 3142.8,-113.58 3148.51,-108.46 3142.33,-109.11 3142.33,-109.11 3142.33,-109.11 3148.51,-108.46 3141.86,-104.63 3152.28,-108.07"/>
+</g>
+<!-- diagnostic.evaluation.framework&#45;&gt;diagnostic.evaluation.metric_registry -->
+<g id="edge67" class="edge">
+<title>diagnostic.evaluation.framework-&gt;diagnostic.evaluation.metric_registry</title>
+<path fill="none" stroke="black" d="M2065.66,-171.79C1919.82,-184.59 1649.4,-208.31 1491.46,-222.16"/>
+<polygon fill="black" stroke="black" points="1481.5,-223.04 1491.06,-217.68 1485.26,-222.71 1491.46,-222.16 1491.46,-222.16 1491.46,-222.16 1485.26,-222.71 1491.85,-226.65 1481.5,-223.04"/>
+</g>
+<!-- diagnostic.evaluation.framework&#45;&gt;diagnostic.evaluation.stat_registry -->
+<g id="edge68" class="edge">
+<title>diagnostic.evaluation.framework-&gt;diagnostic.evaluation.stat_registry</title>
+<path fill="none" stroke="black" d="M2065.42,-180.03C2005.5,-190.19 1929.25,-203.11 1867.07,-213.65"/>
+<polygon fill="black" stroke="black" points="1857.23,-215.32 1866.34,-209.21 1860.96,-214.69 1867.09,-213.65 1867.09,-213.65 1867.09,-213.65 1860.96,-214.69 1867.85,-218.09 1857.23,-215.32"/>
+</g>
+<!-- diagnostic.evaluation.framework&#45;&gt;diagnostic.evaluation.visualization -->
+<g id="edge69" class="edge">
+<title>diagnostic.evaluation.framework-&gt;diagnostic.evaluation.visualization</title>
+<path fill="none" stroke="black" d="M2237.35,-180.48C2277.69,-190.36 2328.25,-202.73 2370.17,-212.99"/>
+<polygon fill="black" stroke="black" points="2379.72,-215.33 2368.94,-217.32 2376.05,-214.43 2370.01,-212.95 2370.01,-212.95 2370.01,-212.95 2376.05,-214.43 2371.08,-208.58 2379.72,-215.33"/>
+</g>
+<!-- diagnostic.evaluation.portfolio_analysis.analysis -->
+<g id="node36" class="node">
+<title>diagnostic.evaluation.portfolio_analysis.analysis</title>
+<polygon fill="none" stroke="black" points="7056.2,-36 6767.64,-36 6767.64,0 7056.2,0 7056.2,-36"/>
+<text xml:space="preserve" text-anchor="start" x="6775.64" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.portfolio_analysis.analysis</text>
+</g>
+<!-- diagnostic.evaluation.portfolio_analysis.metrics -->
+<g id="node37" class="node">
+<title>diagnostic.evaluation.portfolio_analysis.metrics</title>
+<polygon fill="none" stroke="black" points="6904.25,-108 6619.59,-108 6619.59,-72 6904.25,-72 6904.25,-108"/>
+<text xml:space="preserve" text-anchor="start" x="6627.59" y="-85.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.portfolio_analysis.metrics</text>
+</g>
+<!-- diagnostic.evaluation.portfolio_analysis.analysis&#45;&gt;diagnostic.evaluation.portfolio_analysis.metrics -->
+<g id="edge70" class="edge">
+<title>diagnostic.evaluation.portfolio_analysis.analysis-&gt;diagnostic.evaluation.portfolio_analysis.metrics</title>
+<path fill="none" stroke="black" d="M6874.46,-36.48C6854.69,-45.71 6830.25,-57.11 6809.19,-66.94"/>
+<polygon fill="black" stroke="black" points="6800.27,-71.1 6807.43,-62.8 6803.7,-69.5 6809.33,-66.87 6809.33,-66.87 6809.33,-66.87 6803.7,-69.5 6811.24,-70.95 6800.27,-71.1"/>
+</g>
+<!-- diagnostic.evaluation.portfolio_analysis.results -->
+<g id="node38" class="node">
+<title>diagnostic.evaluation.portfolio_analysis.results</title>
+<polygon fill="none" stroke="black" points="7201.92,-108 6921.92,-108 6921.92,-72 7201.92,-72 7201.92,-108"/>
+<text xml:space="preserve" text-anchor="start" x="6929.92" y="-85.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.portfolio_analysis.results</text>
+</g>
+<!-- diagnostic.evaluation.portfolio_analysis.analysis&#45;&gt;diagnostic.evaluation.portfolio_analysis.results -->
+<g id="edge71" class="edge">
+<title>diagnostic.evaluation.portfolio_analysis.analysis-&gt;diagnostic.evaluation.portfolio_analysis.results</title>
+<path fill="none" stroke="black" d="M6949.39,-36.48C6969.15,-45.71 6993.59,-57.11 7014.65,-66.94"/>
+<polygon fill="black" stroke="black" points="7023.57,-71.1 7012.61,-70.95 7020.14,-69.5 7014.51,-66.87 7014.51,-66.87 7014.51,-66.87 7020.14,-69.5 7016.41,-62.8 7023.57,-71.1"/>
+</g>
+<!-- diagnostic.evaluation.report_generation -->
+<g id="node39" class="node">
+<title>diagnostic.evaluation.report_generation</title>
+<polygon fill="none" stroke="black" points="683.1,-36 444.74,-36 444.74,0 683.1,0 683.1,-36"/>
+<text xml:space="preserve" text-anchor="start" x="452.74" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.report_generation</text>
+</g>
+<!-- diagnostic.evaluation.report_generation&#45;&gt;diagnostic.evaluation.feature_diagnostics -->
+<g id="edge82" class="edge">
+<title>diagnostic.evaluation.report_generation-&gt;diagnostic.evaluation.feature_diagnostics</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M563.92,-36.3C563.92,-43.68 563.92,-52.48 563.92,-60.75"/>
+<polygon fill="black" stroke="black" points="563.92,-70.68 559.42,-60.68 563.92,-66.9 563.92,-60.68 563.92,-60.68 563.92,-60.68 563.92,-66.9 568.42,-60.68 563.92,-70.68"/>
+</g>
+<!-- diagnostic.evaluation.stationarity.analysis -->
+<g id="node43" class="node">
+<title>diagnostic.evaluation.stationarity.analysis</title>
+<polygon fill="none" stroke="black" points="7325.14,-36 7074.7,-36 7074.7,0 7325.14,0 7325.14,-36"/>
+<text xml:space="preserve" text-anchor="start" x="7082.7" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.stationarity.analysis</text>
+</g>
+<!-- diagnostic.evaluation.stationarity.augmented_dickey_fuller -->
+<g id="node44" class="node">
+<title>diagnostic.evaluation.stationarity.augmented_dickey_fuller</title>
+<polygon fill="none" stroke="black" points="7691.12,-36 7342.72,-36 7342.72,0 7691.12,0 7691.12,-36"/>
+<text xml:space="preserve" text-anchor="start" x="7350.72" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.stationarity.augmented_dickey_fuller</text>
+</g>
+<!-- diagnostic.evaluation.stationarity.kpss_test -->
+<g id="node45" class="node">
+<title>diagnostic.evaluation.stationarity.kpss_test</title>
+<polygon fill="none" stroke="black" points="7966.26,-36 7709.58,-36 7709.58,0 7966.26,0 7966.26,-36"/>
+<text xml:space="preserve" text-anchor="start" x="7717.58" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.stationarity.kpss_test</text>
+</g>
+<!-- diagnostic.evaluation.stationarity.phillips_perron -->
+<g id="node46" class="node">
+<title>diagnostic.evaluation.stationarity.phillips_perron</title>
+<polygon fill="none" stroke="black" points="8275.36,-36 7984.48,-36 7984.48,0 8275.36,0 8275.36,-36"/>
+<text xml:space="preserve" text-anchor="start" x="7992.48" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.stationarity.phillips_perron</text>
+</g>
+<!-- diagnostic.evaluation.stats -->
+<g id="node47" class="node">
+<title>diagnostic.evaluation.stats</title>
+<polygon fill="none" stroke="black" points="8456.79,-36 8293.05,-36 8293.05,0 8456.79,0 8456.79,-36"/>
+<text xml:space="preserve" text-anchor="start" x="8301.05" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.stats</text>
+</g>
+<!-- diagnostic.evaluation.stats.backtest_overfitting -->
+<g id="node48" class="node">
+<title>diagnostic.evaluation.stats.backtest_overfitting</title>
+<polygon fill="none" stroke="black" points="8753.53,-36 8474.32,-36 8474.32,0 8753.53,0 8753.53,-36"/>
+<text xml:space="preserve" text-anchor="start" x="8482.32" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.stats.backtest_overfitting</text>
+</g>
+<!-- diagnostic.evaluation.stats.bootstrap -->
+<g id="node49" class="node">
+<title>diagnostic.evaluation.stats.bootstrap</title>
+<polygon fill="none" stroke="black" points="9161.6,-108 8942.25,-108 8942.25,-72 9161.6,-72 9161.6,-108"/>
+<text xml:space="preserve" text-anchor="start" x="8950.25" y="-85.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.stats.bootstrap</text>
+</g>
+<!-- diagnostic.evaluation.stats.deflated_sharpe_ratio -->
+<g id="node50" class="node">
+<title>diagnostic.evaluation.stats.deflated_sharpe_ratio</title>
+<polygon fill="none" stroke="black" points="9620.18,-36 9331.66,-36 9331.66,0 9620.18,0 9620.18,-36"/>
+<text xml:space="preserve" text-anchor="start" x="9339.66" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.stats.deflated_sharpe_ratio</text>
+</g>
+<!-- diagnostic.evaluation.stats.effective_trials -->
+<g id="node51" class="node">
+<title>diagnostic.evaluation.stats.effective_trials</title>
+<polygon fill="none" stroke="black" points="9889.52,-36 9638.32,-36 9638.32,0 9889.52,0 9889.52,-36"/>
+<text xml:space="preserve" text-anchor="start" x="9646.32" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.stats.effective_trials</text>
+</g>
+<!-- diagnostic.evaluation.stats.false_discovery_rate -->
+<g id="node52" class="node">
+<title>diagnostic.evaluation.stats.false_discovery_rate</title>
+<polygon fill="none" stroke="black" points="10190.46,-36 9907.38,-36 9907.38,0 10190.46,0 10190.46,-36"/>
+<text xml:space="preserve" text-anchor="start" x="9915.38" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.stats.false_discovery_rate</text>
+</g>
+<!-- diagnostic.evaluation.stats.hac_standard_errors -->
+<g id="node53" class="node">
+<title>diagnostic.evaluation.stats.hac_standard_errors</title>
+<polygon fill="none" stroke="black" points="9052.3,-36 8771.55,-36 8771.55,0 9052.3,0 9052.3,-36"/>
+<text xml:space="preserve" text-anchor="start" x="8779.55" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.stats.hac_standard_errors</text>
+</g>
+<!-- diagnostic.evaluation.stats.hac_standard_errors&#45;&gt;diagnostic.evaluation.stats.bootstrap -->
+<g id="edge72" class="edge">
+<title>diagnostic.evaluation.stats.hac_standard_errors-&gt;diagnostic.evaluation.stats.bootstrap</title>
+<path fill="none" stroke="black" d="M8946.89,-36.48C8965.23,-45.66 8987.9,-56.99 9007.48,-66.78"/>
+<polygon fill="black" stroke="black" points="9016.31,-71.19 9005.35,-70.75 9012.93,-69.5 9007.37,-66.72 9007.37,-66.72 9007.37,-66.72 9012.93,-69.5 9009.38,-62.7 9016.31,-71.19"/>
+</g>
+<!-- diagnostic.evaluation.stats.minimum_track_record -->
+<g id="node54" class="node">
+<title>diagnostic.evaluation.stats.minimum_track_record</title>
+<polygon fill="none" stroke="black" points="10507.63,-36 10208.21,-36 10208.21,0 10507.63,0 10507.63,-36"/>
+<text xml:space="preserve" text-anchor="start" x="10216.21" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.stats.minimum_track_record</text>
+</g>
+<!-- diagnostic.evaluation.stats.moments -->
+<g id="node55" class="node">
+<title>diagnostic.evaluation.stats.moments</title>
+<polygon fill="none" stroke="black" points="10744.21,-36 10525.63,-36 10525.63,0 10744.21,0 10744.21,-36"/>
+<text xml:space="preserve" text-anchor="start" x="10533.63" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.stats.moments</text>
+</g>
+<!-- diagnostic.evaluation.stats.rademacher_adjustment -->
+<g id="node56" class="node">
+<title>diagnostic.evaluation.stats.rademacher_adjustment</title>
+<polygon fill="none" stroke="black" points="11063.4,-36 10762.44,-36 10762.44,0 11063.4,0 11063.4,-36"/>
+<text xml:space="preserve" text-anchor="start" x="10770.44" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.stats.rademacher_adjustment</text>
+</g>
+<!-- diagnostic.evaluation.stats.reality_check -->
+<g id="node57" class="node">
+<title>diagnostic.evaluation.stats.reality_check</title>
+<polygon fill="none" stroke="black" points="9313.24,-36 9070.6,-36 9070.6,0 9313.24,0 9313.24,-36"/>
+<text xml:space="preserve" text-anchor="start" x="9078.6" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.stats.reality_check</text>
+</g>
+<!-- diagnostic.evaluation.stats.reality_check&#45;&gt;diagnostic.evaluation.stats.bootstrap -->
+<g id="edge73" class="edge">
+<title>diagnostic.evaluation.stats.reality_check-&gt;diagnostic.evaluation.stats.bootstrap</title>
+<path fill="none" stroke="black" d="M9156.95,-36.48C9138.61,-45.66 9115.94,-56.99 9096.36,-66.78"/>
+<polygon fill="black" stroke="black" points="9087.53,-71.19 9094.46,-62.7 9090.91,-69.5 9096.48,-66.72 9096.48,-66.72 9096.48,-66.72 9090.91,-69.5 9098.49,-70.75 9087.53,-71.19"/>
+</g>
+<!-- diagnostic.evaluation.stats.sharpe_inference -->
+<g id="node58" class="node">
+<title>diagnostic.evaluation.stats.sharpe_inference</title>
+<polygon fill="none" stroke="black" points="11344.35,-36 11081.49,-36 11081.49,0 11344.35,0 11344.35,-36"/>
+<text xml:space="preserve" text-anchor="start" x="11089.49" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.stats.sharpe_inference</text>
+</g>
+<!-- diagnostic.evaluation.threshold_analysis -->
+<g id="node60" class="node">
+<title>diagnostic.evaluation.threshold_analysis</title>
+<polygon fill="none" stroke="black" points="4238.45,-36 3995.39,-36 3995.39,0 4238.45,0 4238.45,-36"/>
+<text xml:space="preserve" text-anchor="start" x="4003.39" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.threshold_analysis</text>
+</g>
+<!-- diagnostic.evaluation.threshold_analysis&#45;&gt;diagnostic.evaluation.binary_metrics -->
+<g id="edge74" class="edge">
+<title>diagnostic.evaluation.threshold_analysis-&gt;diagnostic.evaluation.binary_metrics</title>
+<path fill="none" stroke="black" d="M4116.92,-36.3C4116.92,-43.68 4116.92,-52.48 4116.92,-60.75"/>
+<polygon fill="black" stroke="black" points="4116.92,-70.68 4112.42,-60.68 4116.92,-66.9 4116.92,-60.68 4116.92,-60.68 4116.92,-60.68 4116.92,-66.9 4121.42,-60.68 4116.92,-70.68"/>
+</g>
+<!-- diagnostic.evaluation.trade_dashboard -->
+<g id="node62" class="node">
+<title>diagnostic.evaluation.trade_dashboard</title>
+<polygon fill="none" stroke="black" points="11593.61,-36 11362.23,-36 11362.23,0 11593.61,0 11593.61,-36"/>
+<text xml:space="preserve" text-anchor="start" x="11370.23" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_dashboard</text>
+</g>
+<!-- diagnostic.evaluation.trade_dashboard.app -->
+<g id="node63" class="node">
+<title>diagnostic.evaluation.trade_dashboard.app</title>
+<polygon fill="none" stroke="black" points="11866.46,-36 11611.38,-36 11611.38,0 11866.46,0 11866.46,-36"/>
+<text xml:space="preserve" text-anchor="start" x="11619.38" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_dashboard.app</text>
+</g>
+<!-- diagnostic.evaluation.trade_dashboard.export -->
+<g id="node64" class="node">
+<title>diagnostic.evaluation.trade_dashboard.export</title>
+<polygon fill="none" stroke="black" points="12155.24,-36 11884.6,-36 11884.6,0 12155.24,0 12155.24,-36"/>
+<text xml:space="preserve" text-anchor="start" x="11892.6" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_dashboard.export</text>
+</g>
+<!-- diagnostic.evaluation.trade_dashboard.export.csv -->
+<g id="node65" class="node">
+<title>diagnostic.evaluation.trade_dashboard.export.csv</title>
+<polygon fill="none" stroke="black" points="12466.32,-36 12173.52,-36 12173.52,0 12466.32,0 12466.32,-36"/>
+<text xml:space="preserve" text-anchor="start" x="12181.52" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_dashboard.export.csv</text>
+</g>
+<!-- diagnostic.evaluation.trade_dashboard.export.html -->
+<g id="node66" class="node">
+<title>diagnostic.evaluation.trade_dashboard.export.html</title>
+<polygon fill="none" stroke="black" points="12783.82,-36 12484.02,-36 12484.02,0 12783.82,0 12783.82,-36"/>
+<text xml:space="preserve" text-anchor="start" x="12492.02" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_dashboard.export.html</text>
+</g>
+<!-- diagnostic.evaluation.trade_dashboard.io -->
+<g id="node67" class="node">
+<title>diagnostic.evaluation.trade_dashboard.io</title>
+<polygon fill="none" stroke="black" points="13047.8,-36 12802.04,-36 12802.04,0 13047.8,0 13047.8,-36"/>
+<text xml:space="preserve" text-anchor="start" x="12810.04" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_dashboard.io</text>
+</g>
+<!-- diagnostic.evaluation.trade_dashboard.normalize -->
+<g id="node68" class="node">
+<title>diagnostic.evaluation.trade_dashboard.normalize</title>
+<polygon fill="none" stroke="black" points="13356.34,-36 13065.5,-36 13065.5,0 13356.34,0 13356.34,-36"/>
+<text xml:space="preserve" text-anchor="start" x="13073.5" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_dashboard.normalize</text>
+</g>
+<!-- diagnostic.evaluation.trade_dashboard.stats -->
+<g id="node69" class="node">
+<title>diagnostic.evaluation.trade_dashboard.stats</title>
+<polygon fill="none" stroke="black" points="13633.8,-36 13374.04,-36 13374.04,0 13633.8,0 13633.8,-36"/>
+<text xml:space="preserve" text-anchor="start" x="13382.04" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_dashboard.stats</text>
+</g>
+<!-- diagnostic.evaluation.trade_dashboard.style -->
+<g id="node70" class="node">
+<title>diagnostic.evaluation.trade_dashboard.style</title>
+<polygon fill="none" stroke="black" points="13913.58,-36 13652.26,-36 13652.26,0 13913.58,0 13913.58,-36"/>
+<text xml:space="preserve" text-anchor="start" x="13660.26" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_dashboard.style</text>
+</g>
+<!-- diagnostic.evaluation.trade_dashboard.tabs -->
+<g id="node71" class="node">
+<title>diagnostic.evaluation.trade_dashboard.tabs</title>
+<polygon fill="none" stroke="black" points="14188.63,-36 13931.21,-36 13931.21,0 14188.63,0 14188.63,-36"/>
+<text xml:space="preserve" text-anchor="start" x="13939.21" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_dashboard.tabs</text>
+</g>
+<!-- diagnostic.evaluation.trade_dashboard.tabs.patterns -->
+<g id="node72" class="node">
+<title>diagnostic.evaluation.trade_dashboard.tabs.patterns</title>
+<polygon fill="none" stroke="black" points="14511.54,-36 14206.3,-36 14206.3,0 14511.54,0 14511.54,-36"/>
+<text xml:space="preserve" text-anchor="start" x="14214.3" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_dashboard.tabs.patterns</text>
+</g>
+<!-- diagnostic.evaluation.trade_dashboard.tabs.shap_analysis -->
+<g id="node73" class="node">
+<title>diagnostic.evaluation.trade_dashboard.tabs.shap_analysis</title>
+<polygon fill="none" stroke="black" points="14868.27,-36 14529.58,-36 14529.58,0 14868.27,0 14868.27,-36"/>
+<text xml:space="preserve" text-anchor="start" x="14537.58" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_dashboard.tabs.shap_analysis</text>
+</g>
+<!-- diagnostic.evaluation.trade_dashboard.tabs.stat_validation -->
+<g id="node74" class="node">
+<title>diagnostic.evaluation.trade_dashboard.tabs.stat_validation</title>
+<polygon fill="none" stroke="black" points="15229.6,-36 14886.24,-36 14886.24,0 15229.6,0 15229.6,-36"/>
+<text xml:space="preserve" text-anchor="start" x="14894.24" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_dashboard.tabs.stat_validation</text>
+</g>
+<!-- diagnostic.evaluation.trade_dashboard.tabs.worst_trades -->
+<g id="node75" class="node">
+<title>diagnostic.evaluation.trade_dashboard.tabs.worst_trades</title>
+<polygon fill="none" stroke="black" points="15580.15,-36 15247.69,-36 15247.69,0 15580.15,0 15580.15,-36"/>
+<text xml:space="preserve" text-anchor="start" x="15255.69" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_dashboard.tabs.worst_trades</text>
+</g>
+<!-- diagnostic.evaluation.trade_dashboard.types -->
+<g id="node76" class="node">
+<title>diagnostic.evaluation.trade_dashboard.types</title>
+<polygon fill="none" stroke="black" points="15862.13,-36 15597.71,-36 15597.71,0 15862.13,0 15862.13,-36"/>
+<text xml:space="preserve" text-anchor="start" x="15605.71" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_dashboard.types</text>
+</g>
+<!-- diagnostic.evaluation.trade_shap -->
+<g id="node77" class="node">
+<title>diagnostic.evaluation.trade_shap</title>
+<polygon fill="none" stroke="black" points="16079.67,-36 15880.17,-36 15880.17,0 16079.67,0 16079.67,-36"/>
+<text xml:space="preserve" text-anchor="start" x="15888.17" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_shap</text>
+</g>
+<!-- diagnostic.evaluation.trade_shap.alignment -->
+<g id="node78" class="node">
+<title>diagnostic.evaluation.trade_shap.alignment</title>
+<polygon fill="none" stroke="black" points="16356.41,-36 16097.43,-36 16097.43,0 16356.41,0 16356.41,-36"/>
+<text xml:space="preserve" text-anchor="start" x="16105.43" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_shap.alignment</text>
+</g>
+<!-- diagnostic.evaluation.trade_shap.characterize -->
+<g id="node79" class="node">
+<title>diagnostic.evaluation.trade_shap.characterize</title>
+<polygon fill="none" stroke="black" points="16645.22,-36 16374.62,-36 16374.62,0 16645.22,0 16645.22,-36"/>
+<text xml:space="preserve" text-anchor="start" x="16382.62" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_shap.characterize</text>
+</g>
+<!-- diagnostic.evaluation.trade_shap.cluster -->
+<g id="node80" class="node">
+<title>diagnostic.evaluation.trade_shap.cluster</title>
+<polygon fill="none" stroke="black" points="16903.08,-36 16662.76,-36 16662.76,0 16903.08,0 16903.08,-36"/>
+<text xml:space="preserve" text-anchor="start" x="16670.76" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_shap.cluster</text>
+</g>
+<!-- diagnostic.evaluation.trade_shap.explain -->
+<g id="node81" class="node">
+<title>diagnostic.evaluation.trade_shap.explain</title>
+<polygon fill="none" stroke="black" points="17165.02,-36 16920.82,-36 16920.82,0 17165.02,0 17165.02,-36"/>
+<text xml:space="preserve" text-anchor="start" x="16928.82" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_shap.explain</text>
+</g>
+<!-- diagnostic.evaluation.trade_shap.fold_shap -->
+<g id="node82" class="node">
+<title>diagnostic.evaluation.trade_shap.fold_shap</title>
+<polygon fill="none" stroke="black" points="17441.03,-36 17182.82,-36 17182.82,0 17441.03,0 17441.03,-36"/>
+<text xml:space="preserve" text-anchor="start" x="17190.82" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_shap.fold_shap</text>
+</g>
+<!-- diagnostic.evaluation.trade_shap.hypotheses -->
+<g id="node83" class="node">
+<title>diagnostic.evaluation.trade_shap.hypotheses</title>
+<polygon fill="none" stroke="black" points="17724.53,-36 17459.32,-36 17459.32,0 17724.53,0 17724.53,-36"/>
+<text xml:space="preserve" text-anchor="start" x="17467.32" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_shap.hypotheses</text>
+</g>
+<!-- diagnostic.evaluation.trade_shap.hypotheses.generator -->
+<g id="node84" class="node">
+<title>diagnostic.evaluation.trade_shap.hypotheses.generator</title>
+<polygon fill="none" stroke="black" points="18063.7,-36 17742.14,-36 17742.14,0 18063.7,0 18063.7,-36"/>
+<text xml:space="preserve" text-anchor="start" x="17750.14" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_shap.hypotheses.generator</text>
+</g>
+<!-- diagnostic.evaluation.trade_shap.hypotheses.matcher -->
+<g id="node85" class="node">
+<title>diagnostic.evaluation.trade_shap.hypotheses.matcher</title>
+<polygon fill="none" stroke="black" points="18395.82,-36 18082.02,-36 18082.02,0 18395.82,0 18395.82,-36"/>
+<text xml:space="preserve" text-anchor="start" x="18090.02" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_shap.hypotheses.matcher</text>
+</g>
+<!-- diagnostic.evaluation.trade_shap.models -->
+<g id="node86" class="node">
+<title>diagnostic.evaluation.trade_shap.models</title>
+<polygon fill="none" stroke="black" points="18657.64,-36 18414.2,-36 18414.2,0 18657.64,0 18657.64,-36"/>
+<text xml:space="preserve" text-anchor="start" x="18422.2" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_shap.models</text>
+</g>
+<!-- diagnostic.evaluation.trade_shap.normalize -->
+<g id="node87" class="node">
+<title>diagnostic.evaluation.trade_shap.normalize</title>
+<polygon fill="none" stroke="black" points="18934.41,-36 18675.44,-36 18675.44,0 18934.41,0 18934.41,-36"/>
+<text xml:space="preserve" text-anchor="start" x="18683.44" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_shap.normalize</text>
+</g>
+<!-- diagnostic.evaluation.trade_shap.pipeline -->
+<g id="node88" class="node">
+<title>diagnostic.evaluation.trade_shap.pipeline</title>
+<polygon fill="none" stroke="black" points="19200.97,-36 18952.87,-36 18952.87,0 19200.97,0 19200.97,-36"/>
+<text xml:space="preserve" text-anchor="start" x="18960.87" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_shap.pipeline</text>
+</g>
+<!-- diagnostic.evaluation.trade_shap_dashboard -->
+<g id="node89" class="node">
+<title>diagnostic.evaluation.trade_shap_dashboard</title>
+<polygon fill="none" stroke="black" points="19482.94,-36 19218.9,-36 19218.9,0 19482.94,0 19482.94,-36"/>
+<text xml:space="preserve" text-anchor="start" x="19226.9" y="-13.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.trade_shap_dashboard</text>
+</g>
+<!-- diagnostic.evaluation.volatility.analysis -->
+<g id="node95" class="node">
+<title>diagnostic.evaluation.volatility.analysis</title>
+<polygon fill="none" stroke="black" points="896.93,-252 658.92,-252 658.92,-216 896.93,-216 896.93,-252"/>
+<text xml:space="preserve" text-anchor="start" x="666.92" y="-229.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.volatility.analysis</text>
+</g>
+<!-- diagnostic.evaluation.volatility&#45;&gt;diagnostic.evaluation.volatility.analysis -->
+<g id="edge75" class="edge">
+<title>diagnostic.evaluation.volatility-&gt;diagnostic.evaluation.volatility.analysis</title>
+<path fill="none" stroke="black" d="M777.92,-180.3C777.92,-187.68 777.92,-196.48 777.92,-204.75"/>
+<polygon fill="black" stroke="black" points="777.92,-214.68 773.42,-204.68 777.92,-210.9 777.92,-204.68 777.92,-204.68 777.92,-204.68 777.92,-210.9 782.42,-204.68 777.92,-214.68"/>
+</g>
+<!-- diagnostic.evaluation.volatility.arch -->
+<g id="node96" class="node">
+<title>diagnostic.evaluation.volatility.arch</title>
+<polygon fill="none" stroke="black" points="832.42,-396 615.42,-396 615.42,-360 832.42,-360 832.42,-396"/>
+<text xml:space="preserve" text-anchor="start" x="623.42" y="-373.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.volatility.arch</text>
+</g>
+<!-- diagnostic.evaluation.volatility&#45;&gt;diagnostic.evaluation.volatility.arch -->
+<g id="edge76" class="edge">
+<title>diagnostic.evaluation.volatility-&gt;diagnostic.evaluation.volatility.arch</title>
+<path fill="none" stroke="black" d="M696.09,-180.44C677.95,-188.27 660.88,-199.6 649.92,-216 620.14,-260.56 665.18,-319.05 696.98,-351.86"/>
+<polygon fill="black" stroke="black" points="703.87,-358.76 693.62,-354.86 701.2,-356.08 696.81,-351.68 696.81,-351.68 696.81,-351.68 701.2,-356.08 699.99,-348.5 703.87,-358.76"/>
+</g>
+<!-- diagnostic.evaluation.volatility.garch -->
+<g id="node97" class="node">
+<title>diagnostic.evaluation.volatility.garch</title>
+<polygon fill="none" stroke="black" points="975.92,-324 751.92,-324 751.92,-288 975.92,-288 975.92,-324"/>
+<text xml:space="preserve" text-anchor="start" x="759.92" y="-301.8" font-family="Times,serif" font-size="14.00">diagnostic.evaluation.volatility.garch</text>
+</g>
+<!-- diagnostic.evaluation.volatility&#45;&gt;diagnostic.evaluation.volatility.garch -->
+<g id="edge77" class="edge">
+<title>diagnostic.evaluation.volatility-&gt;diagnostic.evaluation.volatility.garch</title>
+<path fill="none" stroke="black" d="M859.75,-180.44C877.89,-188.27 894.96,-199.6 905.92,-216 919.42,-236.2 904.96,-261.43 889.44,-279.86"/>
+<polygon fill="black" stroke="black" points="883.14,-286.9 886.45,-276.44 885.66,-284.08 889.81,-279.44 889.81,-279.44 889.81,-279.44 885.66,-284.08 893.16,-282.44 883.14,-286.9"/>
+</g>
+<!-- diagnostic.evaluation.volatility.analysis&#45;&gt;diagnostic.evaluation.volatility.arch -->
+<g id="edge78" class="edge">
+<title>diagnostic.evaluation.volatility.analysis-&gt;diagnostic.evaluation.volatility.arch</title>
+<path fill="none" stroke="black" d="M764.17,-252.21C756.86,-262.15 748.29,-275.19 742.92,-288 734.75,-307.48 729.93,-330.89 727.19,-348.81"/>
+<polygon fill="black" stroke="black" points="725.85,-358.49 722.77,-347.97 726.37,-354.75 727.23,-348.59 727.23,-348.59 727.23,-348.59 726.37,-354.75 731.68,-349.21 725.85,-358.49"/>
+</g>
+<!-- diagnostic.evaluation.volatility.analysis&#45;&gt;diagnostic.evaluation.volatility.garch -->
+<g id="edge79" class="edge">
+<title>diagnostic.evaluation.volatility.analysis-&gt;diagnostic.evaluation.volatility.garch</title>
+<path fill="none" stroke="black" d="M799.18,-252.3C809.72,-260.89 822.63,-271.39 834.14,-280.76"/>
+<polygon fill="black" stroke="black" points="841.66,-286.88 831.07,-284.06 838.73,-284.5 833.91,-280.57 833.91,-280.57 833.91,-280.57 838.73,-284.5 836.75,-277.08 841.66,-286.88"/>
+</g>
+<!-- diagnostic.evaluation.volatility.garch&#45;&gt;diagnostic.evaluation.volatility.arch -->
+<g id="edge80" class="edge">
+<title>diagnostic.evaluation.volatility.garch-&gt;diagnostic.evaluation.volatility.arch</title>
+<path fill="none" stroke="black" d="M828.95,-324.48C810.61,-333.66 787.94,-344.99 768.36,-354.78"/>
+<polygon fill="black" stroke="black" points="759.53,-359.19 766.46,-350.7 762.91,-357.5 768.48,-354.72 768.48,-354.72 768.48,-354.72 762.91,-357.5 770.49,-358.75 759.53,-359.19"/>
+</g>
+</g>
+</svg>

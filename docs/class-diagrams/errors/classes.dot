@@ -1,0 +1,17 @@
+digraph "classes" {
+rankdir=BT
+charset="utf-8"
+"diagnostic.errors.ComputationError" [color="black", fontcolor="red", label=<{ComputationError|<br ALIGN="LEFT"/>|}>, shape="record", style="solid"];
+"diagnostic.errors.ConfigurationError" [color="black", fontcolor="red", label=<{ConfigurationError|<br ALIGN="LEFT"/>|}>, shape="record", style="solid"];
+"diagnostic.errors.DataError" [color="black", fontcolor="red", label=<{DataError|<br ALIGN="LEFT"/>|}>, shape="record", style="solid"];
+"diagnostic.errors.DiagnosticError" [color="black", fontcolor="red", label=<{DiagnosticError|cause : Exception \| None<br ALIGN="LEFT"/>context : dict<br ALIGN="LEFT"/>message : str<br ALIGN="LEFT"/>|}>, shape="record", style="solid"];
+"diagnostic.errors.IntegrationError" [color="black", fontcolor="red", label=<{IntegrationError|<br ALIGN="LEFT"/>|}>, shape="record", style="solid"];
+"diagnostic.errors.ReportGenerationError" [color="black", fontcolor="red", label=<{ReportGenerationError|<br ALIGN="LEFT"/>|}>, shape="record", style="solid"];
+"diagnostic.errors.ValidationError" [color="black", fontcolor="red", label=<{ValidationError|<br ALIGN="LEFT"/>|}>, shape="record", style="solid"];
+"diagnostic.errors.ComputationError" -> "diagnostic.errors.DiagnosticError" [arrowhead="empty", arrowtail="none"];
+"diagnostic.errors.ConfigurationError" -> "diagnostic.errors.DiagnosticError" [arrowhead="empty", arrowtail="none"];
+"diagnostic.errors.DataError" -> "diagnostic.errors.DiagnosticError" [arrowhead="empty", arrowtail="none"];
+"diagnostic.errors.IntegrationError" -> "diagnostic.errors.DiagnosticError" [arrowhead="empty", arrowtail="none"];
+"diagnostic.errors.ReportGenerationError" -> "diagnostic.errors.DiagnosticError" [arrowhead="empty", arrowtail="none"];
+"diagnostic.errors.ValidationError" -> "diagnostic.errors.DiagnosticError" [arrowhead="empty", arrowtail="none"];
+}

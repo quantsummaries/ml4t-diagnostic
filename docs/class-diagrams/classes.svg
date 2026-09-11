@@ -1,0 +1,949 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="17190pt" height="587pt" viewBox="0.00 0.00 17190.00 587.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 583.4)">
+<title>classes</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-583.4 17186.01,-583.4 17186.01,4 -4,4"/>
+<!-- diagnostic.results.feature_results.ACFResult -->
+<g id="node1" class="node">
+<title>diagnostic.results.feature_results.ACFResult</title>
+<polygon fill="none" stroke="black" points="0,-176.9 0,-402.5 281.19,-402.5 281.19,-176.9 0,-176.9"/>
+<text xml:space="preserve" text-anchor="start" x="109.09" y="-385.9" font-family="Times,serif" font-size="14.00">ACFResult</text>
+<polyline fill="none" stroke="black" points="0,-377.7 281.19,-377.7"/>
+<text xml:space="preserve" text-anchor="start" x="25.51" y="-361.1" font-family="Times,serif" font-size="14.00">acf_values : Optional[list[float]]</text>
+<text xml:space="preserve" text-anchor="start" x="25.51" y="-344.3" font-family="Times,serif" font-size="14.00">analysis_type : str</text>
+<text xml:space="preserve" text-anchor="start" x="25.51" y="-327.5" font-family="Times,serif" font-size="14.00">feature_name : Optional[str]</text>
+<text xml:space="preserve" text-anchor="start" x="25.51" y="-310.7" font-family="Times,serif" font-size="14.00">ljung_box_pvalue : float | None</text>
+<text xml:space="preserve" text-anchor="start" x="25.51" y="-293.9" font-family="Times,serif" font-size="14.00">ljung_box_statistic : float | None</text>
+<text xml:space="preserve" text-anchor="start" x="25.51" y="-277.1" font-family="Times,serif" font-size="14.00">pacf_values : Optional[list[float]]</text>
+<text xml:space="preserve" text-anchor="start" x="25.51" y="-260.3" font-family="Times,serif" font-size="14.00">significant_lags_acf : Optional[list[int]]</text>
+<text xml:space="preserve" text-anchor="start" x="25.51" y="-243.5" font-family="Times,serif" font-size="14.00">significant_lags_pacf : Optional[list[int]]</text>
+<polyline fill="none" stroke="black" points="0,-235.3 281.19,-235.3"/>
+<text xml:space="preserve" text-anchor="start" x="8" y="-218.7" font-family="Times,serif" font-size="14.00">get_dataframe(name: str | None): pl.DataFrame</text>
+<text xml:space="preserve" text-anchor="start" x="8" y="-201.9" font-family="Times,serif" font-size="14.00">list_available_dataframes(): list[str]</text>
+<text xml:space="preserve" text-anchor="start" x="8" y="-185.1" font-family="Times,serif" font-size="14.00">summary(): str</text>
+</g>
+<!-- diagnostic.config.feature_config.ACFSettings -->
+<g id="node2" class="node">
+<title>diagnostic.config.feature_config.ACFSettings</title>
+<polygon fill="none" stroke="black" points="299.35,-210.5 299.35,-368.9 587.85,-368.9 587.85,-210.5 299.35,-210.5"/>
+<text xml:space="preserve" text-anchor="start" x="407.42" y="-352.3" font-family="Times,serif" font-size="14.00">ACFSettings</text>
+<polyline fill="none" stroke="black" points="299.35,-344.1 587.85,-344.1"/>
+<text xml:space="preserve" text-anchor="start" x="307.35" y="-327.5" font-family="Times,serif" font-size="14.00">alpha : Optional[Probability]</text>
+<text xml:space="preserve" text-anchor="start" x="307.35" y="-310.7" font-family="Times,serif" font-size="14.00">compute_pacf : Optional[bool]</text>
+<text xml:space="preserve" text-anchor="start" x="307.35" y="-293.9" font-family="Times,serif" font-size="14.00">enabled : Optional[bool]</text>
+<text xml:space="preserve" text-anchor="start" x="307.35" y="-277.1" font-family="Times,serif" font-size="14.00">n_lags : Optional[Literal['auto'] | PositiveInt]</text>
+<text xml:space="preserve" text-anchor="start" x="307.35" y="-260.3" font-family="Times,serif" font-size="14.00">pacf_method : Optional[Literal['yw', 'ols', 'mle']]</text>
+<text xml:space="preserve" text-anchor="start" x="307.35" y="-243.5" font-family="Times,serif" font-size="14.00">use_fft : Optional[bool]</text>
+<polyline fill="none" stroke="black" points="299.35,-235.3 587.85,-235.3"/>
+<text xml:space="preserve" text-anchor="start" x="441.85" y="-218.7" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.evaluation.stationarity.augmented_dickey_fuller.ADFResult -->
+<g id="node3" class="node">
+<title>diagnostic.evaluation.stationarity.augmented_dickey_fuller.ADFResult</title>
+<polygon fill="none" stroke="black" points="605.85,-193.7 605.85,-385.7 791.34,-385.7 791.34,-193.7 605.85,-193.7"/>
+<text xml:space="preserve" text-anchor="start" x="666.7" y="-369.1" font-family="Times,serif" font-size="14.00">ADFResult</text>
+<polyline fill="none" stroke="black" points="605.85,-360.9 791.34,-360.9"/>
+<text xml:space="preserve" text-anchor="start" x="613.85" y="-344.3" font-family="Times,serif" font-size="14.00">autolag_method : str | None</text>
+<text xml:space="preserve" text-anchor="start" x="613.85" y="-327.5" font-family="Times,serif" font-size="14.00">critical_values : dict[str, float]</text>
+<text xml:space="preserve" text-anchor="start" x="613.85" y="-310.7" font-family="Times,serif" font-size="14.00">is_stationary</text>
+<text xml:space="preserve" text-anchor="start" x="613.85" y="-293.9" font-family="Times,serif" font-size="14.00">lags_used : int</text>
+<text xml:space="preserve" text-anchor="start" x="613.85" y="-277.1" font-family="Times,serif" font-size="14.00">n_obs : int</text>
+<text xml:space="preserve" text-anchor="start" x="613.85" y="-260.3" font-family="Times,serif" font-size="14.00">p_value : float</text>
+<text xml:space="preserve" text-anchor="start" x="613.85" y="-243.5" font-family="Times,serif" font-size="14.00">regression : str</text>
+<text xml:space="preserve" text-anchor="start" x="613.85" y="-226.7" font-family="Times,serif" font-size="14.00">test_statistic : float</text>
+<polyline fill="none" stroke="black" points="605.85,-218.5 791.34,-218.5"/>
+<text xml:space="preserve" text-anchor="start" x="657.19" y="-201.9" font-family="Times,serif" font-size="14.00">summary(): str</text>
+</g>
+<!-- diagnostic.evaluation.volatility.arch.ARCHLMResult -->
+<g id="node4" class="node">
+<title>diagnostic.evaluation.volatility.arch.ARCHLMResult</title>
+<polygon fill="none" stroke="black" points="809.72,-210.5 809.72,-368.9 931.48,-368.9 931.48,-210.5 809.72,-210.5"/>
+<text xml:space="preserve" text-anchor="start" x="822.76" y="-352.3" font-family="Times,serif" font-size="14.00">ARCHLMResult</text>
+<polyline fill="none" stroke="black" points="809.72,-344.1 931.48,-344.1"/>
+<text xml:space="preserve" text-anchor="start" x="817.72" y="-327.5" font-family="Times,serif" font-size="14.00">alpha : float</text>
+<text xml:space="preserve" text-anchor="start" x="817.72" y="-310.7" font-family="Times,serif" font-size="14.00">has_arch_effects</text>
+<text xml:space="preserve" text-anchor="start" x="817.72" y="-293.9" font-family="Times,serif" font-size="14.00">lags : int</text>
+<text xml:space="preserve" text-anchor="start" x="817.72" y="-277.1" font-family="Times,serif" font-size="14.00">n_obs : int</text>
+<text xml:space="preserve" text-anchor="start" x="817.72" y="-260.3" font-family="Times,serif" font-size="14.00">p_value : float</text>
+<text xml:space="preserve" text-anchor="start" x="817.72" y="-243.5" font-family="Times,serif" font-size="14.00">test_statistic : float</text>
+<polyline fill="none" stroke="black" points="809.72,-235.3 931.48,-235.3"/>
+<text xml:space="preserve" text-anchor="start" x="829.19" y="-218.7" font-family="Times,serif" font-size="14.00">summary(): str</text>
+</g>
+<!-- diagnostic.results.event_results.AbnormalReturnResult -->
+<g id="node5" class="node">
+<title>diagnostic.results.event_results.AbnormalReturnResult</title>
+<polygon fill="none" stroke="black" points="949,-168.5 949,-410.9 1230.19,-410.9 1230.19,-168.5 949,-168.5"/>
+<text xml:space="preserve" text-anchor="start" x="1024.27" y="-394.3" font-family="Times,serif" font-size="14.00">AbnormalReturnResult</text>
+<polyline fill="none" stroke="black" points="949,-386.1 1230.19,-386.1"/>
+<text xml:space="preserve" text-anchor="start" x="984.77" y="-369.5" font-family="Times,serif" font-size="14.00">analysis_type : Optional[str]</text>
+<text xml:space="preserve" text-anchor="start" x="984.77" y="-352.7" font-family="Times,serif" font-size="14.00">ar_by_day : Optional[dict[int, float]]</text>
+<text xml:space="preserve" text-anchor="start" x="984.77" y="-335.9" font-family="Times,serif" font-size="14.00">asset : Optional[str]</text>
+<text xml:space="preserve" text-anchor="start" x="984.77" y="-319.1" font-family="Times,serif" font-size="14.00">car : Optional[float]</text>
+<text xml:space="preserve" text-anchor="start" x="984.77" y="-302.3" font-family="Times,serif" font-size="14.00">estimation_alpha : float | None</text>
+<text xml:space="preserve" text-anchor="start" x="984.77" y="-285.5" font-family="Times,serif" font-size="14.00">estimation_beta : float | None</text>
+<text xml:space="preserve" text-anchor="start" x="984.77" y="-268.7" font-family="Times,serif" font-size="14.00">estimation_r2 : float | None</text>
+<text xml:space="preserve" text-anchor="start" x="984.77" y="-251.9" font-family="Times,serif" font-size="14.00">estimation_residual_std : float | None</text>
+<text xml:space="preserve" text-anchor="start" x="984.77" y="-235.1" font-family="Times,serif" font-size="14.00">event_date : Optional[str]</text>
+<text xml:space="preserve" text-anchor="start" x="984.77" y="-218.3" font-family="Times,serif" font-size="14.00">event_id : Optional[str]</text>
+<polyline fill="none" stroke="black" points="949,-210.1 1230.19,-210.1"/>
+<text xml:space="preserve" text-anchor="start" x="957" y="-193.5" font-family="Times,serif" font-size="14.00">get_dataframe(name: str | None): pl.DataFrame</text>
+<text xml:space="preserve" text-anchor="start" x="957" y="-176.7" font-family="Times,serif" font-size="14.00">summary(): str</text>
+</g>
+<!-- diagnostic.config.portfolio_config.AggregationSettings -->
+<g id="node6" class="node">
+<title>diagnostic.config.portfolio_config.AggregationSettings</title>
+<polygon fill="none" stroke="black" points="1247.89,-210.5 1247.89,-368.9 1629.3,-368.9 1629.3,-210.5 1247.89,-210.5"/>
+<text xml:space="preserve" text-anchor="start" x="1381.05" y="-352.3" font-family="Times,serif" font-size="14.00">AggregationSettings</text>
+<polyline fill="none" stroke="black" points="1247.89,-344.1 1629.3,-344.1"/>
+<text xml:space="preserve" text-anchor="start" x="1312.99" y="-327.5" font-family="Times,serif" font-size="14.00">align_to_calendar : Optional[bool]</text>
+<text xml:space="preserve" text-anchor="start" x="1312.99" y="-310.7" font-family="Times,serif" font-size="14.00">compute_rolling : Optional[bool]</text>
+<text xml:space="preserve" text-anchor="start" x="1312.99" y="-293.9" font-family="Times,serif" font-size="14.00">frequencies : Optional[list[TimeFrequency]]</text>
+<text xml:space="preserve" text-anchor="start" x="1312.99" y="-277.1" font-family="Times,serif" font-size="14.00">min_periods : PositiveInt | None</text>
+<text xml:space="preserve" text-anchor="start" x="1312.99" y="-260.3" font-family="Times,serif" font-size="14.00">rolling_windows : Optional[list[PositiveInt]]</text>
+<polyline fill="none" stroke="black" points="1247.89,-252.1 1629.3,-252.1"/>
+<text xml:space="preserve" text-anchor="start" x="1255.89" y="-235.5" font-family="Times,serif" font-size="14.00">check_frequencies(v: list[TimeFrequency]): list[TimeFrequency]</text>
+<text xml:space="preserve" text-anchor="start" x="1255.89" y="-218.7" font-family="Times,serif" font-size="14.00">check_rolling_windows(v: list[int]): list[int]</text>
+</g>
+<!-- diagnostic.evaluation.trade_shap.alignment.AlignmentResult -->
+<g id="node7" class="node">
+<title>diagnostic.evaluation.trade_shap.alignment.AlignmentResult</title>
+<polygon fill="none" stroke="black" points="1647.73,-235.7 1647.73,-343.7 1797.47,-343.7 1797.47,-235.7 1647.73,-235.7"/>
+<text xml:space="preserve" text-anchor="start" x="1674.77" y="-327.1" font-family="Times,serif" font-size="14.00">AlignmentResult</text>
+<polyline fill="none" stroke="black" points="1647.73,-318.9 1797.47,-318.9"/>
+<text xml:space="preserve" text-anchor="start" x="1655.73" y="-302.3" font-family="Times,serif" font-size="14.00">distance_seconds : float</text>
+<text xml:space="preserve" text-anchor="start" x="1655.73" y="-285.5" font-family="Times,serif" font-size="14.00">exact : bool</text>
+<text xml:space="preserve" text-anchor="start" x="1655.73" y="-268.7" font-family="Times,serif" font-size="14.00">index : int | None</text>
+<polyline fill="none" stroke="black" points="1647.73,-260.5 1797.47,-260.5"/>
+<text xml:space="preserve" text-anchor="start" x="1720.85" y="-243.9" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.config.trade_analysis_config.AlignmentSettings -->
+<g id="node8" class="node">
+<title>diagnostic.config.trade_analysis_config.AlignmentSettings</title>
+<polygon fill="none" stroke="black" points="1815.35,-227.3 1815.35,-352.1 2145.84,-352.1 2145.84,-227.3 1815.35,-227.3"/>
+<text xml:space="preserve" text-anchor="start" x="1928.1" y="-335.5" font-family="Times,serif" font-size="14.00">AlignmentSettings</text>
+<polyline fill="none" stroke="black" points="1815.35,-327.3 2145.84,-327.3"/>
+<text xml:space="preserve" text-anchor="start" x="1823.35" y="-310.7" font-family="Times,serif" font-size="14.00">missing_strategy : Optional[Literal['error', 'skip', 'zero']]</text>
+<text xml:space="preserve" text-anchor="start" x="1823.35" y="-293.9" font-family="Times,serif" font-size="14.00">mode : Optional[Literal['entry', 'nearest', 'average']]</text>
+<text xml:space="preserve" text-anchor="start" x="1823.35" y="-277.1" font-family="Times,serif" font-size="14.00">tolerance : Optional[PositiveInt]</text>
+<text xml:space="preserve" text-anchor="start" x="1823.35" y="-260.3" font-family="Times,serif" font-size="14.00">top_n_features : PositiveInt | None</text>
+<polyline fill="none" stroke="black" points="1815.35,-252.1 2145.84,-252.1"/>
+<text xml:space="preserve" text-anchor="start" x="1889.63" y="-235.5" font-family="Times,serif" font-size="14.00">warn_large_tolerance(v: int): int</text>
+</g>
+<!-- diagnostic.config.barrier_config.AnalysisSettings -->
+<g id="node9" class="node">
+<title>diagnostic.config.barrier_config.AnalysisSettings</title>
+<polygon fill="none" stroke="black" points="2163.34,-185.3 2163.34,-394.1 2439.85,-394.1 2439.85,-185.3 2163.34,-185.3"/>
+<text xml:space="preserve" text-anchor="start" x="2254.54" y="-377.5" font-family="Times,serif" font-size="14.00">AnalysisSettings</text>
+<polyline fill="none" stroke="black" points="2163.34,-369.3 2439.85,-369.3"/>
+<text xml:space="preserve" text-anchor="start" x="2171.34" y="-352.7" font-family="Times,serif" font-size="14.00">bootstrap_n_resamples : Optional[int]</text>
+<text xml:space="preserve" text-anchor="start" x="2171.34" y="-335.9" font-family="Times,serif" font-size="14.00">decile_method : Optional[DecileMethod]</text>
+<text xml:space="preserve" text-anchor="start" x="2171.34" y="-319.1" font-family="Times,serif" font-size="14.00">drop_timeout : Optional[bool]</text>
+<text xml:space="preserve" text-anchor="start" x="2171.34" y="-302.3" font-family="Times,serif" font-size="14.00">filter_zscore : float | None</text>
+<text xml:space="preserve" text-anchor="start" x="2171.34" y="-285.5" font-family="Times,serif" font-size="14.00">hit_rate_min_observations : Optional[int]</text>
+<text xml:space="preserve" text-anchor="start" x="2171.34" y="-268.7" font-family="Times,serif" font-size="14.00">min_observations_per_quantile : Optional[int]</text>
+<text xml:space="preserve" text-anchor="start" x="2171.34" y="-251.9" font-family="Times,serif" font-size="14.00">n_quantiles : Optional[int]</text>
+<text xml:space="preserve" text-anchor="start" x="2171.34" y="-235.1" font-family="Times,serif" font-size="14.00">profit_factor_epsilon : Optional[float]</text>
+<text xml:space="preserve" text-anchor="start" x="2171.34" y="-218.3" font-family="Times,serif" font-size="14.00">significance_level : Optional[float]</text>
+<polyline fill="none" stroke="black" points="2163.34,-210.1 2439.85,-210.1"/>
+<text xml:space="preserve" text-anchor="start" x="2299.85" y="-193.5" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.config.signal_config.AnalysisSettings -->
+<g id="node10" class="node">
+<title>diagnostic.config.signal_config.AnalysisSettings</title>
+<polygon fill="none" stroke="black" points="2457.67,-126.5 2457.67,-452.9 2787.52,-452.9 2787.52,-126.5 2457.67,-126.5"/>
+<text xml:space="preserve" text-anchor="start" x="2575.54" y="-436.3" font-family="Times,serif" font-size="14.00">AnalysisSettings</text>
+<polyline fill="none" stroke="black" points="2457.67,-428.1 2787.52,-428.1"/>
+<text xml:space="preserve" text-anchor="start" x="2495.07" y="-411.5" font-family="Times,serif" font-size="14.00">autocorrelation_lags : Optional[int]</text>
+<text xml:space="preserve" text-anchor="start" x="2495.07" y="-394.7" font-family="Times,serif" font-size="14.00">compute_turnover : Optional[bool]</text>
+<text xml:space="preserve" text-anchor="start" x="2495.07" y="-377.9" font-family="Times,serif" font-size="14.00">cost_per_trade : Optional[float]</text>
+<text xml:space="preserve" text-anchor="start" x="2495.07" y="-361.1" font-family="Times,serif" font-size="14.00">cumulative_returns : Optional[bool]</text>
+<text xml:space="preserve" text-anchor="start" x="2495.07" y="-344.3" font-family="Times,serif" font-size="14.00">filter_zscore : float | None</text>
+<text xml:space="preserve" text-anchor="start" x="2495.07" y="-327.5" font-family="Times,serif" font-size="14.00">group_column : str | None</text>
+<text xml:space="preserve" text-anchor="start" x="2495.07" y="-310.7" font-family="Times,serif" font-size="14.00">hac_lags : int | None</text>
+<text xml:space="preserve" text-anchor="start" x="2495.07" y="-293.9" font-family="Times,serif" font-size="14.00">ic_by_group : Optional[bool]</text>
+<text xml:space="preserve" text-anchor="start" x="2495.07" y="-277.1" font-family="Times,serif" font-size="14.00">ic_method : Optional[ICMethod]</text>
+<text xml:space="preserve" text-anchor="start" x="2495.07" y="-260.3" font-family="Times,serif" font-size="14.00">max_loss : Optional[float]</text>
+<text xml:space="preserve" text-anchor="start" x="2495.07" y="-243.5" font-family="Times,serif" font-size="14.00">periods : Optional[tuple[int, ...]]</text>
+<text xml:space="preserve" text-anchor="start" x="2495.07" y="-226.7" font-family="Times,serif" font-size="14.00">quantile_labels : list[str] | None</text>
+<text xml:space="preserve" text-anchor="start" x="2495.07" y="-209.9" font-family="Times,serif" font-size="14.00">quantile_method : Optional[QuantileMethod]</text>
+<text xml:space="preserve" text-anchor="start" x="2495.07" y="-193.1" font-family="Times,serif" font-size="14.00">quantiles : Optional[int]</text>
+<text xml:space="preserve" text-anchor="start" x="2495.07" y="-176.3" font-family="Times,serif" font-size="14.00">spread_confidence : Optional[float]</text>
+<text xml:space="preserve" text-anchor="start" x="2495.07" y="-159.5" font-family="Times,serif" font-size="14.00">zero_aware : Optional[bool]</text>
+<polyline fill="none" stroke="black" points="2457.67,-151.3 2787.52,-151.3"/>
+<text xml:space="preserve" text-anchor="start" x="2465.67" y="-134.7" font-family="Times,serif" font-size="14.00">validate_periods(v: tuple[int, ...] | list[int]): tuple[int, ...]</text>
+</g>
+<!-- diagnostic.integration.data_contract.AnomalyType -->
+<g id="node11" class="node">
+<title>diagnostic.integration.data_contract.AnomalyType</title>
+<polygon fill="none" stroke="black" points="2805.16,-252.5 2805.16,-326.9 2902.03,-326.9 2902.03,-252.5 2805.16,-252.5"/>
+<text xml:space="preserve" text-anchor="start" x="2813.16" y="-310.3" font-family="Times,serif" font-size="14.00">AnomalyType</text>
+<polyline fill="none" stroke="black" points="2805.16,-302.1 2902.03,-302.1"/>
+<text xml:space="preserve" text-anchor="start" x="2838.44" y="-285.5" font-family="Times,serif" font-size="14.00">name</text>
+<polyline fill="none" stroke="black" points="2805.16,-277.3 2902.03,-277.3"/>
+<text xml:space="preserve" text-anchor="start" x="2851.85" y="-260.7" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.evaluation.factor.results.AttributionResult -->
+<g id="node12" class="node">
+<title>diagnostic.evaluation.factor.results.AttributionResult</title>
+<polygon fill="none" stroke="black" points="2919.6,-109.7 2919.6,-469.7 3171.59,-469.7 3171.59,-109.7 2919.6,-109.7"/>
+<text xml:space="preserve" text-anchor="start" x="2996.6" y="-453.1" font-family="Times,serif" font-size="14.00">AttributionResult</text>
+<polyline fill="none" stroke="black" points="2919.6,-444.9 3171.59,-444.9"/>
+<text xml:space="preserve" text-anchor="start" x="2927.6" y="-428.3" font-family="Times,serif" font-size="14.00">alpha_contribution : ndarray</text>
+<text xml:space="preserve" text-anchor="start" x="2927.6" y="-411.5" font-family="Times,serif" font-size="14.00">attribution_ci : dict[str, tuple[float, float]]</text>
+<text xml:space="preserve" text-anchor="start" x="2927.6" y="-394.7" font-family="Times,serif" font-size="14.00">attribution_se : dict[str, float]</text>
+<text xml:space="preserve" text-anchor="start" x="2927.6" y="-377.9" font-family="Times,serif" font-size="14.00">confidence_level : float</text>
+<text xml:space="preserve" text-anchor="start" x="2927.6" y="-361.1" font-family="Times,serif" font-size="14.00">cumulative_alpha : ndarray</text>
+<text xml:space="preserve" text-anchor="start" x="2927.6" y="-344.3" font-family="Times,serif" font-size="14.00">cumulative_factor : dict[str, np.ndarray]</text>
+<text xml:space="preserve" text-anchor="start" x="2927.6" y="-327.5" font-family="Times,serif" font-size="14.00">cumulative_residual : ndarray</text>
+<text xml:space="preserve" text-anchor="start" x="2927.6" y="-310.7" font-family="Times,serif" font-size="14.00">cumulative_total : ndarray</text>
+<text xml:space="preserve" text-anchor="start" x="2927.6" y="-293.9" font-family="Times,serif" font-size="14.00">factor_contributions : dict[str, np.ndarray]</text>
+<text xml:space="preserve" text-anchor="start" x="2927.6" y="-277.1" font-family="Times,serif" font-size="14.00">factor_names : list[str]</text>
+<text xml:space="preserve" text-anchor="start" x="2927.6" y="-260.3" font-family="Times,serif" font-size="14.00">idiosyncratic_se : float</text>
+<text xml:space="preserve" text-anchor="start" x="2927.6" y="-243.5" font-family="Times,serif" font-size="14.00">lag : int</text>
+<text xml:space="preserve" text-anchor="start" x="2927.6" y="-226.7" font-family="Times,serif" font-size="14.00">residual : ndarray</text>
+<text xml:space="preserve" text-anchor="start" x="2927.6" y="-209.9" font-family="Times,serif" font-size="14.00">summary_pct : dict[str, float]</text>
+<text xml:space="preserve" text-anchor="start" x="2927.6" y="-193.1" font-family="Times,serif" font-size="14.00">timestamps : ndarray</text>
+<text xml:space="preserve" text-anchor="start" x="2927.6" y="-176.3" font-family="Times,serif" font-size="14.00">window : int</text>
+<polyline fill="none" stroke="black" points="2919.6,-168.1 3171.59,-168.1"/>
+<text xml:space="preserve" text-anchor="start" x="2962.02" y="-151.5" font-family="Times,serif" font-size="14.00">summary(): str</text>
+<text xml:space="preserve" text-anchor="start" x="2962.02" y="-134.7" font-family="Times,serif" font-size="14.00">to_dataframe(): pl.DataFrame</text>
+<text xml:space="preserve" text-anchor="start" x="2962.02" y="-117.9" font-family="Times,serif" font-size="14.00">to_dict(): dict[str, Any]</text>
+</g>
+<!-- diagnostic.evaluation.autocorrelation.AutocorrelationAnalysisResult -->
+<g id="node13" class="node">
+<title>diagnostic.evaluation.autocorrelation.AutocorrelationAnalysisResult</title>
+<polygon fill="none" stroke="black" points="3190.01,-176.9 3190.01,-402.5 3443.18,-402.5 3443.18,-176.9 3190.01,-176.9"/>
+<text xml:space="preserve" text-anchor="start" x="3229.89" y="-385.9" font-family="Times,serif" font-size="14.00">AutocorrelationAnalysisResult</text>
+<polyline fill="none" stroke="black" points="3190.01,-377.7 3443.18,-377.7"/>
+<text xml:space="preserve" text-anchor="start" x="3198.01" y="-361.1" font-family="Times,serif" font-size="14.00">acf_result</text>
+<text xml:space="preserve" text-anchor="start" x="3198.01" y="-344.3" font-family="Times,serif" font-size="14.00">is_white_noise : bool</text>
+<text xml:space="preserve" text-anchor="start" x="3198.01" y="-327.5" font-family="Times,serif" font-size="14.00">pacf_result</text>
+<text xml:space="preserve" text-anchor="start" x="3198.01" y="-310.7" font-family="Times,serif" font-size="14.00">significant_acf_lags</text>
+<text xml:space="preserve" text-anchor="start" x="3198.01" y="-293.9" font-family="Times,serif" font-size="14.00">significant_pacf_lags</text>
+<text xml:space="preserve" text-anchor="start" x="3198.01" y="-277.1" font-family="Times,serif" font-size="14.00">suggested_ar_order : int</text>
+<text xml:space="preserve" text-anchor="start" x="3198.01" y="-260.3" font-family="Times,serif" font-size="14.00">suggested_arima_order : tuple[int, int, int]</text>
+<text xml:space="preserve" text-anchor="start" x="3198.01" y="-243.5" font-family="Times,serif" font-size="14.00">suggested_d_order : int</text>
+<text xml:space="preserve" text-anchor="start" x="3198.01" y="-226.7" font-family="Times,serif" font-size="14.00">suggested_ma_order : int</text>
+<text xml:space="preserve" text-anchor="start" x="3198.01" y="-209.9" font-family="Times,serif" font-size="14.00">summary_df : DataFrame</text>
+<polyline fill="none" stroke="black" points="3190.01,-201.7 3443.18,-201.7"/>
+<text xml:space="preserve" text-anchor="start" x="3314.85" y="-185.1" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.integration.backtest_profile.AvailabilityInfo -->
+<g id="node14" class="node">
+<title>diagnostic.integration.backtest_profile.AvailabilityInfo</title>
+<polygon fill="none" stroke="black" points="3461,-227.3 3461,-352.1 3604.19,-352.1 3604.19,-227.3 3461,-227.3"/>
+<text xml:space="preserve" text-anchor="start" x="3487.5" y="-335.5" font-family="Times,serif" font-size="14.00">AvailabilityInfo</text>
+<polyline fill="none" stroke="black" points="3461,-327.3 3604.19,-327.3"/>
+<text xml:space="preserve" text-anchor="start" x="3469" y="-310.7" font-family="Times,serif" font-size="14.00">coverage : float | None</text>
+<text xml:space="preserve" text-anchor="start" x="3469" y="-293.9" font-family="Times,serif" font-size="14.00">fallback : str | None</text>
+<text xml:space="preserve" text-anchor="start" x="3469" y="-277.1" font-family="Times,serif" font-size="14.00">reason : str | None</text>
+<text xml:space="preserve" text-anchor="start" x="3469" y="-260.3" font-family="Times,serif" font-size="14.00">status</text>
+<polyline fill="none" stroke="black" points="3461,-252.1 3604.19,-252.1"/>
+<text xml:space="preserve" text-anchor="start" x="3530.85" y="-235.5" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.integration.backtest_profile.AvailabilityState -->
+<g id="node15" class="node">
+<title>diagnostic.integration.backtest_profile.AvailabilityState</title>
+<polygon fill="none" stroke="black" points="3622.16,-252.5 3622.16,-326.9 3733.03,-326.9 3733.03,-252.5 3622.16,-252.5"/>
+<text xml:space="preserve" text-anchor="start" x="3630.16" y="-310.3" font-family="Times,serif" font-size="14.00">AvailabilityState</text>
+<polyline fill="none" stroke="black" points="3622.16,-302.1 3733.03,-302.1"/>
+<text xml:space="preserve" text-anchor="start" x="3662.44" y="-285.5" font-family="Times,serif" font-size="14.00">name</text>
+<polyline fill="none" stroke="black" points="3622.16,-277.3 3733.03,-277.3"/>
+<text xml:space="preserve" text-anchor="start" x="3675.85" y="-260.7" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.integration.backtest_profile.BacktestAvailability -->
+<g id="node16" class="node">
+<title>diagnostic.integration.backtest_profile.BacktestAvailability</title>
+<polygon fill="none" stroke="black" points="3751.46,-235.7 3751.46,-343.7 3965.73,-343.7 3965.73,-235.7 3751.46,-235.7"/>
+<text xml:space="preserve" text-anchor="start" x="3801.06" y="-327.1" font-family="Times,serif" font-size="14.00">BacktestAvailability</text>
+<polyline fill="none" stroke="black" points="3751.46,-318.9 3965.73,-318.9"/>
+<text xml:space="preserve" text-anchor="start" x="3759.46" y="-302.3" font-family="Times,serif" font-size="14.00">families : dict[str, AvailabilityInfo]</text>
+<text xml:space="preserve" text-anchor="start" x="3759.46" y="-285.5" font-family="Times,serif" font-size="14.00">metrics : dict[str, AvailabilityInfo]</text>
+<text xml:space="preserve" text-anchor="start" x="3759.46" y="-268.7" font-family="Times,serif" font-size="14.00">surfaces : dict[str, AvailabilityInfo]</text>
+<polyline fill="none" stroke="black" points="3751.46,-260.5 3965.73,-260.5"/>
+<text xml:space="preserve" text-anchor="start" x="3856.85" y="-243.9" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.visualization.backtest.dashboard_model.BacktestDashboardModel -->
+<g id="node17" class="node">
+<title>diagnostic.visualization.backtest.dashboard_model.BacktestDashboardModel</title>
+<polygon fill="none" stroke="black" points="3983.45,-252.5 3983.45,-326.9 4307.75,-326.9 4307.75,-252.5 3983.45,-252.5"/>
+<text xml:space="preserve" text-anchor="start" x="4072.89" y="-310.3" font-family="Times,serif" font-size="14.00">BacktestDashboardModel</text>
+<polyline fill="none" stroke="black" points="3983.45,-302.1 4307.75,-302.1"/>
+<text xml:space="preserve" text-anchor="start" x="4016.52" y="-285.5" font-family="Times,serif" font-size="14.00">workspaces : list[BacktestWorkspaceContent]</text>
+<polyline fill="none" stroke="black" points="3983.45,-277.3 4307.75,-277.3"/>
+<text xml:space="preserve" text-anchor="start" x="3991.45" y="-260.7" font-family="Times,serif" font-size="14.00">visible_workspaces(): list[BacktestWorkspaceContent]</text>
+</g>
+<!-- diagnostic.visualization.backtest.presets.BacktestDashboardPreset -->
+<g id="node18" class="node">
+<title>diagnostic.visualization.backtest.presets.BacktestDashboardPreset</title>
+<polygon fill="none" stroke="black" points="4325.54,-235.7 4325.54,-343.7 4517.65,-343.7 4517.65,-235.7 4325.54,-235.7"/>
+<text xml:space="preserve" text-anchor="start" x="4350.06" y="-327.1" font-family="Times,serif" font-size="14.00">BacktestDashboardPreset</text>
+<polyline fill="none" stroke="black" points="4325.54,-318.9 4517.65,-318.9"/>
+<text xml:space="preserve" text-anchor="start" x="4333.54" y="-302.3" font-family="Times,serif" font-size="14.00">hero_metrics : tuple[str, ...]</text>
+<text xml:space="preserve" text-anchor="start" x="4333.54" y="-285.5" font-family="Times,serif" font-size="14.00">name : Literal</text>
+<text xml:space="preserve" text-anchor="start" x="4333.54" y="-268.7" font-family="Times,serif" font-size="14.00">workspace_order : tuple[str, ...]</text>
+<polyline fill="none" stroke="black" points="4325.54,-260.5 4517.65,-260.5"/>
+<text xml:space="preserve" text-anchor="start" x="4419.85" y="-243.9" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.integration.backtest_profile.BacktestProfile -->
+<g id="node19" class="node">
+<title>diagnostic.integration.backtest_profile.BacktestProfile</title>
+<polygon fill="none" stroke="black" points="4535.63,-0.5 4535.63,-578.9 4833.56,-578.9 4833.56,-0.5 4535.63,-0.5"/>
+<text xml:space="preserve" text-anchor="start" x="4641.44" y="-562.3" font-family="Times,serif" font-size="14.00">BacktestProfile</text>
+<polyline fill="none" stroke="black" points="4535.63,-554.1 4833.56,-554.1"/>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-537.5" font-family="Times,serif" font-size="14.00">activity : dict[str, Any]</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-520.7" font-family="Times,serif" font-size="14.00">attribution : dict[str, Any]</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-503.9" font-family="Times,serif" font-size="14.00">availability : BacktestAvailability</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-487.1" font-family="Times,serif" font-size="14.00">benchmark : Optional[Any]</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-470.3" font-family="Times,serif" font-size="14.00">calendar : str | None</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-453.5" font-family="Times,serif" font-size="14.00">confidence_intervals : bool</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-436.7" font-family="Times,serif" font-size="14.00">daily_returns : pl.Series</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-419.9" font-family="Times,serif" font-size="14.00">data_sources : dict[str, str]</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-403.1" font-family="Times,serif" font-size="14.00">drawdown : dict[str, Any]</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-386.3" font-family="Times,serif" font-size="14.00">edge : dict[str, Any]</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-369.5" font-family="Times,serif" font-size="14.00">equity_df : pl.DataFrame</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-352.7" font-family="Times,serif" font-size="14.00">fills_df : pl.DataFrame</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-335.9" font-family="Times,serif" font-size="14.00">has_predictions : bool</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-319.1" font-family="Times,serif" font-size="14.00">has_signals : bool</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-302.3" font-family="Times,serif" font-size="14.00">ml : dict[str, Any]</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-285.5" font-family="Times,serif" font-size="14.00">occupancy : dict[str, Any]</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-268.7" font-family="Times,serif" font-size="14.00">performance : dict[str, Any]</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-251.9" font-family="Times,serif" font-size="14.00">periods_per_year : int</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-235.1" font-family="Times,serif" font-size="14.00">portfolio_state_df : pl.DataFrame</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-218.3" font-family="Times,serif" font-size="14.00">prediction_enriched_trades_df : pl.DataFrame</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-201.5" font-family="Times,serif" font-size="14.00">predictions_df : pl.DataFrame</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-184.7" font-family="Times,serif" font-size="14.00">predictions_override : Optional[Any]</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-167.9" font-family="Times,serif" font-size="14.00">quote_coverage_threshold : float</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-151.1" font-family="Times,serif" font-size="14.00">resolved_calendar : str | None</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-134.3" font-family="Times,serif" font-size="14.00">result</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-117.5" font-family="Times,serif" font-size="14.00">signals_df : pl.DataFrame</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-100.7" font-family="Times,serif" font-size="14.00">signals_override : Optional[Any]</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-83.9" font-family="Times,serif" font-size="14.00">strategy_metadata : dict[str, Any]</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-67.1" font-family="Times,serif" font-size="14.00">strategy_metadata_override : dict[str, Any] | None</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-50.3" font-family="Times,serif" font-size="14.00">summary : dict[str, Any]</text>
+<text xml:space="preserve" text-anchor="start" x="4543.63" y="-33.5" font-family="Times,serif" font-size="14.00">trades_df : pl.DataFrame</text>
+<polyline fill="none" stroke="black" points="4535.63,-25.3 4833.56,-25.3"/>
+<text xml:space="preserve" text-anchor="start" x="4682.85" y="-8.7" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.integration.report_metadata.BacktestReportMetadata -->
+<g id="node20" class="node">
+<title>diagnostic.integration.report_metadata.BacktestReportMetadata</title>
+<polygon fill="none" stroke="black" points="4851.61,-118.1 4851.61,-461.3 5327.58,-461.3 5327.58,-118.1 4851.61,-118.1"/>
+<text xml:space="preserve" text-anchor="start" x="5020.4" y="-444.7" font-family="Times,serif" font-size="14.00">BacktestReportMetadata</text>
+<polyline fill="none" stroke="black" points="4851.61,-436.5 5327.58,-436.5"/>
+<text xml:space="preserve" text-anchor="start" x="5000.33" y="-419.9" font-family="Times,serif" font-size="14.00">benchmark_name : str | None</text>
+<text xml:space="preserve" text-anchor="start" x="5000.33" y="-403.1" font-family="Times,serif" font-size="14.00">calendar : str | None</text>
+<text xml:space="preserve" text-anchor="start" x="5000.33" y="-386.3" font-family="Times,serif" font-size="14.00">cost_summary : str | None</text>
+<text xml:space="preserve" text-anchor="start" x="5000.33" y="-369.5" font-family="Times,serif" font-size="14.00">data_summary : str | None</text>
+<text xml:space="preserve" text-anchor="start" x="5000.33" y="-352.7" font-family="Times,serif" font-size="14.00">evaluation_window : str | None</text>
+<text xml:space="preserve" text-anchor="start" x="5000.33" y="-335.9" font-family="Times,serif" font-size="14.00">execution_summary : str | None</text>
+<text xml:space="preserve" text-anchor="start" x="5000.33" y="-319.1" font-family="Times,serif" font-size="14.00">library_version : str | None</text>
+<text xml:space="preserve" text-anchor="start" x="5000.33" y="-302.3" font-family="Times,serif" font-size="14.00">ml_summary : str | None</text>
+<text xml:space="preserve" text-anchor="start" x="5000.33" y="-285.5" font-family="Times,serif" font-size="14.00">run_id : str | None</text>
+<text xml:space="preserve" text-anchor="start" x="5000.33" y="-268.7" font-family="Times,serif" font-size="14.00">strategy_id : str | None</text>
+<text xml:space="preserve" text-anchor="start" x="5000.33" y="-251.9" font-family="Times,serif" font-size="14.00">strategy_name : str | None</text>
+<text xml:space="preserve" text-anchor="start" x="5000.33" y="-235.1" font-family="Times,serif" font-size="14.00">subtitle : str | None</text>
+<text xml:space="preserve" text-anchor="start" x="5000.33" y="-218.3" font-family="Times,serif" font-size="14.00">title : str | None</text>
+<text xml:space="preserve" text-anchor="start" x="5000.33" y="-201.5" font-family="Times,serif" font-size="14.00">universe : str | None</text>
+<polyline fill="none" stroke="black" points="4851.61,-193.3 5327.58,-193.3"/>
+<text xml:space="preserve" text-anchor="start" x="4859.61" y="-176.7" font-family="Times,serif" font-size="14.00">merged_with(fallback: BacktestReportMetadata | None): BacktestReportMetadata</text>
+<text xml:space="preserve" text-anchor="start" x="4859.61" y="-159.9" font-family="Times,serif" font-size="14.00">resolve_benchmark_name(fallback: str): str</text>
+<text xml:space="preserve" text-anchor="start" x="4859.61" y="-143.1" font-family="Times,serif" font-size="14.00">resolve_subtitle(): str</text>
+<text xml:space="preserve" text-anchor="start" x="4859.61" y="-126.3" font-family="Times,serif" font-size="14.00">resolve_title(): str</text>
+</g>
+<!-- diagnostic.visualization.backtest.dashboard_model.BacktestSectionContent -->
+<g id="node21" class="node">
+<title>diagnostic.visualization.backtest.dashboard_model.BacktestSectionContent</title>
+<polygon fill="none" stroke="black" points="5345.33,-244.1 5345.33,-335.3 5495.86,-335.3 5495.86,-244.1 5345.33,-244.1"/>
+<text xml:space="preserve" text-anchor="start" x="5353.33" y="-318.7" font-family="Times,serif" font-size="14.00">BacktestSectionContent</text>
+<polyline fill="none" stroke="black" points="5345.33,-310.5 5495.86,-310.5"/>
+<text xml:space="preserve" text-anchor="start" x="5395.32" y="-293.9" font-family="Times,serif" font-size="14.00">html : str</text>
+<text xml:space="preserve" text-anchor="start" x="5395.32" y="-277.1" font-family="Times,serif" font-size="14.00">section</text>
+<polyline fill="none" stroke="black" points="5345.33,-268.9 5495.86,-268.9"/>
+<text xml:space="preserve" text-anchor="start" x="5418.85" y="-252.3" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.visualization.backtest.tearsheet.BacktestTearsheet -->
+<g id="node22" class="node">
+<title>diagnostic.visualization.backtest.tearsheet.BacktestTearsheet</title>
+<polygon fill="none" stroke="black" points="5513.48,-25.7 5513.48,-553.7 6003.71,-553.7 6003.71,-25.7 5513.48,-25.7"/>
+<text xml:space="preserve" text-anchor="start" x="5707.29" y="-537.1" font-family="Times,serif" font-size="14.00">BacktestTearsheet</text>
+<polyline fill="none" stroke="black" points="5513.48,-528.9 6003.71,-528.9"/>
+<text xml:space="preserve" text-anchor="start" x="5612.84" y="-512.3" font-family="Times,serif" font-size="14.00">benchmark_name : str</text>
+<text xml:space="preserve" text-anchor="start" x="5612.84" y="-495.5" font-family="Times,serif" font-size="14.00">benchmark_returns : pl.Series | np.ndarray | None</text>
+<text xml:space="preserve" text-anchor="start" x="5612.84" y="-478.7" font-family="Times,serif" font-size="14.00">equity_curve : pl.DataFrame | None</text>
+<text xml:space="preserve" text-anchor="start" x="5612.84" y="-461.9" font-family="Times,serif" font-size="14.00">factor_data : FactorData | None</text>
+<text xml:space="preserve" text-anchor="start" x="5612.84" y="-445.1" font-family="Times,serif" font-size="14.00">metrics : dict[str, Any]</text>
+<text xml:space="preserve" text-anchor="start" x="5612.84" y="-428.3" font-family="Times,serif" font-size="14.00">n_trials : int | None</text>
+<text xml:space="preserve" text-anchor="start" x="5612.84" y="-411.5" font-family="Times,serif" font-size="14.00">profile : BacktestProfile | None</text>
+<text xml:space="preserve" text-anchor="start" x="5612.84" y="-394.7" font-family="Times,serif" font-size="14.00">report_metadata : BacktestReportMetadata | None</text>
+<text xml:space="preserve" text-anchor="start" x="5612.84" y="-377.9" font-family="Times,serif" font-size="14.00">returns : pl.Series | np.ndarray | None</text>
+<text xml:space="preserve" text-anchor="start" x="5612.84" y="-361.1" font-family="Times,serif" font-size="14.00">shap_result : TradeShapResult | None</text>
+<text xml:space="preserve" text-anchor="start" x="5612.84" y="-344.3" font-family="Times,serif" font-size="14.00">subtitle : str | None</text>
+<text xml:space="preserve" text-anchor="start" x="5612.84" y="-327.5" font-family="Times,serif" font-size="14.00">template</text>
+<text xml:space="preserve" text-anchor="start" x="5612.84" y="-310.7" font-family="Times,serif" font-size="14.00">theme : Literal['default', 'dark', 'print', 'presentation']</text>
+<text xml:space="preserve" text-anchor="start" x="5612.84" y="-293.9" font-family="Times,serif" font-size="14.00">title : str | None</text>
+<text xml:space="preserve" text-anchor="start" x="5612.84" y="-277.1" font-family="Times,serif" font-size="14.00">trades : pl.DataFrame | None</text>
+<polyline fill="none" stroke="black" points="5513.48,-268.9 6003.71,-268.9"/>
+<text xml:space="preserve" text-anchor="start" x="5521.48" y="-252.3" font-family="Times,serif" font-size="14.00">add_benchmark(returns: pl.Series | np.ndarray, name: str): BacktestTearsheet</text>
+<text xml:space="preserve" text-anchor="start" x="5521.48" y="-235.5" font-family="Times,serif" font-size="14.00">add_equity_curve(equity: pl.DataFrame): BacktestTearsheet</text>
+<text xml:space="preserve" text-anchor="start" x="5521.48" y="-218.7" font-family="Times,serif" font-size="14.00">add_factor_data(factor_data: FactorData): BacktestTearsheet</text>
+<text xml:space="preserve" text-anchor="start" x="5521.48" y="-201.9" font-family="Times,serif" font-size="14.00">add_metrics(metrics: dict[str, Any]): BacktestTearsheet</text>
+<text xml:space="preserve" text-anchor="start" x="5521.48" y="-185.1" font-family="Times,serif" font-size="14.00">add_profile(profile: BacktestProfile): BacktestTearsheet</text>
+<text xml:space="preserve" text-anchor="start" x="5521.48" y="-168.3" font-family="Times,serif" font-size="14.00">add_report_metadata(report_metadata: BacktestReportMetadata): BacktestTearsheet</text>
+<text xml:space="preserve" text-anchor="start" x="5521.48" y="-151.5" font-family="Times,serif" font-size="14.00">add_returns(returns: pl.Series | np.ndarray): BacktestTearsheet</text>
+<text xml:space="preserve" text-anchor="start" x="5521.48" y="-134.7" font-family="Times,serif" font-size="14.00">add_shap_result(shap_result: TradeShapResult): BacktestTearsheet</text>
+<text xml:space="preserve" text-anchor="start" x="5521.48" y="-117.9" font-family="Times,serif" font-size="14.00">add_trades(trades: pl.DataFrame): BacktestTearsheet</text>
+<text xml:space="preserve" text-anchor="start" x="5521.48" y="-101.1" font-family="Times,serif" font-size="14.00">disable_section(name: str): BacktestTearsheet</text>
+<text xml:space="preserve" text-anchor="start" x="5521.48" y="-84.3" font-family="Times,serif" font-size="14.00">enable_section(name: str): BacktestTearsheet</text>
+<text xml:space="preserve" text-anchor="start" x="5521.48" y="-67.5" font-family="Times,serif" font-size="14.00">generate(output_path: str | Path | None, interactive: bool, include_plotlyjs: bool): str</text>
+<text xml:space="preserve" text-anchor="start" x="5521.48" y="-50.7" font-family="Times,serif" font-size="14.00">set_n_trials(n: int): BacktestTearsheet</text>
+<text xml:space="preserve" text-anchor="start" x="5521.48" y="-33.9" font-family="Times,serif" font-size="14.00">set_title(title: str | None, subtitle: str | None): BacktestTearsheet</text>
+</g>
+<!-- diagnostic.evaluation.uncertainty.BacktestUncertaintyResult -->
+<g id="node23" class="node">
+<title>diagnostic.evaluation.uncertainty.BacktestUncertaintyResult</title>
+<polygon fill="none" stroke="black" points="6021.8,-76.1 6021.8,-503.3 6231.39,-503.3 6231.39,-76.1 6021.8,-76.1"/>
+<text xml:space="preserve" text-anchor="start" x="6051.56" y="-486.7" font-family="Times,serif" font-size="14.00">BacktestUncertaintyResult</text>
+<polyline fill="none" stroke="black" points="6021.8,-478.5 6231.39,-478.5"/>
+<text xml:space="preserve" text-anchor="start" x="6029.8" y="-461.9" font-family="Times,serif" font-size="14.00">annualized_return : float</text>
+<text xml:space="preserve" text-anchor="start" x="6029.8" y="-445.1" font-family="Times,serif" font-size="14.00">annualized_return_ci_lower : float</text>
+<text xml:space="preserve" text-anchor="start" x="6029.8" y="-428.3" font-family="Times,serif" font-size="14.00">annualized_return_ci_upper : float</text>
+<text xml:space="preserve" text-anchor="start" x="6029.8" y="-411.5" font-family="Times,serif" font-size="14.00">annualized_return_hac_se : float</text>
+<text xml:space="preserve" text-anchor="start" x="6029.8" y="-394.7" font-family="Times,serif" font-size="14.00">bootstrap_block_length : int</text>
+<text xml:space="preserve" text-anchor="start" x="6029.8" y="-377.9" font-family="Times,serif" font-size="14.00">bootstrap_samples : int</text>
+<text xml:space="preserve" text-anchor="start" x="6029.8" y="-361.1" font-family="Times,serif" font-size="14.00">calmar : float</text>
+<text xml:space="preserve" text-anchor="start" x="6029.8" y="-344.3" font-family="Times,serif" font-size="14.00">calmar_ci_lower : float</text>
+<text xml:space="preserve" text-anchor="start" x="6029.8" y="-327.5" font-family="Times,serif" font-size="14.00">calmar_ci_upper : float</text>
+<text xml:space="preserve" text-anchor="start" x="6029.8" y="-310.7" font-family="Times,serif" font-size="14.00">max_drawdown : float</text>
+<text xml:space="preserve" text-anchor="start" x="6029.8" y="-293.9" font-family="Times,serif" font-size="14.00">max_drawdown_ci_lower : float</text>
+<text xml:space="preserve" text-anchor="start" x="6029.8" y="-277.1" font-family="Times,serif" font-size="14.00">max_drawdown_ci_upper : float</text>
+<text xml:space="preserve" text-anchor="start" x="6029.8" y="-260.3" font-family="Times,serif" font-size="14.00">n_observations : int</text>
+<text xml:space="preserve" text-anchor="start" x="6029.8" y="-243.5" font-family="Times,serif" font-size="14.00">psr_p_value : float</text>
+<text xml:space="preserve" text-anchor="start" x="6029.8" y="-226.7" font-family="Times,serif" font-size="14.00">sharpe : float</text>
+<text xml:space="preserve" text-anchor="start" x="6029.8" y="-209.9" font-family="Times,serif" font-size="14.00">sharpe_ci_lower : float</text>
+<text xml:space="preserve" text-anchor="start" x="6029.8" y="-193.1" font-family="Times,serif" font-size="14.00">sharpe_ci_upper : float</text>
+<text xml:space="preserve" text-anchor="start" x="6029.8" y="-176.3" font-family="Times,serif" font-size="14.00">sharpe_se : float</text>
+<text xml:space="preserve" text-anchor="start" x="6029.8" y="-159.5" font-family="Times,serif" font-size="14.00">sortino : float</text>
+<text xml:space="preserve" text-anchor="start" x="6029.8" y="-142.7" font-family="Times,serif" font-size="14.00">sortino_ci_lower : float</text>
+<text xml:space="preserve" text-anchor="start" x="6029.8" y="-125.9" font-family="Times,serif" font-size="14.00">sortino_ci_upper : float</text>
+<text xml:space="preserve" text-anchor="start" x="6029.8" y="-109.1" font-family="Times,serif" font-size="14.00">volatility : float</text>
+<polyline fill="none" stroke="black" points="6021.8,-100.9 6231.39,-100.9"/>
+<text xml:space="preserve" text-anchor="start" x="6048.02" y="-84.3" font-family="Times,serif" font-size="14.00">to_dict(): dict[str, float | int]</text>
+</g>
+<!-- diagnostic.visualization.backtest.dashboard_model.BacktestWorkspaceContent -->
+<g id="node24" class="node">
+<title>diagnostic.visualization.backtest.dashboard_model.BacktestWorkspaceContent</title>
+<polygon fill="none" stroke="black" points="6249.11,-235.7 6249.11,-343.7 6482.08,-343.7 6482.08,-235.7 6249.11,-235.7"/>
+<text xml:space="preserve" text-anchor="start" x="6287.84" y="-327.1" font-family="Times,serif" font-size="14.00">BacktestWorkspaceContent</text>
+<polyline fill="none" stroke="black" points="6249.11,-318.9 6482.08,-318.9"/>
+<text xml:space="preserve" text-anchor="start" x="6257.11" y="-302.3" font-family="Times,serif" font-size="14.00">is_visible : bool</text>
+<text xml:space="preserve" text-anchor="start" x="6257.11" y="-285.5" font-family="Times,serif" font-size="14.00">sections : list[BacktestSectionContent]</text>
+<text xml:space="preserve" text-anchor="start" x="6257.11" y="-268.7" font-family="Times,serif" font-size="14.00">spec</text>
+<polyline fill="none" stroke="black" points="6249.11,-260.5 6482.08,-260.5"/>
+<text xml:space="preserve" text-anchor="start" x="6363.85" y="-243.9" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.visualization.backtest.dashboard_model.BacktestWorkspaceSpec -->
+<g id="node25" class="node">
+<title>diagnostic.visualization.backtest.dashboard_model.BacktestWorkspaceSpec</title>
+<polygon fill="none" stroke="black" points="6500.4,-235.7 6500.4,-343.7 6654.79,-343.7 6654.79,-235.7 6500.4,-235.7"/>
+<text xml:space="preserve" text-anchor="start" x="6508.4" y="-327.1" font-family="Times,serif" font-size="14.00">BacktestWorkspaceSpec</text>
+<polyline fill="none" stroke="black" points="6500.4,-318.9 6654.79,-318.9"/>
+<text xml:space="preserve" text-anchor="start" x="6534.05" y="-302.3" font-family="Times,serif" font-size="14.00">description : str</text>
+<text xml:space="preserve" text-anchor="start" x="6534.05" y="-285.5" font-family="Times,serif" font-size="14.00">id : str</text>
+<text xml:space="preserve" text-anchor="start" x="6534.05" y="-268.7" font-family="Times,serif" font-size="14.00">title : str</text>
+<polyline fill="none" stroke="black" points="6500.4,-260.5 6654.79,-260.5"/>
+<text xml:space="preserve" text-anchor="start" x="6575.85" y="-243.9" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.evaluation.barrier_analysis.BarrierAnalysis -->
+<g id="node26" class="node">
+<title>diagnostic.evaluation.barrier_analysis.BarrierAnalysis</title>
+<polygon fill="none" stroke="black" points="6672.86,-168.5 6672.86,-410.9 7290.33,-410.9 7290.33,-168.5 6672.86,-168.5"/>
+<text xml:space="preserve" text-anchor="start" x="6937.28" y="-394.3" font-family="Times,serif" font-size="14.00">BarrierAnalysis</text>
+<polyline fill="none" stroke="black" points="6672.86,-386.1 7290.33,-386.1"/>
+<text xml:space="preserve" text-anchor="start" x="6901.71" y="-369.5" font-family="Times,serif" font-size="14.00">config</text>
+<text xml:space="preserve" text-anchor="start" x="6901.71" y="-352.7" font-family="Times,serif" font-size="14.00">date_range : tuple[str, str]</text>
+<text xml:space="preserve" text-anchor="start" x="6901.71" y="-335.9" font-family="Times,serif" font-size="14.00">merged_data : pl.DataFrame</text>
+<text xml:space="preserve" text-anchor="start" x="6901.71" y="-319.1" font-family="Times,serif" font-size="14.00">n_assets : int</text>
+<text xml:space="preserve" text-anchor="start" x="6901.71" y="-302.3" font-family="Times,serif" font-size="14.00">n_dates : int</text>
+<text xml:space="preserve" text-anchor="start" x="6901.71" y="-285.5" font-family="Times,serif" font-size="14.00">n_observations : int</text>
+<text xml:space="preserve" text-anchor="start" x="6901.71" y="-268.7" font-family="Times,serif" font-size="14.00">quantile_labels : list[str]</text>
+<polyline fill="none" stroke="black" points="6672.86,-260.5 7290.33,-260.5"/>
+<text xml:space="preserve" text-anchor="start" x="6680.86" y="-243.9" font-family="Times,serif" font-size="14.00">compute_hit_rates(): HitRateResult</text>
+<text xml:space="preserve" text-anchor="start" x="6680.86" y="-227.1" font-family="Times,serif" font-size="14.00">compute_precision_recall(): PrecisionRecallResult</text>
+<text xml:space="preserve" text-anchor="start" x="6680.86" y="-210.3" font-family="Times,serif" font-size="14.00">compute_profit_factor(): ProfitFactorResult</text>
+<text xml:space="preserve" text-anchor="start" x="6680.86" y="-193.5" font-family="Times,serif" font-size="14.00">compute_time_to_target(): TimeToTargetResult</text>
+<text xml:space="preserve" text-anchor="start" x="6680.86" y="-176.7" font-family="Times,serif" font-size="14.00">create_tear_sheet(include_time_to_target: bool, include_figures: bool, theme: str | None): BarrierTearSheet</text>
+</g>
+<!-- diagnostic.config.barrier_config.BarrierConfig -->
+<g id="node27" class="node">
+<title>diagnostic.config.barrier_config.BarrierConfig</title>
+<polygon fill="none" stroke="black" points="7308.34,-92.9 7308.34,-486.5 7584.85,-486.5 7584.85,-92.9 7308.34,-92.9"/>
+<text xml:space="preserve" text-anchor="start" x="7407.33" y="-469.9" font-family="Times,serif" font-size="14.00">BarrierConfig</text>
+<polyline fill="none" stroke="black" points="7308.34,-461.7 7584.85,-461.7"/>
+<text xml:space="preserve" text-anchor="start" x="7316.34" y="-445.1" font-family="Times,serif" font-size="14.00">analysis : Optional[AnalysisSettings]</text>
+<text xml:space="preserve" text-anchor="start" x="7316.34" y="-428.3" font-family="Times,serif" font-size="14.00">asset_col : str</text>
+<text xml:space="preserve" text-anchor="start" x="7316.34" y="-411.5" font-family="Times,serif" font-size="14.00">bootstrap_n_resamples : int</text>
+<text xml:space="preserve" text-anchor="start" x="7316.34" y="-394.7" font-family="Times,serif" font-size="14.00">columns : Optional[ColumnSettings]</text>
+<text xml:space="preserve" text-anchor="start" x="7316.34" y="-377.9" font-family="Times,serif" font-size="14.00">date_col : str</text>
+<text xml:space="preserve" text-anchor="start" x="7316.34" y="-361.1" font-family="Times,serif" font-size="14.00">decile_method : DecileMethod</text>
+<text xml:space="preserve" text-anchor="start" x="7316.34" y="-344.3" font-family="Times,serif" font-size="14.00">drop_timeout : bool</text>
+<text xml:space="preserve" text-anchor="start" x="7316.34" y="-327.5" font-family="Times,serif" font-size="14.00">filter_zscore : float | None</text>
+<text xml:space="preserve" text-anchor="start" x="7316.34" y="-310.7" font-family="Times,serif" font-size="14.00">hit_rate_min_observations : int</text>
+<text xml:space="preserve" text-anchor="start" x="7316.34" y="-293.9" font-family="Times,serif" font-size="14.00">label_bars_col : str</text>
+<text xml:space="preserve" text-anchor="start" x="7316.34" y="-277.1" font-family="Times,serif" font-size="14.00">label_col : str</text>
+<text xml:space="preserve" text-anchor="start" x="7316.34" y="-260.3" font-family="Times,serif" font-size="14.00">label_return_col : str</text>
+<text xml:space="preserve" text-anchor="start" x="7316.34" y="-243.5" font-family="Times,serif" font-size="14.00">min_observations_per_quantile : int</text>
+<text xml:space="preserve" text-anchor="start" x="7316.34" y="-226.7" font-family="Times,serif" font-size="14.00">n_quantiles : int</text>
+<text xml:space="preserve" text-anchor="start" x="7316.34" y="-209.9" font-family="Times,serif" font-size="14.00">profit_factor_epsilon : float</text>
+<text xml:space="preserve" text-anchor="start" x="7316.34" y="-193.1" font-family="Times,serif" font-size="14.00">return_pandas : Optional[bool]</text>
+<text xml:space="preserve" text-anchor="start" x="7316.34" y="-176.3" font-family="Times,serif" font-size="14.00">signal_col : str</text>
+<text xml:space="preserve" text-anchor="start" x="7316.34" y="-159.5" font-family="Times,serif" font-size="14.00">signal_name : Optional[str]</text>
+<text xml:space="preserve" text-anchor="start" x="7316.34" y="-142.7" font-family="Times,serif" font-size="14.00">significance_level : float</text>
+<text xml:space="preserve" text-anchor="start" x="7316.34" y="-125.9" font-family="Times,serif" font-size="14.00">visualization : Optional[VisualizationSettings]</text>
+<polyline fill="none" stroke="black" points="7308.34,-117.7 7584.85,-117.7"/>
+<text xml:space="preserve" text-anchor="start" x="7317.72" y="-101.1" font-family="Times,serif" font-size="14.00">validate_column_uniqueness(): BarrierConfig</text>
+</g>
+<!-- diagnostic.config.barrier_config.BarrierLabel -->
+<g id="node28" class="node">
+<title>diagnostic.config.barrier_config.BarrierLabel</title>
+<polygon fill="none" stroke="black" points="7602.84,-252.5 7602.84,-326.9 7690.35,-326.9 7690.35,-252.5 7602.84,-252.5"/>
+<text xml:space="preserve" text-anchor="start" x="7610.84" y="-310.3" font-family="Times,serif" font-size="14.00">BarrierLabel</text>
+<polyline fill="none" stroke="black" points="7602.84,-302.1 7690.35,-302.1"/>
+<text xml:space="preserve" text-anchor="start" x="7631.44" y="-285.5" font-family="Times,serif" font-size="14.00">name</text>
+<polyline fill="none" stroke="black" points="7602.84,-277.3 7690.35,-277.3"/>
+<text xml:space="preserve" text-anchor="start" x="7644.85" y="-260.7" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.results.barrier_results.tearsheet.BarrierTearSheet -->
+<g id="node29" class="node">
+<title>diagnostic.results.barrier_results.tearsheet.BarrierTearSheet</title>
+<polygon fill="none" stroke="black" points="7708.28,-126.5 7708.28,-452.9 8056.91,-452.9 8056.91,-126.5 7708.28,-126.5"/>
+<text xml:space="preserve" text-anchor="start" x="7834.4" y="-436.3" font-family="Times,serif" font-size="14.00">BarrierTearSheet</text>
+<polyline fill="none" stroke="black" points="7708.28,-428.1 8056.91,-428.1"/>
+<text xml:space="preserve" text-anchor="start" x="7731.52" y="-411.5" font-family="Times,serif" font-size="14.00">analysis_type : Optional[str]</text>
+<text xml:space="preserve" text-anchor="start" x="7731.52" y="-394.7" font-family="Times,serif" font-size="14.00">date_range : Optional[tuple[str, str]]</text>
+<text xml:space="preserve" text-anchor="start" x="7731.52" y="-377.9" font-family="Times,serif" font-size="14.00">figures : Optional[dict[str, Any]]</text>
+<text xml:space="preserve" text-anchor="start" x="7731.52" y="-361.1" font-family="Times,serif" font-size="14.00">hit_rate_result : HitRateResult | None</text>
+<text xml:space="preserve" text-anchor="start" x="7731.52" y="-344.3" font-family="Times,serif" font-size="14.00">n_assets : Optional[int]</text>
+<text xml:space="preserve" text-anchor="start" x="7731.52" y="-327.5" font-family="Times,serif" font-size="14.00">n_dates : Optional[int]</text>
+<text xml:space="preserve" text-anchor="start" x="7731.52" y="-310.7" font-family="Times,serif" font-size="14.00">n_observations : Optional[int]</text>
+<text xml:space="preserve" text-anchor="start" x="7731.52" y="-293.9" font-family="Times,serif" font-size="14.00">precision_recall_result : PrecisionRecallResult | None</text>
+<text xml:space="preserve" text-anchor="start" x="7731.52" y="-277.1" font-family="Times,serif" font-size="14.00">profit_factor_result : ProfitFactorResult | None</text>
+<text xml:space="preserve" text-anchor="start" x="7731.52" y="-260.3" font-family="Times,serif" font-size="14.00">signal_name : Optional[str]</text>
+<text xml:space="preserve" text-anchor="start" x="7731.52" y="-243.5" font-family="Times,serif" font-size="14.00">time_to_target_result : TimeToTargetResult | None</text>
+<polyline fill="none" stroke="black" points="7708.28,-235.3 8056.91,-235.3"/>
+<text xml:space="preserve" text-anchor="start" x="7716.28" y="-218.7" font-family="Times,serif" font-size="14.00">get_dataframe(name: str | None): pl.DataFrame</text>
+<text xml:space="preserve" text-anchor="start" x="7716.28" y="-201.9" font-family="Times,serif" font-size="14.00">list_available_dataframes(): list[str]</text>
+<text xml:space="preserve" text-anchor="start" x="7716.28" y="-185.1" font-family="Times,serif" font-size="14.00">save_html(path: str | Path, include_plotlyjs: str | bool): Path</text>
+<text xml:space="preserve" text-anchor="start" x="7716.28" y="-168.3" font-family="Times,serif" font-size="14.00">save_json(path: str | Path, exclude_figures: bool): Path</text>
+<text xml:space="preserve" text-anchor="start" x="7716.28" y="-151.5" font-family="Times,serif" font-size="14.00">show(): None</text>
+<text xml:space="preserve" text-anchor="start" x="7716.28" y="-134.7" font-family="Times,serif" font-size="14.00">summary(): str</text>
+</g>
+<!-- diagnostic.config.base.BaseConfig -->
+<g id="node30" class="node">
+<title>diagnostic.config.base.BaseConfig</title>
+<polygon fill="none" stroke="black" points="8075.08,-185.3 8075.08,-394.1 8374.12,-394.1 8374.12,-185.3 8075.08,-185.3"/>
+<text xml:space="preserve" text-anchor="start" x="8191.54" y="-377.5" font-family="Times,serif" font-size="14.00">BaseConfig</text>
+<polyline fill="none" stroke="black" points="8075.08,-369.3 8374.12,-369.3"/>
+<text xml:space="preserve" text-anchor="start" x="8148.78" y="-352.7" font-family="Times,serif" font-size="14.00">model_config : ConfigDict</text>
+<polyline fill="none" stroke="black" points="8075.08,-344.5 8374.12,-344.5"/>
+<text xml:space="preserve" text-anchor="start" x="8083.08" y="-327.9" font-family="Times,serif" font-size="14.00">diff(other: BaseConfig): dict[str, tuple[Any, Any]]</text>
+<text xml:space="preserve" text-anchor="start" x="8083.08" y="-311.1" font-family="Times,serif" font-size="14.00">from_dict(data: dict[str, Any]): BaseConfig</text>
+<text xml:space="preserve" text-anchor="start" x="8083.08" y="-294.3" font-family="Times,serif" font-size="14.00">from_file(file_path: str | Path): BaseConfig</text>
+<text xml:space="preserve" text-anchor="start" x="8083.08" y="-277.5" font-family="Times,serif" font-size="14.00">from_json(file_path: str | Path): BaseConfig</text>
+<text xml:space="preserve" text-anchor="start" x="8083.08" y="-260.7" font-family="Times,serif" font-size="14.00">from_yaml(file_path: str | Path): BaseConfig</text>
+<text xml:space="preserve" text-anchor="start" x="8083.08" y="-243.9" font-family="Times,serif" font-size="14.00">to_dict(): dict[str, Any]</text>
+<text xml:space="preserve" text-anchor="start" x="8083.08" y="-227.1" font-family="Times,serif" font-size="14.00">to_json(file_path: str | Path): None</text>
+<text xml:space="preserve" text-anchor="start" x="8083.08" y="-210.3" font-family="Times,serif" font-size="14.00">to_yaml(file_path: str | Path): None</text>
+<text xml:space="preserve" text-anchor="start" x="8083.08" y="-193.5" font-family="Times,serif" font-size="14.00">validate_fully(): list[str]</text>
+</g>
+<!-- diagnostic.visualization.dashboards.base.BaseDashboard -->
+<g id="node31" class="node">
+<title>diagnostic.visualization.dashboards.base.BaseDashboard</title>
+<polygon fill="none" stroke="black" points="8392.09,-196.5 8392.09,-382.9 8679.11,-382.9 8679.11,-196.5 8392.09,-196.5"/>
+<text xml:space="preserve" text-anchor="start" x="8491.67" y="-366.3" font-family="Times,serif" font-size="14.00">BaseDashboard</text>
+<polyline fill="none" stroke="black" points="8392.09,-358.1 8679.11,-358.1"/>
+<text xml:space="preserve" text-anchor="start" x="8443.06" y="-341.5" font-family="Times,serif" font-size="14.00">created_at : datetime</text>
+<text xml:space="preserve" text-anchor="start" x="8443.06" y="-324.7" font-family="Times,serif" font-size="14.00">height : int | None</text>
+<text xml:space="preserve" text-anchor="start" x="8443.06" y="-307.9" font-family="Times,serif" font-size="14.00">sections : list[DashboardSection]</text>
+<text xml:space="preserve" text-anchor="start" x="8443.06" y="-291.1" font-family="Times,serif" font-size="14.00">theme : Literal['light', 'dark']</text>
+<text xml:space="preserve" text-anchor="start" x="8443.06" y="-274.3" font-family="Times,serif" font-size="14.00">theme_config : dict</text>
+<text xml:space="preserve" text-anchor="start" x="8443.06" y="-257.5" font-family="Times,serif" font-size="14.00">title : str</text>
+<text xml:space="preserve" text-anchor="start" x="8443.06" y="-240.7" font-family="Times,serif" font-size="14.00">width : int | None</text>
+<polyline fill="none" stroke="black" points="8392.09,-232.5 8679.11,-232.5"/>
+<text xml:space="preserve" text-anchor="start" x="8400.09" y="-216.9" font-family="Times,serif" font-style="italic" font-size="14.00">generate</text>
+<text xml:space="preserve" text-anchor="start" x="8449.07" y="-216.9" font-family="Times,serif" font-size="14.00">(analysis_results: Any): str</text>
+<text xml:space="preserve" text-anchor="start" x="8400.09" y="-202.9" font-family="Times,serif" font-size="14.00">save(output_path: str, analysis_results: Any): str</text>
+</g>
+<!-- diagnostic.results.base.BaseResult -->
+<g id="node32" class="node">
+<title>diagnostic.results.base.BaseResult</title>
+<polygon fill="none" stroke="black" points="8697.14,-186.7 8697.14,-392.7 9016.05,-392.7 9016.05,-186.7 8697.14,-186.7"/>
+<text xml:space="preserve" text-anchor="start" x="8825.1" y="-376.1" font-family="Times,serif" font-size="14.00">BaseResult</text>
+<polyline fill="none" stroke="black" points="8697.14,-367.9 9016.05,-367.9"/>
+<text xml:space="preserve" text-anchor="start" x="8776.89" y="-351.3" font-family="Times,serif" font-size="14.00">analysis_type : Optional[str]</text>
+<text xml:space="preserve" text-anchor="start" x="8776.89" y="-334.5" font-family="Times,serif" font-size="14.00">created_at : Optional[str]</text>
+<text xml:space="preserve" text-anchor="start" x="8776.89" y="-317.7" font-family="Times,serif" font-size="14.00">model_config : ConfigDict</text>
+<text xml:space="preserve" text-anchor="start" x="8776.89" y="-300.9" font-family="Times,serif" font-size="14.00">version : Optional[str]</text>
+<polyline fill="none" stroke="black" points="8697.14,-292.7 9016.05,-292.7"/>
+<text xml:space="preserve" text-anchor="start" x="8705.14" y="-277.1" font-family="Times,serif" font-style="italic" font-size="14.00">get_dataframe</text>
+<text xml:space="preserve" text-anchor="start" x="8786.8" y="-277.1" font-family="Times,serif" font-size="14.00">(name: str | None): pl.DataFrame</text>
+<text xml:space="preserve" text-anchor="start" x="8705.14" y="-263.1" font-family="Times,serif" font-size="14.00">get_dataframe_schema(name: str | None): dict[str, str]</text>
+<text xml:space="preserve" text-anchor="start" x="8705.14" y="-249.1" font-family="Times,serif" font-size="14.00">interpret(): list[str]</text>
+<text xml:space="preserve" text-anchor="start" x="8705.14" y="-235.1" font-family="Times,serif" font-size="14.00">list_available_dataframes(): list[str]</text>
+<text xml:space="preserve" text-anchor="start" x="8705.14" y="-221.1" font-family="Times,serif" font-style="italic" font-size="14.00">summary</text>
+<text xml:space="preserve" text-anchor="start" x="8756.47" y="-221.1" font-family="Times,serif" font-size="14.00">(): str</text>
+<text xml:space="preserve" text-anchor="start" x="8705.14" y="-207.1" font-family="Times,serif" font-size="14.00">to_dict(): dict[str, Any]</text>
+<text xml:space="preserve" text-anchor="start" x="8705.14" y="-193.1" font-family="Times,serif" font-size="14.00">to_json_string(): str</text>
+</g>
+<!-- diagnostic.splitters.base.BaseSplitter -->
+<g id="node33" class="node">
+<title>diagnostic.splitters.base.BaseSplitter</title>
+<polygon fill="none" stroke="black" points="9033.75,-246.9 9033.75,-332.5 10465.44,-332.5 10465.44,-246.9 9033.75,-246.9"/>
+<text xml:space="preserve" text-anchor="start" x="9715.38" y="-315.9" font-family="Times,serif" font-size="14.00">BaseSplitter</text>
+<polyline fill="none" stroke="black" points="9033.75,-307.7 10465.44,-307.7"/>
+<polyline fill="none" stroke="black" points="9033.75,-282.9 10465.44,-282.9"/>
+<text xml:space="preserve" text-anchor="start" x="9041.75" y="-267.3" font-family="Times,serif" font-style="italic" font-size="14.00">get_n_splits</text>
+<text xml:space="preserve" text-anchor="start" x="9109.42" y="-267.3" font-family="Times,serif" font-size="14.00">(X: Union[pl.DataFrame, pd.DataFrame, 'NDArray[Any]'] | None, y: Union[pl.Series, pd.Series, 'NDArray[Any]'] | None, groups: Union[pl.Series, pd.Series, 'NDArray[Any]'] | None): int</text>
+<text xml:space="preserve" text-anchor="start" x="9041.75" y="-253.3" font-family="Times,serif" font-style="italic" font-size="14.00">split</text>
+<text xml:space="preserve" text-anchor="start" x="9065.87" y="-253.3" font-family="Times,serif" font-size="14.00">(X: Union[pl.DataFrame, pd.DataFrame, 'NDArray[Any]'], y: Union[pl.Series, pd.Series, 'NDArray[Any]'] | None, groups: Union[pl.Series, pd.Series, 'NDArray[Any]'] | None): Generator[tuple['NDArray[np.intp]', 'NDArray[np.intp]'], None, None]</text>
+</g>
+<!-- diagnostic.results.portfolio_results.BayesianComparisonResult -->
+<g id="node34" class="node">
+<title>diagnostic.results.portfolio_results.BayesianComparisonResult</title>
+<polygon fill="none" stroke="black" points="10483.26,-176.9 10483.26,-402.5 10779.94,-402.5 10779.94,-176.9 10483.26,-176.9"/>
+<text xml:space="preserve" text-anchor="start" x="10553.83" y="-385.9" font-family="Times,serif" font-size="14.00">BayesianComparisonResult</text>
+<polyline fill="none" stroke="black" points="10483.26,-377.7 10779.94,-377.7"/>
+<text xml:space="preserve" text-anchor="start" x="10491.26" y="-361.1" font-family="Times,serif" font-size="14.00">analysis_type : str</text>
+<text xml:space="preserve" text-anchor="start" x="10491.26" y="-344.3" font-family="Times,serif" font-size="14.00">credible_interval_95 : Optional[tuple[float, float]]</text>
+<text xml:space="preserve" text-anchor="start" x="10491.26" y="-327.5" font-family="Times,serif" font-size="14.00">posterior_sharpe_mean : Optional[float]</text>
+<text xml:space="preserve" text-anchor="start" x="10491.26" y="-310.7" font-family="Times,serif" font-size="14.00">posterior_sharpe_std : Optional[float]</text>
+<text xml:space="preserve" text-anchor="start" x="10491.26" y="-293.9" font-family="Times,serif" font-size="14.00">prior_sharpe_mean : Optional[float]</text>
+<text xml:space="preserve" text-anchor="start" x="10491.26" y="-277.1" font-family="Times,serif" font-size="14.00">prior_sharpe_std : Optional[float]</text>
+<text xml:space="preserve" text-anchor="start" x="10491.26" y="-260.3" font-family="Times,serif" font-size="14.00">probability_a_better : Optional[float]</text>
+<text xml:space="preserve" text-anchor="start" x="10491.26" y="-243.5" font-family="Times,serif" font-size="14.00">strategy_a_name : Optional[str]</text>
+<text xml:space="preserve" text-anchor="start" x="10491.26" y="-226.7" font-family="Times,serif" font-size="14.00">strategy_b_name : Optional[str]</text>
+<polyline fill="none" stroke="black" points="10483.26,-218.5 10779.94,-218.5"/>
+<text xml:space="preserve" text-anchor="start" x="10499" y="-201.9" font-family="Times,serif" font-size="14.00">get_dataframe(name: str | None): pl.DataFrame</text>
+<text xml:space="preserve" text-anchor="start" x="10499" y="-185.1" font-family="Times,serif" font-size="14.00">summary(): str</text>
+</g>
+<!-- diagnostic.config.validation.BayesianPriorDistribution -->
+<g id="node35" class="node">
+<title>diagnostic.config.validation.BayesianPriorDistribution</title>
+<polygon fill="none" stroke="black" points="10798.1,-252.5 10798.1,-326.9 10961.09,-326.9 10961.09,-252.5 10798.1,-252.5"/>
+<text xml:space="preserve" text-anchor="start" x="10806.1" y="-310.3" font-family="Times,serif" font-size="14.00">BayesianPriorDistribution</text>
+<polyline fill="none" stroke="black" points="10798.1,-302.1 10961.09,-302.1"/>
+<text xml:space="preserve" text-anchor="start" x="10864.44" y="-285.5" font-family="Times,serif" font-size="14.00">name</text>
+<polyline fill="none" stroke="black" points="10798.1,-277.3 10961.09,-277.3"/>
+<text xml:space="preserve" text-anchor="start" x="10877.85" y="-260.7" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.config.portfolio_config.BayesianSettings -->
+<g id="node36" class="node">
+<title>diagnostic.config.portfolio_config.BayesianSettings</title>
+<polygon fill="none" stroke="black" points="10979.11,-193.7 10979.11,-385.7 11310.08,-385.7 11310.08,-193.7 10979.11,-193.7"/>
+<text xml:space="preserve" text-anchor="start" x="11096.38" y="-369.1" font-family="Times,serif" font-size="14.00">BayesianSettings</text>
+<polyline fill="none" stroke="black" points="10979.11,-360.9 11310.08,-360.9"/>
+<text xml:space="preserve" text-anchor="start" x="10987.11" y="-344.3" font-family="Times,serif" font-size="14.00">benchmark_column : str | None</text>
+<text xml:space="preserve" text-anchor="start" x="10987.11" y="-327.5" font-family="Times,serif" font-size="14.00">compare_to_benchmark : Optional[bool]</text>
+<text xml:space="preserve" text-anchor="start" x="10987.11" y="-310.7" font-family="Times,serif" font-size="14.00">credible_interval : Optional[Probability]</text>
+<text xml:space="preserve" text-anchor="start" x="10987.11" y="-293.9" font-family="Times,serif" font-size="14.00">enabled : Optional[bool]</text>
+<text xml:space="preserve" text-anchor="start" x="10987.11" y="-277.1" font-family="Times,serif" font-size="14.00">n_samples : Optional[PositiveInt]</text>
+<text xml:space="preserve" text-anchor="start" x="10987.11" y="-260.3" font-family="Times,serif" font-size="14.00">prior_distribution : Optional[BayesianPriorDistribution]</text>
+<text xml:space="preserve" text-anchor="start" x="10987.11" y="-243.5" font-family="Times,serif" font-size="14.00">prior_params : Optional[dict[str, float]]</text>
+<polyline fill="none" stroke="black" points="10979.11,-235.3 11310.08,-235.3"/>
+<text xml:space="preserve" text-anchor="start" x="11025.05" y="-218.7" font-family="Times,serif" font-size="14.00">validate_benchmark(): BayesianSettings</text>
+<text xml:space="preserve" text-anchor="start" x="11025.05" y="-201.9" font-family="Times,serif" font-size="14.00">validate_prior_params(): BayesianSettings</text>
+</g>
+<!-- diagnostic.evaluation.binary_metrics.BinaryClassificationReport -->
+<g id="node37" class="node">
+<title>diagnostic.evaluation.binary_metrics.BinaryClassificationReport</title>
+<polygon fill="none" stroke="black" points="11328.17,-101.3 11328.17,-478.1 11553.03,-478.1 11553.03,-101.3 11328.17,-101.3"/>
+<text xml:space="preserve" text-anchor="start" x="11364" y="-461.5" font-family="Times,serif" font-size="14.00">BinaryClassificationReport</text>
+<polyline fill="none" stroke="black" points="11328.17,-453.3 11553.03,-453.3"/>
+<text xml:space="preserve" text-anchor="start" x="11336.17" y="-436.7" font-family="Times,serif" font-size="14.00">balanced_accuracy : float</text>
+<text xml:space="preserve" text-anchor="start" x="11336.17" y="-419.9" font-family="Times,serif" font-size="14.00">base_rate : float</text>
+<text xml:space="preserve" text-anchor="start" x="11336.17" y="-403.1" font-family="Times,serif" font-size="14.00">binomial_pvalue : float</text>
+<text xml:space="preserve" text-anchor="start" x="11336.17" y="-386.3" font-family="Times,serif" font-size="14.00">confusion_matrix</text>
+<text xml:space="preserve" text-anchor="start" x="11336.17" y="-369.5" font-family="Times,serif" font-size="14.00">coverage : float</text>
+<text xml:space="preserve" text-anchor="start" x="11336.17" y="-352.7" font-family="Times,serif" font-size="14.00">f1_score : float</text>
+<text xml:space="preserve" text-anchor="start" x="11336.17" y="-335.9" font-family="Times,serif" font-size="14.00">is_significant : bool</text>
+<text xml:space="preserve" text-anchor="start" x="11336.17" y="-319.1" font-family="Times,serif" font-size="14.00">is_sparse : bool</text>
+<text xml:space="preserve" text-anchor="start" x="11336.17" y="-302.3" font-family="Times,serif" font-size="14.00">lift : float</text>
+<text xml:space="preserve" text-anchor="start" x="11336.17" y="-285.5" font-family="Times,serif" font-size="14.00">mean_return_no_signal : float | None</text>
+<text xml:space="preserve" text-anchor="start" x="11336.17" y="-268.7" font-family="Times,serif" font-size="14.00">mean_return_on_signal : float | None</text>
+<text xml:space="preserve" text-anchor="start" x="11336.17" y="-251.9" font-family="Times,serif" font-size="14.00">precision : float</text>
+<text xml:space="preserve" text-anchor="start" x="11336.17" y="-235.1" font-family="Times,serif" font-size="14.00">precision_ci : tuple[float, float]</text>
+<text xml:space="preserve" text-anchor="start" x="11336.17" y="-218.3" font-family="Times,serif" font-size="14.00">recall : float</text>
+<text xml:space="preserve" text-anchor="start" x="11336.17" y="-201.5" font-family="Times,serif" font-size="14.00">recall_ci : tuple[float, float]</text>
+<text xml:space="preserve" text-anchor="start" x="11336.17" y="-184.7" font-family="Times,serif" font-size="14.00">return_lift : float | None</text>
+<text xml:space="preserve" text-anchor="start" x="11336.17" y="-167.9" font-family="Times,serif" font-size="14.00">specificity : float</text>
+<text xml:space="preserve" text-anchor="start" x="11336.17" y="-151.1" font-family="Times,serif" font-size="14.00">z_test_pvalue : float</text>
+<text xml:space="preserve" text-anchor="start" x="11336.17" y="-134.3" font-family="Times,serif" font-size="14.00">z_test_stat : float</text>
+<polyline fill="none" stroke="black" points="11328.17,-126.1 11553.03,-126.1"/>
+<text xml:space="preserve" text-anchor="start" x="11402.3" y="-109.5" font-family="Times,serif" font-size="14.00">to_dict(): dict</text>
+</g>
+<!-- diagnostic.config.feature_config.BinaryClassificationSettings -->
+<g id="node38" class="node">
+<title>diagnostic.config.feature_config.BinaryClassificationSettings</title>
+<polygon fill="none" stroke="black" points="11570.78,-210.5 11570.78,-368.9 11984.41,-368.9 11984.41,-210.5 11570.78,-210.5"/>
+<text xml:space="preserve" text-anchor="start" x="11697.49" y="-352.3" font-family="Times,serif" font-size="14.00">BinaryClassificationSettings</text>
+<polyline fill="none" stroke="black" points="11570.78,-344.1 11984.41,-344.1"/>
+<text xml:space="preserve" text-anchor="start" x="11578.78" y="-327.5" font-family="Times,serif" font-size="14.00">compute_confusion_matrix : Optional[bool]</text>
+<text xml:space="preserve" text-anchor="start" x="11578.78" y="-310.7" font-family="Times,serif" font-size="14.00">compute_roc_curve : Optional[bool]</text>
+<text xml:space="preserve" text-anchor="start" x="11578.78" y="-293.9" font-family="Times,serif" font-size="14.00">enabled : Optional[bool]</text>
+<text xml:space="preserve" text-anchor="start" x="11578.78" y="-277.1" font-family="Times,serif" font-size="14.00">metrics : Optional[list[Literal['precision', 'recall', 'f1', 'lift', 'coverage']]]</text>
+<text xml:space="preserve" text-anchor="start" x="11578.78" y="-260.3" font-family="Times,serif" font-size="14.00">positive_class : Optional[int | str]</text>
+<text xml:space="preserve" text-anchor="start" x="11578.78" y="-243.5" font-family="Times,serif" font-size="14.00">thresholds : Optional[list[float]]</text>
+<polyline fill="none" stroke="black" points="11570.78,-235.3 11984.41,-235.3"/>
+<text xml:space="preserve" text-anchor="start" x="11775.85" y="-218.7" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.caching.cache.Cache -->
+<g id="node39" class="node">
+<title>diagnostic.caching.cache.Cache</title>
+<polygon fill="none" stroke="black" points="12001.94,-218.9 12001.94,-360.5 12235.25,-360.5 12235.25,-218.9 12001.94,-218.9"/>
+<text xml:space="preserve" text-anchor="start" x="12101.11" y="-343.9" font-family="Times,serif" font-size="14.00">Cache</text>
+<polyline fill="none" stroke="black" points="12001.94,-335.7 12235.25,-335.7"/>
+<text xml:space="preserve" text-anchor="start" x="12100.71" y="-319.1" font-family="Times,serif" font-size="14.00">config</text>
+<polyline fill="none" stroke="black" points="12001.94,-310.9 12235.25,-310.9"/>
+<text xml:space="preserve" text-anchor="start" x="12009.94" y="-294.3" font-family="Times,serif" font-size="14.00">clear(): None</text>
+<text xml:space="preserve" text-anchor="start" x="12009.94" y="-277.5" font-family="Times,serif" font-size="14.00">generate_key(): CacheKey</text>
+<text xml:space="preserve" text-anchor="start" x="12009.94" y="-260.7" font-family="Times,serif" font-size="14.00">get(key: CacheKey): Any | None</text>
+<text xml:space="preserve" text-anchor="start" x="12009.94" y="-243.9" font-family="Times,serif" font-size="14.00">invalidate(key: CacheKey): None</text>
+<text xml:space="preserve" text-anchor="start" x="12009.94" y="-227.1" font-family="Times,serif" font-size="14.00">set(key: CacheKey, value: Any): None</text>
+</g>
+<!-- diagnostic.caching.cache.CacheBackend -->
+<g id="node40" class="node">
+<title>diagnostic.caching.cache.CacheBackend</title>
+<polygon fill="none" stroke="black" points="12253.62,-252.5 12253.62,-326.9 12353.58,-326.9 12353.58,-252.5 12253.62,-252.5"/>
+<text xml:space="preserve" text-anchor="start" x="12261.62" y="-310.3" font-family="Times,serif" font-size="14.00">CacheBackend</text>
+<polyline fill="none" stroke="black" points="12253.62,-302.1 12353.58,-302.1"/>
+<text xml:space="preserve" text-anchor="start" x="12288.44" y="-285.5" font-family="Times,serif" font-size="14.00">name</text>
+<polyline fill="none" stroke="black" points="12253.62,-277.3 12353.58,-277.3"/>
+<text xml:space="preserve" text-anchor="start" x="12301.85" y="-260.7" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.caching.cache.CacheConfig -->
+<g id="node41" class="node">
+<title>diagnostic.caching.cache.CacheConfig</title>
+<polygon fill="none" stroke="black" points="12372.06,-227.3 12372.06,-352.1 12587.13,-352.1 12587.13,-227.3 12372.06,-227.3"/>
+<text xml:space="preserve" text-anchor="start" x="12442.66" y="-335.5" font-family="Times,serif" font-size="14.00">CacheConfig</text>
+<polyline fill="none" stroke="black" points="12372.06,-327.3 12587.13,-327.3"/>
+<text xml:space="preserve" text-anchor="start" x="12380.06" y="-310.7" font-family="Times,serif" font-size="14.00">backend</text>
+<text xml:space="preserve" text-anchor="start" x="12380.06" y="-293.9" font-family="Times,serif" font-size="14.00">enabled : bool</text>
+<text xml:space="preserve" text-anchor="start" x="12380.06" y="-277.1" font-family="Times,serif" font-size="14.00">max_memory_items : Optional[int]</text>
+<text xml:space="preserve" text-anchor="start" x="12380.06" y="-260.3" font-family="Times,serif" font-size="14.00">ttl_seconds : int | None</text>
+<polyline fill="none" stroke="black" points="12372.06,-252.1 12587.13,-252.1"/>
+<text xml:space="preserve" text-anchor="start" x="12477.85" y="-235.5" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.caching.cache.CacheEntry -->
+<g id="node42" class="node">
+<title>diagnostic.caching.cache.CacheEntry</title>
+<polygon fill="none" stroke="black" points="12605.2,-235.7 12605.2,-343.7 12749.99,-343.7 12749.99,-235.7 12605.2,-235.7"/>
+<text xml:space="preserve" text-anchor="start" x="12644.56" y="-327.1" font-family="Times,serif" font-size="14.00">CacheEntry</text>
+<polyline fill="none" stroke="black" points="12605.2,-318.9 12749.99,-318.9"/>
+<text xml:space="preserve" text-anchor="start" x="12613.2" y="-302.3" font-family="Times,serif" font-size="14.00">created_at : datetime</text>
+<text xml:space="preserve" text-anchor="start" x="12613.2" y="-285.5" font-family="Times,serif" font-size="14.00">ttl_seconds : int | None</text>
+<text xml:space="preserve" text-anchor="start" x="12613.2" y="-268.7" font-family="Times,serif" font-size="14.00">value : Any</text>
+<polyline fill="none" stroke="black" points="12605.2,-260.5 12749.99,-260.5"/>
+<text xml:space="preserve" text-anchor="start" x="12627.64" y="-243.9" font-family="Times,serif" font-size="14.00">is_expired(): bool</text>
+</g>
+<!-- diagnostic.caching.cache.CacheKey -->
+<g id="node43" class="node">
+<title>diagnostic.caching.cache.CacheKey</title>
+<polygon fill="none" stroke="black" points="12768.38,-244.1 12768.38,-335.3 12906.81,-335.3 12906.81,-244.1 12768.38,-244.1"/>
+<text xml:space="preserve" text-anchor="start" x="12808.44" y="-318.7" font-family="Times,serif" font-size="14.00">CacheKey</text>
+<polyline fill="none" stroke="black" points="12768.38,-310.5 12906.81,-310.5"/>
+<text xml:space="preserve" text-anchor="start" x="12793.66" y="-293.9" font-family="Times,serif" font-size="14.00">algorithm : str</text>
+<text xml:space="preserve" text-anchor="start" x="12793.66" y="-277.1" font-family="Times,serif" font-size="14.00">hash_value : str</text>
+<polyline fill="none" stroke="black" points="12768.38,-268.9 12906.81,-268.9"/>
+<text xml:space="preserve" text-anchor="start" x="12776.38" y="-252.3" font-family="Times,serif" font-size="14.00">generate(): CacheKey</text>
+</g>
+<!-- diagnostic.splitters.calendar_config.CalendarConfig -->
+<g id="node44" class="node">
+<title>diagnostic.splitters.calendar_config.CalendarConfig</title>
+<polygon fill="none" stroke="black" points="12925.13,-227.3 12925.13,-352.1 13116.07,-352.1 13116.07,-227.3 12925.13,-227.3"/>
+<text xml:space="preserve" text-anchor="start" x="12975.89" y="-335.5" font-family="Times,serif" font-size="14.00">CalendarConfig</text>
+<polyline fill="none" stroke="black" points="12925.13,-327.3 13116.07,-327.3"/>
+<text xml:space="preserve" text-anchor="start" x="12933.13" y="-310.7" font-family="Times,serif" font-size="14.00">exchange : Optional[str]</text>
+<text xml:space="preserve" text-anchor="start" x="12933.13" y="-293.9" font-family="Times,serif" font-size="14.00">localize_naive : Optional[bool]</text>
+<text xml:space="preserve" text-anchor="start" x="12933.13" y="-277.1" font-family="Times,serif" font-size="14.00">model_config : ConfigDict</text>
+<text xml:space="preserve" text-anchor="start" x="12933.13" y="-260.3" font-family="Times,serif" font-size="14.00">timezone : Optional[str]</text>
+<polyline fill="none" stroke="black" points="12925.13,-252.1 13116.07,-252.1"/>
+<text xml:space="preserve" text-anchor="start" x="13018.85" y="-235.5" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.evaluation.causality.CausalityError -->
+<g id="node45" class="node">
+<title>diagnostic.evaluation.causality.CausalityError</title>
+<polygon fill="none" stroke="black" points="13134.39,-252.5 13134.39,-326.9 13232.81,-326.9 13232.81,-252.5 13134.39,-252.5"/>
+<text xml:space="preserve" text-anchor="start" x="13142.39" y="-310.3" font-family="Times,serif" font-size="14.00">CausalityError</text>
+<polyline fill="none" stroke="black" points="13134.39,-302.1 13232.81,-302.1"/>
+<text xml:space="preserve" text-anchor="start" x="13166.88" y="-285.5" font-family="Times,serif" font-size="14.00">report</text>
+<polyline fill="none" stroke="black" points="13134.39,-277.3 13232.81,-277.3"/>
+<text xml:space="preserve" text-anchor="start" x="13181.85" y="-260.7" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.evaluation.causality.CausalityReport -->
+<g id="node46" class="node">
+<title>diagnostic.evaluation.causality.CausalityReport</title>
+<polygon fill="none" stroke="black" points="13251.27,-126.5 13251.27,-452.9 13507.92,-452.9 13507.92,-126.5 13251.27,-126.5"/>
+<text xml:space="preserve" text-anchor="start" x="13334.1" y="-436.3" font-family="Times,serif" font-size="14.00">CausalityReport</text>
+<polyline fill="none" stroke="black" points="13251.27,-428.1 13507.92,-428.1"/>
+<text xml:space="preserve" text-anchor="start" x="13259.27" y="-411.5" font-family="Times,serif" font-size="14.00">corruptions : tuple[str, ...]</text>
+<text xml:space="preserve" text-anchor="start" x="13259.27" y="-394.7" font-family="Times,serif" font-size="14.00">cutoffs : tuple[Any, ...]</text>
+<text xml:space="preserve" text-anchor="start" x="13259.27" y="-377.9" font-family="Times,serif" font-size="14.00">determinism : dict[str, Any]</text>
+<text xml:space="preserve" text-anchor="start" x="13259.27" y="-361.1" font-family="Times,serif" font-size="14.00">feature_cols : tuple[str, ...]</text>
+<text xml:space="preserve" text-anchor="start" x="13259.27" y="-344.3" font-family="Times,serif" font-size="14.00">is_causal : bool</text>
+<text xml:space="preserve" text-anchor="start" x="13259.27" y="-327.5" font-family="Times,serif" font-size="14.00">keys : tuple[str, ...]</text>
+<text xml:space="preserve" text-anchor="start" x="13259.27" y="-310.7" font-family="Times,serif" font-size="14.00">leak_events : tuple[LeakEvent, ...]</text>
+<text xml:space="preserve" text-anchor="start" x="13259.27" y="-293.9" font-family="Times,serif" font-size="14.00">leaking_columns : dict[str, dict[str, Any]]</text>
+<text xml:space="preserve" text-anchor="start" x="13259.27" y="-277.1" font-family="Times,serif" font-size="14.00">n_effective_probes : int</text>
+<text xml:space="preserve" text-anchor="start" x="13259.27" y="-260.3" font-family="Times,serif" font-size="14.00">n_rows : int</text>
+<text xml:space="preserve" text-anchor="start" x="13259.27" y="-243.5" font-family="Times,serif" font-size="14.00">n_skipped_probes : int</text>
+<text xml:space="preserve" text-anchor="start" x="13259.27" y="-226.7" font-family="Times,serif" font-size="14.00">skipped_probes : tuple[tuple[Any, str], ...]</text>
+<text xml:space="preserve" text-anchor="start" x="13259.27" y="-209.9" font-family="Times,serif" font-size="14.00">uncovered_pairs : tuple[tuple[Any, str], ...]</text>
+<polyline fill="none" stroke="black" points="13251.27,-201.7 13507.92,-201.7"/>
+<text xml:space="preserve" text-anchor="start" x="13325.36" y="-185.1" font-family="Times,serif" font-size="14.00">summary(): str</text>
+<text xml:space="preserve" text-anchor="start" x="13325.36" y="-168.3" font-family="Times,serif" font-size="14.00">to_html(): str</text>
+<text xml:space="preserve" text-anchor="start" x="13325.36" y="-151.5" font-family="Times,serif" font-size="14.00">to_json(): str</text>
+<text xml:space="preserve" text-anchor="start" x="13325.36" y="-134.7" font-family="Times,serif" font-size="14.00">to_markdown(): str</text>
+</g>
+<!-- diagnostic.config.trade_analysis_config.CharacterizationSettings -->
+<g id="node47" class="node">
+<title>diagnostic.config.trade_analysis_config.CharacterizationSettings</title>
+<polygon fill="none" stroke="black" points="13526.06,-227.3 13526.06,-352.1 13797.13,-352.1 13797.13,-227.3 13526.06,-227.3"/>
+<text xml:space="preserve" text-anchor="start" x="13592.79" y="-335.5" font-family="Times,serif" font-size="14.00">CharacterizationSettings</text>
+<polyline fill="none" stroke="black" points="13526.06,-327.3 13797.13,-327.3"/>
+<text xml:space="preserve" text-anchor="start" x="13534.06" y="-310.7" font-family="Times,serif" font-size="14.00">alpha : Optional[Probability]</text>
+<text xml:space="preserve" text-anchor="start" x="13534.06" y="-293.9" font-family="Times,serif" font-size="14.00">min_samples_per_test : Optional[PositiveInt]</text>
+<text xml:space="preserve" text-anchor="start" x="13534.06" y="-277.1" font-family="Times,serif" font-size="14.00">top_n_features : Optional[PositiveInt]</text>
+<text xml:space="preserve" text-anchor="start" x="13534.06" y="-260.3" font-family="Times,serif" font-size="14.00">use_fdr_correction : Optional[bool]</text>
+<polyline fill="none" stroke="black" points="13526.06,-252.1 13797.13,-252.1"/>
+<text xml:space="preserve" text-anchor="start" x="13659.85" y="-235.5" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.config.validation.ClusteringMethod -->
+<g id="node48" class="node">
+<title>diagnostic.config.validation.ClusteringMethod</title>
+<polygon fill="none" stroke="black" points="13814.66,-252.5 13814.66,-326.9 13932.54,-326.9 13932.54,-252.5 13814.66,-252.5"/>
+<text xml:space="preserve" text-anchor="start" x="13822.66" y="-310.3" font-family="Times,serif" font-size="14.00">ClusteringMethod</text>
+<polyline fill="none" stroke="black" points="13814.66,-302.1 13932.54,-302.1"/>
+<text xml:space="preserve" text-anchor="start" x="13858.44" y="-285.5" font-family="Times,serif" font-size="14.00">name</text>
+<polyline fill="none" stroke="black" points="13814.66,-277.3 13932.54,-277.3"/>
+<text xml:space="preserve" text-anchor="start" x="13871.85" y="-260.7" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.evaluation.trade_shap.models.ClusteringResult -->
+<g id="node49" class="node">
+<title>diagnostic.evaluation.trade_shap.models.ClusteringResult</title>
+<polygon fill="none" stroke="black" points="13950.28,-168.5 13950.28,-410.9 14276.91,-410.9 14276.91,-168.5 13950.28,-168.5"/>
+<text xml:space="preserve" text-anchor="start" x="14066.54" y="-394.3" font-family="Times,serif" font-size="14.00">ClusteringResult</text>
+<polyline fill="none" stroke="black" points="13950.28,-386.1 14276.91,-386.1"/>
+<text xml:space="preserve" text-anchor="start" x="13958.28" y="-369.5" font-family="Times,serif" font-size="14.00">calinski_harabasz_score : float | None</text>
+<text xml:space="preserve" text-anchor="start" x="13958.28" y="-352.7" font-family="Times,serif" font-size="14.00">centroids : Optional[NDArray[np.floating[Any]]]</text>
+<text xml:space="preserve" text-anchor="start" x="13958.28" y="-335.9" font-family="Times,serif" font-size="14.00">cluster_assignments : Optional[list[int]]</text>
+<text xml:space="preserve" text-anchor="start" x="13958.28" y="-319.1" font-family="Times,serif" font-size="14.00">cluster_sizes : Optional[list[int]]</text>
+<text xml:space="preserve" text-anchor="start" x="13958.28" y="-302.3" font-family="Times,serif" font-size="14.00">davies_bouldin_score : float | None</text>
+<text xml:space="preserve" text-anchor="start" x="13958.28" y="-285.5" font-family="Times,serif" font-size="14.00">distance_metric : Optional[str]</text>
+<text xml:space="preserve" text-anchor="start" x="13958.28" y="-268.7" font-family="Times,serif" font-size="14.00">linkage_matrix : Optional[NDArray[np.floating[Any]]]</text>
+<text xml:space="preserve" text-anchor="start" x="13958.28" y="-251.9" font-family="Times,serif" font-size="14.00">linkage_method : Optional[str]</text>
+<text xml:space="preserve" text-anchor="start" x="13958.28" y="-235.1" font-family="Times,serif" font-size="14.00">model_config : ConfigDict</text>
+<text xml:space="preserve" text-anchor="start" x="13958.28" y="-218.3" font-family="Times,serif" font-size="14.00">n_clusters : Optional[int]</text>
+<text xml:space="preserve" text-anchor="start" x="13958.28" y="-201.5" font-family="Times,serif" font-size="14.00">silhouette_score : Optional[float]</text>
+<polyline fill="none" stroke="black" points="13950.28,-193.3 14276.91,-193.3"/>
+<text xml:space="preserve" text-anchor="start" x="14111.85" y="-176.7" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.config.feature_config.ClusteringSettings -->
+<g id="node50" class="node">
+<title>diagnostic.config.feature_config.ClusteringSettings</title>
+<polygon fill="none" stroke="black" points="14294.48,-202.1 14294.48,-377.3 14582.71,-377.3 14582.71,-202.1 14294.48,-202.1"/>
+<text xml:space="preserve" text-anchor="start" x="14386.87" y="-360.7" font-family="Times,serif" font-size="14.00">ClusteringSettings</text>
+<polyline fill="none" stroke="black" points="14294.48,-352.5 14582.71,-352.5"/>
+<text xml:space="preserve" text-anchor="start" x="14302.48" y="-335.9" font-family="Times,serif" font-size="14.00">distance_metric : Optional[DistanceMetric]</text>
+<text xml:space="preserve" text-anchor="start" x="14302.48" y="-319.1" font-family="Times,serif" font-size="14.00">enabled : Optional[bool]</text>
+<text xml:space="preserve" text-anchor="start" x="14302.48" y="-302.3" font-family="Times,serif" font-size="14.00">eps : Optional[PositiveFloat]</text>
+<text xml:space="preserve" text-anchor="start" x="14302.48" y="-285.5" font-family="Times,serif" font-size="14.00">linkage : Optional[LinkageMethod]</text>
+<text xml:space="preserve" text-anchor="start" x="14302.48" y="-268.7" font-family="Times,serif" font-size="14.00">method : Optional[ClusteringMethod]</text>
+<text xml:space="preserve" text-anchor="start" x="14302.48" y="-251.9" font-family="Times,serif" font-size="14.00">min_cluster_size : Optional[PositiveInt]</text>
+<text xml:space="preserve" text-anchor="start" x="14302.48" y="-235.1" font-family="Times,serif" font-size="14.00">n_clusters : Optional[PositiveInt | Literal['auto']]</text>
+<polyline fill="none" stroke="black" points="14294.48,-226.9 14582.71,-226.9"/>
+<text xml:space="preserve" text-anchor="start" x="14436.85" y="-210.3" font-family="Times,serif" font-size="14.00"> </text>
+</g>
+<!-- diagnostic.config.trade_analysis_config.ClusteringSettings -->
+<g id="node51" class="node">
+<title>diagnostic.config.trade_analysis_config.ClusteringSettings</title>
+<polygon fill="none" stroke="black" points="14600.81,-202.1 14600.81,-377.3 14962.39,-377.3 14962.39,-202.1 14600.81,-202.1"/>
+<text xml:space="preserve" text-anchor="start" x="14729.87" y="-360.7" font-family="Times,serif" font-size="14.00">ClusteringSettings</text>
+<polyline fill="none" stroke="black" points="14600.81,-352.5 14962.39,-352.5"/>
+<text xml:space="preserve" text-anchor="start" x="14608.81" y="-335.9" font-family="Times,serif" font-size="14.00">distance_metric : Optional[DistanceMetric]</text>
+<text xml:space="preserve" text-anchor="start" x="14608.81" y="-319.1" font-family="Times,serif" font-size="14.00">linkage : Optional[LinkageMethod]</text>
+<text xml:space="preserve" text-anchor="start" x="14608.81" y="-302.3" font-family="Times,serif" font-size="14.00">max_clusters : PositiveInt | None</text>
+<text xml:space="preserve" text-anchor="start" x="14608.81" y="-285.5" font-family="Times,serif" font-size="14.00">method : Optional[ClusteringMethod]</text>
+<text xml:space="preserve" text-anchor="start" x="14608.81" y="-268.7" font-family="Times,serif" font-size="14.00">min_cluster_size : Optional[PositiveInt]</text>
+<text xml:space="preserve" text-anchor="start" x="14608.81" y="-251.9" font-family="Times,serif" font-size="14.00">normalization : Optional[Literal['l2', 'l1', 'standardize', None]]</text>
+<polyline fill="none" stroke="black" points="14600.81,-243.7 14962.39,-243.7"/>
+<text xml:space="preserve" text-anchor="start" x="14625.5" y="-227.1" font-family="Times,serif" font-size="14.00">validate_ward_requires_euclidean(): ClusteringSettings</text>
+<text xml:space="preserve" text-anchor="start" x="14625.5" y="-210.3" font-family="Times,serif" font-size="14.00">warn_small_cluster_size(v: int): int</text>
+</g>
+<!-- diagnostic.config.barrier_config.ColumnSettings -->
+<g id="node52" class="node">
+<title>diagnostic.config.barrier_config.ColumnSettings</title>
+<polygon fill="none" stroke="black" points="14980.01,-210.5 14980.01,-368.9 15191.18,-368.9 15191.18,-210.5 14980.01,-210.5"/>
+<text xml:space="preserve" text-anchor="start" x="15040.48" y="-352.3" font-family="Times,serif" font-size="14.00">ColumnSettings</text>
+<polyline fill="none" stroke="black" points="14980.01,-344.1 15191.18,-344.1"/>
+<text xml:space="preserve" text-anchor="start" x="14998.12" y="-327.5" font-family="Times,serif" font-size="14.00">asset_col : Optional[str]</text>
+<text xml:space="preserve" text-anchor="start" x="14998.12" y="-310.7" font-family="Times,serif" font-size="14.00">date_col : Optional[str]</text>
+<text xml:space="preserve" text-anchor="start" x="14998.12" y="-293.9" font-family="Times,serif" font-size="14.00">label_bars_col : Optional[str]</text>
+<text xml:space="preserve" text-anchor="start" x="14998.12" y="-277.1" font-family="Times,serif" font-size="14.00">label_col : Optional[str]</text>
+<text xml:space="preserve" text-anchor="start" x="14998.12" y="-260.3" font-family="Times,serif" font-size="14.00">label_return_col : Optional[str]</text>
+<text xml:space="preserve" text-anchor="start" x="14998.12" y="-243.5" font-family="Times,serif" font-size="14.00">signal_col : Optional[str]</text>
+<polyline fill="none" stroke="black" points="14980.01,-235.3 15191.18,-235.3"/>
+<text xml:space="preserve" text-anchor="start" x="14988.01" y="-218.7" font-family="Times,serif" font-size="14.00">validate_column_names(v: str): str</text>
+</g>
+<!-- diagnostic.splitters.combinatorial.CombinatorialCV -->
+<g id="node53" class="node">
+<title>diagnostic.splitters.combinatorial.CombinatorialCV</title>
+<polygon fill="none" stroke="black" points="15209.44,-151.7 15209.44,-427.7 16499.75,-427.7 16499.75,-151.7 15209.44,-151.7"/>
+<text xml:space="preserve" text-anchor="start" x="15804.43" y="-411.1" font-family="Times,serif" font-size="14.00">CombinatorialCV</text>
+<polyline fill="none" stroke="black" points="15209.44,-402.9 16499.75,-402.9"/>
+<text xml:space="preserve" text-anchor="start" x="15740.8" y="-386.3" font-family="Times,serif" font-size="14.00">align_to_sessions : bool</text>
+<text xml:space="preserve" text-anchor="start" x="15740.8" y="-369.5" font-family="Times,serif" font-size="14.00">config</text>
+<text xml:space="preserve" text-anchor="start" x="15740.8" y="-352.7" font-family="Times,serif" font-size="14.00">embargo_pct : float | None</text>
+<text xml:space="preserve" text-anchor="start" x="15740.8" y="-335.9" font-family="Times,serif" font-size="14.00">embargo_size : int | pd.Timedelta | None</text>
+<text xml:space="preserve" text-anchor="start" x="15740.8" y="-319.1" font-family="Times,serif" font-size="14.00">isolate_groups : bool</text>
+<text xml:space="preserve" text-anchor="start" x="15740.8" y="-302.3" font-family="Times,serif" font-size="14.00">label_horizon : int | pd.Timedelta</text>
+<text xml:space="preserve" text-anchor="start" x="15740.8" y="-285.5" font-family="Times,serif" font-size="14.00">max_combinations : int | None</text>
+<text xml:space="preserve" text-anchor="start" x="15740.8" y="-268.7" font-family="Times,serif" font-size="14.00">n_groups : int</text>
+<text xml:space="preserve" text-anchor="start" x="15740.8" y="-251.9" font-family="Times,serif" font-size="14.00">n_test_groups : int</text>
+<text xml:space="preserve" text-anchor="start" x="15740.8" y="-235.1" font-family="Times,serif" font-size="14.00">random_state</text>
+<text xml:space="preserve" text-anchor="start" x="15740.8" y="-218.3" font-family="Times,serif" font-size="14.00">session_col : str</text>
+<text xml:space="preserve" text-anchor="start" x="15740.8" y="-201.5" font-family="Times,serif" font-size="14.00">timestamp_col : str | None</text>
+<polyline fill="none" stroke="black" points="15209.44,-193.3 16499.75,-193.3"/>
+<text xml:space="preserve" text-anchor="start" x="15217.44" y="-176.7" font-family="Times,serif" font-size="14.00">get_n_splits(X: pl.DataFrame | pd.DataFrame | NDArray[Any] | None, y: pl.Series | pd.Series | NDArray[Any] | None, groups: pl.Series | pd.Series | NDArray[Any] | None): int</text>
+<text xml:space="preserve" text-anchor="start" x="15217.44" y="-159.9" font-family="Times,serif" font-size="14.00">split(X: pl.DataFrame | pd.DataFrame | NDArray[Any], y: pl.Series | pd.Series | NDArray[Any] | None, groups: pl.Series | pd.Series | NDArray[Any] | None): Generator[tuple[NDArray[np.intp], NDArray[np.intp]], None, None]</text>
+</g>
+<!-- diagnostic.splitters.config.CombinatorialConfig -->
+<g id="node54" class="node">
+<title>diagnostic.splitters.config.CombinatorialConfig</title>
+<polygon fill="none" stroke="black" points="16518.05,-193.7 16518.05,-385.7 16885.14,-385.7 16885.14,-193.7 16518.05,-193.7"/>
+<text xml:space="preserve" text-anchor="start" x="16641.71" y="-369.1" font-family="Times,serif" font-size="14.00">CombinatorialConfig</text>
+<polyline fill="none" stroke="black" points="16518.05,-360.9 16885.14,-360.9"/>
+<text xml:space="preserve" text-anchor="start" x="16588.83" y="-344.3" font-family="Times,serif" font-size="14.00">contiguous_test_blocks : Optional[bool]</text>
+<text xml:space="preserve" text-anchor="start" x="16588.83" y="-327.5" font-family="Times,serif" font-size="14.00">embargo_pct : float | None</text>
+<text xml:space="preserve" text-anchor="start" x="16588.83" y="-310.7" font-family="Times,serif" font-size="14.00">isolate_groups : Optional[bool]</text>
+<text xml:space="preserve" text-anchor="start" x="16588.83" y="-293.9" font-family="Times,serif" font-size="14.00">max_combinations : int | None</text>
+<text xml:space="preserve" text-anchor="start" x="16588.83" y="-277.1" font-family="Times,serif" font-size="14.00">n_groups : Optional[int]</text>
+<text xml:space="preserve" text-anchor="start" x="16588.83" y="-260.3" font-family="Times,serif" font-size="14.00">n_test_groups : Optional[int]</text>
+<text xml:space="preserve" text-anchor="start" x="16588.83" y="-243.5" font-family="Times,serif" font-size="14.00">random_state : int | None</text>
+<polyline fill="none" stroke="black" points="16518.05,-235.3 16885.14,-235.3"/>
+<text xml:space="preserve" text-anchor="start" x="16526.05" y="-218.7" font-family="Times,serif" font-size="14.00">validate_embargo_mutual_exclusivity(): CombinatorialConfig</text>
+<text xml:space="preserve" text-anchor="start" x="16526.05" y="-201.9" font-family="Times,serif" font-size="14.00">validate_n_test_groups(v: int, info): int</text>
+</g>
+<!-- diagnostic.integration.backtest_contract.ComparisonRequest -->
+<g id="node55" class="node">
+<title>diagnostic.integration.backtest_contract.ComparisonRequest</title>
+<polygon fill="none" stroke="black" points="16903.18,-222.9 16903.18,-356.5 17182.01,-356.5 17182.01,-222.9 16903.18,-222.9"/>
+<text xml:space="preserve" text-anchor="start" x="16985.82" y="-339.9" font-family="Times,serif" font-size="14.00">ComparisonRequest</text>
+<polyline fill="none" stroke="black" points="16903.18,-331.7 17182.01,-331.7"/>
+<text xml:space="preserve" text-anchor="start" x="16911.18" y="-315.1" font-family="Times,serif" font-size="14.00">backtest_export : Optional[EvaluationExport]</text>
+<text xml:space="preserve" text-anchor="start" x="16911.18" y="-298.3" font-family="Times,serif" font-size="14.00">comparison_type : Optional[ComparisonType]</text>
+<text xml:space="preserve" text-anchor="start" x="16911.18" y="-281.5" font-family="Times,serif" font-size="14.00">confidence_level : Optional[float]</text>
+<text xml:space="preserve" text-anchor="start" x="16911.18" y="-264.7" font-family="Times,serif" font-size="14.00">hypothesis : str | None</text>
+<text xml:space="preserve" text-anchor="start" x="16911.18" y="-247.9" font-family="Times,serif" font-size="14.00">live_export : Optional[EvaluationExport]</text>
+<text xml:space="preserve" text-anchor="start" x="16911.18" y="-231.1" font-family="Times,serif" font-size="14.00">strategy_id : Optional[str]</text>
+</g>
+</g>
+</svg>
